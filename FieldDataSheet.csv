@@ -1,0 +1,3424 @@
+date:,observer,land use,x,y,Ground Treatment,% Total Perennial Crop Cover ,% Annual Crop Cover Cover,Species,Code,Stem Count,Max Height
+6/29/26,AL+UGRAD,c,0,0,Nfix,0,45,daikon,rasa,120,8
+6/29/26,AL+UGRAD,c,0,0,Nfix,0,45,smooth bedstraw,gamo,10,23
+6/29/26,AL+UGRAD,c,0,0,Nfix,0,45,cinammon fern,osci,10,23
+6/29/26,AL+UGRAD,c,0,0,Nfix,0,45,rough goldenrod,soru,1,10
+6/29/26,AL+UGRAD,c,0,0,Nfix,0,45,oregano,orvu,1,16
+6/29/26,AL+UGRAD,c,0,0,Nfix,0,45,creeping bent ,agst,10,3
+6/29/26,AL+UGRAD,c,0,0,Nfix,0,45,orange hawkweed,,10,8
+6/29/26,AL+UGRAD,c,0,0,Nfix,0,45,sheep sorrel,ruac,5,9
+6/29/26,AL+UGRAD,c,0,1,non,67,40,oregano,orvu,50,4
+6/29/26,AL+UGRAD,c,0,1,non,67,40,daikon,rasa,60,7
+6/29/26,AL+UGRAD,c,0,1,non,67,40,sensitive fern,onse,8,35
+6/29/26,AL+UGRAD,c,0,1,non,67,40,sheep sorrel,ruac,5,9
+6/29/26,AL+UGRAD,c,0,1,non,67,40,blunt broom sedge,catr,3,62
+6/29/26,AL+UGRAD,c,0,1,non,67,40,bedstraw,gamo,10,15
+6/29/26,AL+UGRAD,c,0,1,non,67,40,creeping bent ,agst,7,39
+6/29/26,EP + DH,c,0,2,non,3,60,oregano,orvu,3,39
+6/29/26,EP + DH,c,0,2,non,3,60,daikon,rasa,80,9
+6/29/26,EP + DH,c,0,2,non,3,60,rough leaf goldenrod,soru,11,58
+6/29/26,EP + DH,c,0,2,non,3,60,sensitive fern,onse,4,30
+6/29/26,EP + DH,c,0,2,non,3,60,purple vetch,vicr,1,10
+6/29/26,EP + DH,c,0,2,non,3,60,smooth bedstraw,gamo,6,65
+6/29/26,CR +NH,c,0,3,nfix,0,10,daikon,rasa,12,7
+6/29/26,CR +NH,c,0,3,nfix,0,10,purple loosestrife,lysa,3,72
+6/29/26,CR +NH,c,0,3,nfix,0,10,wrinkle leaf goldenrod,soru,5,75
+6/29/26,CR +NH,c,0,3,nfix,0,10,sensitive fern,onse,12,58
+6/29/26,CR +NH,c,0,3,nfix,0,10,smooth bedstraw,gamo,14,46
+6/29/26,CR +NH,c,0,3,nfix,0,10,creeping bent ,agst,4,12
+6/29/26,CR +NH,c,0,3,nfix,0,10,common vetch,visa,1,8
+6/29/26,NH +OS,c,0,4,non,0,5,daikon,rasa,12,6
+6/29/26,NH +OS,c,0,4,non,0,5,purple loosestrife,lysa,1,70
+6/29/26,NH +OS,c,0,4,non,0,5,bedstraw,gamo,4,25
+6/29/26,NH +OS,c,0,4,non,0,5,sensitive fern,onse,1,8
+6/29/26,NH +OS,c,0,4,non,0,5,Blunt Broom Sedge,catr,120,26
+6/29/26,NH +OS,c,0,4,non,0,5,Path Rush,jute,6,34
+6/29/26,NH +OS,c,0,4,non,0,5,wood sorrel,oxst,10,7
+6/29/26,EP+ DH,c,0,5,nfix,0,20,sesitive fern,onse,4,30
+6/29/26,EP+ DH,c,0,5,nfix,0,20,wrinkle leaf,soru,15,110
+6/29/26,EP+ DH,c,0,5,nfix,0,20,daikon,rasa,20,10
+6/29/26,EP+ DH,c,0,6,nfix,0,10,tall golden rod,soal,6,80
+6/29/26,EP+ DH,c,0,6,nfix,0,10,daikon,rasa,6,15
+6/29/26,EP+ DH,c,0,6,nfix,0,10,smooth bedstraw,gamo,2,20
+6/29/26,EP+ DH,c,0,6,nfix,0,10,sensitive fern,onse,1,25
+6/29/26,EP+ DH,c,0,7,non,0,10,tall golden rod,soal,6,80
+6/29/26,EP+ DH,c,0,7,non,0,10,sensitive fern,onse,3,8
+6/29/26,EP+ DH,c,0,7,non,0,10,daikon,rasa,6,9
+6/29/26,EP+ DH,c,0,7,non,0,10,smooth bedstraw,gamo,2,20
+6/29/26,EP+ DH,c,0,7,non,0,10,Sedge,wsedge,1,20
+6/29/26,EP+ DH,c,0,8,non,0,40,daikon,rasa,30,5
+6/29/26,EP+ DH,c,0,8,non,0,40,tall golden rod,soal,3,60
+6/29/26,EP+ DH,c,0,8,non,0,40,smooth bedstraw,gamo,4,28
+6/29/26,EP+ DH,c,0,8,non,0,40,sensitive fern,onse,8,10
+6/29/26,EP+ DH,c,0,8,non,0,40,Sedge,wsedge,1,20
+6/29/26,EP+ DH,c,0,9,nfix,0,25,staghorn sumac,rhty,3,45
+6/29/26,EP+ DH,c,0,9,nfix,0,25,smooth bedstraw,gamo,20,22
+6/29/26,EP+ DH,c,0,9,nfix,0,25,sensitive fern,onse,2,13
+6/29/26,EP+ DH,c,0,9,nfix,0,25,daikon,rasa,15,5
+6/29/26,NH +OS,c,0,10,nfix,0,15,daikon,rasa,23,7
+6/29/26,NH +OS,c,0,10,nfix,0,15,purple vetch,vicr,1,3
+6/29/26,NH +OS,c,0,10,nfix,0,15,bedstraw,gamo,19,30
+6/29/26,NH +OS,c,0,10,nfix,0,15,sensitive fern,onse,4,26
+6/29/26,NH +OS,c,0,10,nfix,0,15,tall golden rod,soal,1,58
+6/29/26,NH +OS,c,0,11,non,1,3,oregano,orvu,1,10
+6/29/26,NH +OS,c,0,11,non,1,3,bedstraw,gamo,7,20
+6/29/26,NH +OS,c,0,11,non,1,3,daikon,rasa,5,3
+6/29/26,NH +OS,c,0,11,non,1,3,creeping bent ,agst,23,48
+6/29/26,NH +OS,c,0,11,non,1,3,ticklehair grass,agsc,157,62
+6/29/26,NH +OS,c,0,12,nfix,0,40,daikon,rasa,20,9
+6/29/26,NH +OS,c,0,12,nfix,0,40,smooth bedstraw,gamo,7,28
+6/29/26,NH +OS,c,0,12,nfix,0,40,Sedge,wsedge,30,20
+6/29/26,NH +OS,c,0,12,nfix,0,40,quack grass,elre,1,20
+6/29/26,NH +OS,c,0,12,nfix,0,40,smooth bedstraw,gamo,1,75
+6/29/26,NH +OS,c,0,13,non,0,20,daikon,rasa,46,6
+6/29/26,NH +OS,c,0,13,non,0,20,wood sorrel,oxst,1,7
+6/29/26,NH +OS,c,0,13,non,0,20,bedstraw,gamo,3,16
+6/29/26,NH +OS,c,0,13,non,0,20,creeping bent,agst,50,33
+6/29/26,NH +OS,c,0,13,non,0,20,purple vetch,vicr,3,36
+6/29/26,NH +OS,c,0,14,non,25,60,oregano,orvu,5,37
+6/29/26,NH +OS,c,0,14,non,25,60,daikon,rasa,24,8
+6/29/26,NH +OS,c,0,14,non,25,60,smooth bedstraw,gamo,8,12
+6/29/26,NH +OS,c,0,14,non,25,60,quack grass,elre,1,30
+6/29/26,NH +OS,c,0,14,non,25,60,Sedge,wsedge,50,22
+6/29/26,NH +OS,c,0,14,non,25,60,marsh horestail,eqpa,25,15
+6/29/26,NH +OS,c,0,15,nfix,0,50,daikon,rasa,32,6
+6/29/26,NH +OS,c,0,15,nfix,0,50,smooth bedstraw,gamo,20,20
+6/29/26,NH +OS,c,0,15,nfix,0,50,tickle grass,agsc,150,25
+6/29/26,NH + OS,c,1,0,non,15,10,oregano,orvu,10,22
+6/29/26,NH + OS,c,1,0,non,15,10,daikon,rasa,30,6
+6/29/26,NH + OS,c,1,0,non,15,10,bedstraw,gamo,13,20
+6/29/26,NH + OS,c,1,0,non,15,10,sensitive fern,onse,3,32
+6/29/26,NH + OS,c,1,0,non,15,10,wrinkle leaf,soru,3,40
+6/29/26,NH + OS,c,1,0,non,15,10,creeping bent ,agst,15,20
+6/29/26,NH + OS,c,1,0,non,15,10,blunt broom sedge,catr,10,15
+6/29/26,NH + OS,c,1,0,non,15,10,sheep sorrel,ruac,1,10
+6/29/26,NH + OS,c,1,0,non,15,10,lady fern,atan,1,24
+6/30/26,UGRAD,c,1,1,nfix,0,7,Daikon,rasa,19,5
+6/30/26,UGRAD,c,1,1,nfix,0,7,tall golden rod,soal,2,94
+6/30/26,UGRAD,c,1,1,nfix,0,7,wrinkle leaf golden rod,soru,3,61
+6/30/26,UGRAD,c,1,1,nfix,0,7,purple loostrife,lysa,5,52
+6/30/26,UGRAD,c,1,1,nfix,0,7,sensitive fern,onse,3,56
+6/30/26,UGRAD,c,1,1,nfix,0,7,common bedstraw,gamo,3,31
+6/30/26,UGRAD,c,1,2,nfix,0,11,Daikon,rasa,28,12
+6/30/26,UGRAD,c,1,2,nfix,0,11,tall golden rod,soal,7,104
+6/30/26,UGRAD,c,1,2,nfix,0,11,purple loostrife,lysa,2,43
+6/30/26,UGRAD,c,1,2,nfix,0,11,bedstraw,gamo,1,7
+6/30/26,UGRAD,c,1,2,nfix,0,11,sensitive fern,onse,5,23
+6/30/26,UGRAD,c,1,2,nfix,0,11,blunt broom sedge,catr,8,20
+6/30/26,UGRAD,c,1,2,nfix,0,11,oval sedge,caov,1,4
+6/30/26,UGRAD,c,1,3,non,1,20,strawberry,favi,1,6
+6/30/26,UGRAD,c,1,3,non,1,20,daikon,rasa,41,11
+6/30/26,UGRAD,c,1,3,non,1,20,tall golden rod,soal,3,51
+6/30/26,UGRAD,c,1,3,non,1,20,wrinkle leaf golden rod,soru,2,55
+6/30/26,UGRAD,c,1,3,non,1,20,purple loostrife,lysa,2,51
+6/30/26,UGRAD,c,1,3,non,1,20,sensitive fern,onse,4,62
+6/30/26,UGRAD,c,1,3,non,1,20,bedstraw,gamo,13,35
+6/30/26,UGRAD,c,1,3,non,1,20,purple vetch,civr,1,40
+6/30/26,UGRAD,c,1,3,non,1,20,Sedge,wsedge,1,32
+6/30/26,UGRAD,c,1,4,nfix,0,1,daikon,rasa,1,1
+6/30/26,UGRAD,c,1,4,nfix,0,1,tall golden rod,soal,13,144
+6/30/26,UGRAD,c,1,4,nfix,0,1,sensitive fern,onse,16,43
+6/30/26,UGRAD,c,1,4,nfix,0,1,favi,favi,1,17
+6/30/26,UGRAD,c,1,4,nfix,0,1,bedstraw,gamo,2,16
+6/30/26,UGRAD,c,1,5,non,0,17,daikon,rasa,29,10
+6/30/26,UGRAD,c,1,5,non,0,17,sensitive fern,onse,16,43
+6/30/26,UGRAD,c,1,5,non,0,17,bedstraw,gamo,6,20
+6/30/26,UGRAD,c,1,5,non,0,17,wrinkleleaf goldenrod,soru,19,74
+6/30/26,UGRAD,c,1,5,non,0,17,tall golden rode,soal,1,82
+6/30/26,UGRAD,c,1,5,non,0,17,quack grass,elre,2,21
+6/30/26,UGRAD,c,1,6,non,0,5,daikon,rasa,12,9
+6/30/26,UGRAD,c,1,6,non,0,5,tall goldenrod,soal,2,121
+6/30/26,UGRAD,c,1,6,non,0,5,wrinkleleaf goldenrod,soru,5,58
+6/30/26,UGRAD,c,1,6,non,0,5,sensitive fern,onse,6,51
+6/30/26,UGRAD,c,1,6,non,0,5,bedstraw,gamo,1,11
+6/30/26,UGRAD,c,1,6,non,0,5,razzberry,ruoc,1,10
+6/30/26,UGRAD,c,1,6,non,0,5,purple vetch,vicr,6,29
+6/30/26,UGRAD,c,1,6,non,0,5,quack grass,elre,5,15
+6/30/26,UGRAD,c,1,7,nfix,0,2,daikon,rasa,4,9
+6/30/26,UGRAD,c,1,7,nfix,0,2,path rush,jute,40,46
+6/30/26,UGRAD,c,1,7,nfix,0,2,bedstraw,gamo,5,28
+6/30/26,UGRAD,c,1,7,nfix,0,2,purple vetch,vicr,2,91
+6/30/26,UGRAD,c,1,7,nfix,0,2,tall goldenrod,soal,11,125
+6/30/26,UGRAD,c,1,7,nfix,0,2,sensitive fern,onse,4,23
+6/30/26,UGRAD,c,1,7,nfix,0,2,quack grass,elre,9,37
+6/30/26,NH + DH,c,1,8,nfix,0,13,daikon,rasa,20,6
+7/1/26,DH + NH,c,1,8,nfix,0,13,raspberry,ruoc,2,45
+7/1/26,DH + NH,c,1,8,nfix,0,13,sensitive fern,onse,9,64
+7/1/26,DH + NH,c,1,8,nfix,0,13,horsetail,eqar,4,19
+7/1/26,DH + NH,c,1,8,nfix,0,13,tall goldenrod,soal,1,109
+7/1/26,DH + NH,c,1,8,nfix,0,13,quack grass,elre,1,30
+7/1/26,DH + NH,c,1,9,non,10,20,daikon,rasa,18,9
+7/1/26,DH + NH,c,1,9,non,10,20,oregano,orvu,2,14
+7/1/26,DH + NH,c,1,9,non,10,20,pokeweed,phde,1,167
+7/1/26,DH + NH,c,1,9,non,10,20,bedstraw,gamo,12,10
+7/1/26,DH + NH,c,1,9,non,10,20,sensitive fern,onse,8,52
+7/1/26,DH + NH,c,1,10,non,45,5,oregano,orvu,12,48
+7/1/26,DH + NH,c,1,10,non,45,5,chives,alsc,15,33
+7/1/26,DH + NH,c,1,10,non,45,5,daikon,rasa,10,5
+7/1/26,DH + NH,c,1,10,non,45,5,tall goldenrod,soal,1,91
+7/1/26,DH + NH,c,1,10,non,45,5,sensitive fern,onse,2,39
+7/1/26,DH + NH,c,1,10,non,45,5,bedstraw,gamo,16,41
+7/1/26,DH + NH,c,1,10,non,45,5,quckgrass,elre,2,33
+7/1/26,DH + NH,c,1,11,nfix,0,5,daikon,rasa,7,5
+7/1/26,DH + NH,c,1,11,nfix,0,5,purple vetch,vicr,2,36
+7/1/26,DH + NH,c,1,11,nfix,0,5,tower mustard,tugi,1,121
+7/1/26,DH + NH,c,1,11,nfix,0,5,sensitive fern,onse,7,56
+7/1/26,DH + NH,c,1,11,nfix,0,5,quack grass,elre,30,59
+7/1/26,DH + NH,c,1,11,nfix,0,5,creeping bent ,agst,10,51
+7/1/26,DH + NH,c,1,11,nfix,0,5,blunt broom sedge,catr,5,25
+7/1/26,DH + NH,c,1,11,nfix,0,5,field horsetail,eqar,10,14
+7/1/26,NH + CR+EP,c,1,12,non,1,6,oregano,orvu,1,16
+7/1/26,NH + CR+EP,c,1,12,non,1,6,daikon,rasa,12,6
+7/1/26,NH + CR+EP,c,1,12,non,1,6,tall goldenrod,soal,3,85
+7/1/26,NH + CR+EP,c,1,12,non,1,6,smooth bedstraw,gamo,20,47
+7/1/26,NH + CR+EP,c,1,12,non,1,6,quack grass,elre,40,76
+7/1/26,NH + CR+EP,c,1,12,non,1,6,vetch,vicr,1,30
+7/1/26,NH + CR+EP,c,1,13,nfix,0,15,daikon,rasa,40,12
+7/1/26,NH + CR+EP,c,1,13,nfix,0,15,quack grass,elre,45,87
+7/1/26,NH + CR+EP,c,1,13,nfix,0,15,smooth bedstraw,vicr,1,28
+7/1/26,NH + CR+EP,c,1,13,nfix,0,15,smooth bedstraw,gamo,3,45
+7/1/26,NH + CR+EP,c,1,13,nfix,0,15,horsetail,eqar,1,49
+7/1/26,NH + CR+EP,c,1,14,nfix,0,5,daikon,rasa,12,7
+7/1/26,NH + CR+EP,c,1,14,nfix,0,5,smooth bedstraw,gamo,9,36
+7/1/26,NH + CR+EP,c,1,14,nfix,0,5,purple vetch,vicr,1,27
+7/1/26,NH + CR+EP,c,1,14,nfix,0,5,tickle grass,agsc,10,47
+7/1/26,NH + CR+EP,c,1,14,nfix,0,5,horsetail,eqar,1,12
+7/1/26,NH + CR+EP,c,1,14,nfix,0,5,quack grass,elre,30,55
+7/1/26,NH + CR+EP,c,1,15,non,35,20,horsetail,eqar,1,41
+7/1/26,NH + CR+EP,c,1,15,non,35,20,oregano,orvu,15,23
+7/1/26,NH + CR+EP,c,1,15,non,35,20,milkweed,assy,1,31
+7/1/26,NH + CR+EP,c,1,15,non,35,20,bedstraw,gamo,15,25
+7/1/26,NH + CR+EP,c,1,15,non,35,20,daikon,rasa,25,5
+7/1/26,NH + CR+EP,c,1,15,non,35,20,horsetail,eqar,3,17
+7/1/26,NH + CR+EP,c,1,15,non,35,20,tickle grass,agsc,10,27
+7/1/26,NH + CR+EP,c,1,15,non,35,20,quack grass,elre,5,43
+7/1/26,NH + CR+EP,c,2,15,non,57,4,oregano,orvu,33,33
+7/1/26,NH + CR+EP,c,2,15,non,57,4,daikon,rasa,10,10
+7/1/26,NH + CR+EP,c,2,15,non,57,4,smooth bedstraw,gamo,10,48
+7/1/26,NH + CR+EP,c,2,15,non,57,4,tickle grass,agsc,40,42
+7/1/26,NH + CR+EP,c,2,15,non,57,4,quack grass,elre,4,49
+7/1/26,NH + CR+EP,c,2,14,nfix,0,10,daikon,rasa,20,8
+7/1/26,NH + CR+EP,c,2,14,nfix,0,10,quack grass,elre,10,22
+7/1/26,NH + CR+EP,c,2,14,nfix,0,10,bedstraw,gamo,1,32
+7/1/26,NH + CR+EP,c,2,14,nfix,0,10,tickle grass,agsc,10,30
+7/1/26,NH + CR+EP,c,2,14,nfix,0,10,staghorn sumac,rhty,1,21
+7/1/26,NH + CR+EP,c,2,13,nfix,0,13,daikon,rasa,22,9
+7/1/26,NH + CR+EP,c,2,13,nfix,0,13,tall golden rod,soal,3,102
+7/1/26,NH + CR+EP,c,2,13,nfix,0,13,bedstraw,gamo,2,6
+7/1/26,NH + CR+EP,c,2,13,nfix,0,13,quack grass,elre,15,69
+7/1/26,NH + CR+EP,c,2,13,nfix,0,13,purple vetch,vicr,1,9
+7/1/26,NH + CR+EP,c,2,13,nfix,0,13,tickle grass,agsc,37,54
+7/1/26,NH + CR+EP,c,2,12,non,0,5,daikon,rasa,13,11
+7/1/26,NH + CR+EP,c,2,12,non,0,5,tall goldenrod,soal,3,123
+7/1/26,NH + CR+EP,c,2,12,non,0,5,lesser stitchwort,stgr,1,33
+7/1/26,NH + CR+EP,c,2,12,non,0,5,quack grass,elre,6,32
+7/1/26,NH + CR+EP,c,2,11,nfix,0,7,daikon,rasa,14,8
+7/1/26,NH + CR+EP,c,2,11,nfix,0,7,tall goldenrod,soal,3,119
+7/1/26,NH + CR+EP,c,2,11,nfix,0,7,blue stem goldenrod,sogi,2,101
+7/1/26,NH + CR+EP,c,2,11,nfix,0,7,bedstraw,gamo,5,23
+7/1/26,NH + CR+EP,c,2,11,nfix,0,7,purple vetch,vicr,1,12
+7/1/26,NH + CR+EP,c,2,11,nfix,0,7,tickle grass,agsc,20,43
+7/1/26,NH + CR+EP,c,2,11,nfix,0,7,quack grass,elre,10,66
+7/1/26,NH + CR+EP,c,2,11,nfix,0,7,stitchwart,stgr,1,18
+7/1/26,NH + CR+EP,c,2,10,non,0,1,daikon,rasa,5,9
+7/1/26,NH + CR+EP,c,2,10,non,0,1,tall goldenrod,soal,3,116
+7/1/26,NH + CR+EP,c,2,10,non,0,1,quack grass,elre,8,87
+7/1/26,NH + CR+EP,c,2,10,non,0,1,purple vetch,vicr,2,12
+7/1/26,NH + CR+EP,c,2,10,non,0,1,sensitive fern,onse,1,18
+7/1/26,NH + CR+EP,c,2,9,non,1,1,daikon,rasa,3,5
+7/1/26,NH + CR+EP,c,2,9,non,1,1,tall goldenrod,soal,5,127
+7/1/26,NH + CR+EP,c,2,9,non,1,1,bedstraw,gamo,1,6
+7/1/26,NH + CR+EP,c,2,9,non,1,1,oregano,orvu,2,9
+7/1/26,NH + CR+EP,c,2,8,nfix,0,8,daikon,rasa,14,10
+7/1/26,UGRAD,c,2,8,nfix,0,8,tall goldenrod,soal,4,122
+7/1/26,UGRAD,c,2,8,nfix,0,8,sensitive fern,onse,7,71
+7/1/26,UGRAD,c,2,8,nfix,0,8,orange hawksweed,piau,3,2
+7/1/26,UGRAD,c,2,8,nfix,0,8,blunt broom sedge,catr,7,104
+7/1/26,UGRAD,c,2,7,nfix,0,4,DAIKON,rasa,,5
+7/1/26,UGRAD,c,2,7,nfix,0,4,goldenrod,soal,4,137
+7/1/26,UGRAD,c,2,7,nfix,0,4,sensitive fern,onse,7,87
+7/1/26,UGRAD,c,2,7,nfix,0,4,blunt broom sedge,catr,10,46
+7/1/26,UGRAD,c,2,7,nfix,0,4,bedstraw,gamo,1,4
+7/1/26,UGRAD,c,2,7,nfix,0,4,wrinkle goldenleaf,soru,1,7
+7/1/26,UGRAD,c,2,6,non,1,13,oregano,orvu,,36
+7/1/26,UGRAD,c,2,6,non,1,13,daikon,rasa,20,24
+7/1/26,UGRAD,c,2,6,non,1,13,purple vetch,vicr,1,24
+7/1/26,UGRAD,c,2,6,non,1,13,tall goldenrod,soal,3,136
+7/1/26,UGRAD,c,2,6,non,1,13,sensitive fern,onse,6,7
+7/1/26,UGRAD,c,2,5,non,0,2,daikon,rasa,5,6
+7/1/26,UGRAD,c,2,5,non,0,2,wrinkleleaf goldenrod,soru,4,78
+7/1/26,UGRAD,c,2,5,non,0,2,purple loostrife,lysa,2,58
+7/1/26,UGRAD,c,2,5,non,0,2,tall goldenrod,soal,2,118
+7/1/26,UGRAD,c,2,5,non,0,2,quack grass,elre,6,92
+7/1/26,UGRAD,c,2,5,non,0,2,sesitive fern,onse,3,7
+7/1/26,UGRAD,c,2,5,non,0,2,bedstraw,gamo,10,52
+7/1/26,UGRAD,c,2,4,nfix,0,10,daikon,rasa,20,9
+7/1/26,UGRAD,c,2,4,nfix,0,10,purple loostrife,lysa,6,92
+7/1/26,UGRAD,c,2,4,nfix,0,10,wrinkle goldenrod,soru,9,108
+7/1/26,UGRAD,c,2,4,nfix,0,10,bedstraw,gamo,3,8
+7/1/26,UGRAD,c,2,3,non,0,3,daikon,rasa,12,8
+7/1/26,UGRAD,c,2,3,non,0,3,purple vetch,vicr,2,13
+7/1/26,UGRAD,c,2,3,non,0,3,purple loostrife,lysa,8,110
+7/1/26,UGRAD,c,2,3,non,0,3,tall goldenrod,soal,4,129
+7/1/26,UGRAD,c,2,3,non,0,3,sensitive fern,onse,2,13
+7/1/26,UGRAD,c,2,3,non,0,3,wrinkle goldenrod,soru,5,30
+7/1/26,UGRAD,c,2,3,non,0,3,tickle grass,agsc,14,21
+7/1/26,UGRAD,c,2,3,non,0,3,path rush,jute,10,57
+7/1/26,UGRAD,c,2,2,nfix,0,5,daikon,rasa,15,13
+7/1/26,UGRAD,c,2,2,nfix,0,5,blunt broom sedge,catr,9,55
+7/1/26,UGRAD,c,2,2,nfix,0,5,sensitive fern,onse,1,3
+7/1/26,UGRAD,c,2,1,nfix,0,10,daikon,rasa,10,18
+7/1/26,UGRAD,c,2,1,nfix,0,10,tall goldenrod,soal,3,37
+7/1/26,UGRAD,c,2,1,nfix,0,10,sensitive fern,onse,3,45
+7/1/26,UGRAD,c,2,1,nfix,0,10,blunt broom sedge,catr,4,43
+7/1/26,UGRAD,c,2,1,nfix,0,10,tickle grass,agsc,20,22
+7/1/26,UGRAD,c,2,0,non,0,30,daikon,rasa,28,11
+7/1/26,UGRAD,c,2,0,non,0,30,sensitive fern,onse,1,17
+7/1/26,UGRAD,c,2,0,non,0,30,quack grass,elre,1,23
+7/1/26,UGRAD,c,2,0,non,0,30,wrinkleleaf goldenrod,soru,1,5
+7/1/26,UGRAD,c,3,0,nfix,0,10,daikon,rasa,26,13
+7/1/26,UGRAD,c,3,0,nfix,0,10,american fox sedge,cavu,100,65
+7/1/26,UGRAD,c,3,0,nfix,0,10,sensitive fern,onse,1,47
+7/1/26,UGRAD,c,3,0,nfix,0,10,sheep sorrel,ruac,1,5
+7/1/26,UGRAD,c,3,1,non,0,20,daikon,rasa,30,6
+7/1/26,UGRAD,c,3,1,non,0,20,tickle grass,agsc,50,36
+7/1/26,UGRAD,c,3,1,non,0,20,bedstraw,gamo,20,20
+7/1/26,UGRAD,c,3,1,non,0,20,sensitive fern,onse,1,48
+7/1/26,UGRAD,c,3,1,non,0,20,blue stem goldenrod,sogi,1,39
+7/1/26,UGRAD,c,3,1,non,0,20,quack grass,elre,4,44
+7/1/26,UGRAD,c,3,2,non,0,3,daikon,rasa,9,6
+7/1/26,UGRAD,c,3,2,non,0,3,sensitive fern,onse,5,71
+7/1/26,UGRAD,c,3,2,non,0,3,blue stem goldenrod,sogi,10,82
+7/1/26,UGRAD,c,3,2,non,0,3,quack grass,elre,9,40
+7/1/26,UGRAD,c,3,3,nfix,0,3,daikon,rasa,12,4
+7/1/26,UGRAD,c,3,3,nfix,0,3,sensitive fern,onse,20,62
+7/1/26,UGRAD,c,3,3,nfix,0,3,blue stem goldenrod,sogi,4,52
+7/1/26,UGRAD,c,3,3,nfix,0,3,bedstraw,gamo,4,30
+7/1/26,UGRAD,c,3,4,non,0,1,daikons,rasa,7,13
+7/1/26,UGRAD,c,3,4,non,0,1,sensitive fern,onse,3,9
+7/1/26,UGRAD,c,3,4,non,0,1,tall goldenrod,soal,8,93
+7/1/26,UGRAD,c,3,4,non,0,1,purple loostrife,lysa,5,2
+7/1/26,UGRAD,c,3,5,nfix,0,5,daikon,rasa,12,8
+7/1/26,UGRAD,c,3,5,nfix,0,5,sensitive fern,onse,9,28
+7/1/26,UGRAD,c,3,5,nfix,0,5,purple loostrife,lysa,1,16
+7/1/26,UGRAD,c,3,5,nfix,0,5,tall goldenrod,soal,9,120
+7/1/26,UGRAD,c,3,6,nfix,0,5,daikons,rasa,12,9
+7/1/26,UGRAD,c,3,6,nfix,0,5,purple loostrife,lysa,9,95
+7/1/26,UGRAD,c,3,6,nfix,0,5,bedstraw,gamo,11,23
+7/1/26,UGRAD,c,3,6,nfix,0,5,quack grass,elre,20,59
+7/1/26,UGRAD,c,3,6,nfix,0,5,sensitive fern,onse,2,46
+7/1/26,UGRAD,c,3,7,non,3,5,oregano,orvu,6,21
+7/1/26,UGRAD,c,3,7,non,3,5,tall goldenrod,soal,8,14
+7/1/26,UGRAD,c,3,7,non,3,5,daikon,rasa,16,5
+7/1/26,UGRAD,c,3,7,non,3,5,sensitive fern,onse,3,51
+7/1/26,UGRAD,c,3,7,non,3,5,quack grass,elre,20,22
+7/1/26,UGRAD,c,3,7,non,3,5,purple vetch,vicr,4,75
+7/1/26,UGRAD,c,3,8,non,2,5,oregano,orvu,2,15
+7/1/26,UGRAD,c,3,8,non,2,5,daikon,rasa,11,6
+7/1/26,UGRAD,c,3,8,non,2,5,quackgrass,elre,2,40
+7/1/26,UGRAD,c,3,8,non,2,5,sensitive fern,onse,1,13
+7/1/26,UGRAD,c,3,8,non,2,5,bredstraw,gamo,1,5
+7/1/26,UGRAD,c,3,8,non,2,5,tall goldenrod,soal,10,104
+7/1/26,UGRAD,c,3,9,nfix,0,2,daikon,rasa,4,6
+7/1/26,UGRAD,c,3,9,nfix,0,2,sensitive fern,onse,7,56
+7/1/26,UGRAD,c,3,9,nfix,0,2,tall goldenrod,soal,3,111
+7/1/26,UGRAD,c,3,10,nifx,0,5,daikon,rasa ,11,8
+7/1/26,UGRAD,c,3,10,nifx,0,5,orange hawksweed,piau,1,1
+7/1/26,UGRAD,c,3,10,nifx,0,5,tall goldenrod,soal,7,127
+7/1/26,UGRAD,c,3,10,nifx,0,5,quack grass,elre,2,89
+7/1/26,UGRAD,c,3,11,non,0,15,daikon,rasa,23,6
+7/1/26,UGRAD,c,3,11,non,0,15,purple vetch,vicr,2,15
+7/1/26,UGRAD,c,3,11,non,0,15,quack grass,elre,15,53
+7/1/26,UGRAD,c,3,11,non,0,15,tickle grass,agsc,30,55
+7/1/26,UGRAD,c,3,11,non,0,15,bedstraw,gamo,1,13
+7/1/26,UGRAD,c,3,12,nfix,0,6,daikon,rasa,13,19
+7/1/26,UGRAD,c,3,12,nfix,0,6,sulfur cinquefoil,pore,6,67
+7/1/26,UGRAD,c,3,12,nfix,0,6,tall goldenrod,soal,4,56
+7/1/26,UGRAD,c,3,12,nfix,0,6,bedstraw,gamo,7,77
+7/1/26,UGRAD,c,3,12,nfix,0,6,quack grass,elre,15,44
+7/1/26,UGRAD,c,3,12,nfix,0,6,sensitive fern,onse,2,15
+7/1/26,UGRAD,c,3,12,nfix,0,6,tickle grass,agsc,15,10
+7/1/26,UGRAD,c,3,13,non,0,5,daikon,rasa,14,9
+7/1/26,UGRAD,c,3,13,non,0,5,bedstraw,gamo,1,29
+7/1/26,UGRAD,c,3,13,non,0,5,quackgrass,elre,6,37
+7/1/26,UGRAD,c,3,13,non,0,5,horsetail,eqar,2,15
+7/1/26,UGRAD,c,3,13,non,0,5,tall goldenrod,soal,2,123
+7/1/26,UGRAD,c,3,14,non,0,4,daikon,rasa,9,6
+7/1/26,UGRAD,c,3,14,non,0,4,staghorn sumac,rhty,4,73
+7/1/26,UGRAD,c,3,14,non,0,4,horsetail,eqar,20,21
+7/1/26,UGRAD,c,3,14,non,0,4,blunt broom sedge,catr,3,83
+7/1/26,UGRAD,c,3,14,non,0,4,bedstraw,gamo,3,35
+7/1/26,UGRAD,c,3,14,non,0,4,quack grass,elre,20,21
+7/1/26,UGRAD,c,3,15,nfix,0,5,daikons,rasa,13,8
+7/1/26,UGRAD,c,3,15,nfix,0,5,quackgrass,elre,15,53
+7/1/26,UGRAD,c,3,15,nfix,0,5,tickle grass,agsc,30,55
+7/1/26,UGRAD,c,3,15,nfix,0,5,bedstraw,gamo,1,13
+7/1/26,UGRAD,c,4,0,nfix,0,5,daikon,rasa,10,6
+7/1/26,UGRAD,c,4,0,nfix,0,5,purple loostrife,lysa,3,49
+7/1/26,UGRAD,c,4,0,nfix,0,5,blue stem goldenrod,sogi,1,64
+7/1/26,UGRAD,c,4,0,nfix,0,5,wood sorrel,oxst,10,14
+7/1/26,UGRAD,c,4,0,nfix,0,5,tickle grass,agsc,120,42
+7/1/26,UGRAD,c,4,0,nfix,0,5,strawberry,favi,5,0
+7/1/26,UGRAD,c,4,1,non,0,10,daikon,rasa,10,9
+7/1/26,UGRAD,c,4,1,non,0,10,tall goldenrod ,soal,5,141
+7/1/26,UGRAD,c,4,1,non,0,10,sensitive fern,onse,23,80
+7/1/26,UGRAD,c,4,1,non,0,10,quack grass,elre,1,50
+7/1/26,UGRAD,c,4,2,non,0,15,daikon,rasa,16,8
+7/1/26,UGRAD,c,4,2,non,0,15,purple loostrife,lysa,2,98
+7/1/26,UGRAD,c,4,2,non,0,15,tall goldenrod,soal,3,140
+7/1/26,UGRAD,c,4,2,non,0,15,sensitive fern,onse,1,55
+7/1/26,UGRAD,c,4,2,non,0,15,bedstraw,gamo,5,20
+7/1/26,UGRAD,c,4,3,nfix,0,7,daikon,rasa,10,9
+7/1/26,UGRAD,c,4,3,nfix,0,7,sensitive fern,onse,30,85
+7/1/26,UGRAD,c,4,3,nfix,0,7,blue stem goldenrod,sogi,1,74
+7/1/26,UGRAD,c,4,3,nfix,0,7,horsetail ,eqar,1,4
+7/1/26,UGRAD,c,4,4,non,0,10,daikon,rasa,17,7
+7/1/26,UGRAD,c,4,4,non,0,10,tall goldenrod ,soal,3,140
+7/1/26,UGRAD,c,4,4,non,0,10,sensitive fern,onse,5,41
+7/1/26,UGRAD,c,4,4,non,0,10,white tinged sedge,caal,20,22
+7/1/26,UGRAD,c,4,4,non,0,10,bedstraw,gamo,2,15
+7/1/26,UGRAD,c,4,5,nfix,0,12,daikon,rasa,20,10
+7/1/26,UGRAD,c,4,5,nfix,0,12,wrinkle leaf,soru,2,102
+7/1/26,UGRAD,c,4,5,nfix,0,12,purple loostrife,lysa,14,66
+7/1/26,UGRAD,c,4,5,nfix,0,12,sensitive fern,onse,2,58
+7/1/26,UGRAD,c,4,5,nfix,0,12,bedstraw,gamo,3,17
+7/1/26,UGRAD,c,4,5,nfix,0,12,horsetail,eqar,4,22
+7/1/26,UGRAD,c,4,6,nfix,0,7,daikon,rasa,2,11
+7/1/26,UGRAD,c,4,6,nfix,0,7,purple loostrife,lysa,8,107
+7/1/26,UGRAD,c,4,6,nfix,0,7,tall goldenrod,soal,3,130
+7/1/26,UGRAD,c,4,6,nfix,0,7,quack grass,elre,6,20
+7/1/26,UGRAD,c,4,7,non,0,10,diakon,rasa,20,10
+7/1/26,UGRAD,c,4,7,non,0,10,vetch,vicr,1,29
+7/1/26,UGRAD,c,4,7,non,0,10,cinnamon fern,osci,3,40
+7/1/26,UGRAD,c,4,7,non,0,10,tall golden,soal,9,117
+7/1/26,UGRAD,c,4,8,non,8,5,oregano,orvu,10,43
+7/1/26,UGRAD,c,4,8,non,8,5,daikon,rasa,17,10
+7/1/26,UGRAD,c,4,8,non,8,5,tall goldenrod,soal,4,134
+7/1/26,UGRAD,c,4,8,non,8,5,sensitive fern,onse,7,70
+7/1/26,UGRAD,c,4,8,non,8,5,quack grass,elre,4,22
+7/1/26,UGRAD,c,4,9,nfix,0,10,daikon,rasa,12,9
+7/1/26,UGRAD,c,4,9,nfix,0,10,tall goldenrod,soal,4,98
+7/1/26,UGRAD,c,4,9,nfix,0,10,sensitive fern,onse,5,63
+7/1/26,UGRAD,c,4,9,nfix,0,10,bedstraw,gamo,3,20
+7/1/26,UGRAD,c,4,10,nfix,0,3,daikon,rasa,7,9
+7/1/26,UGRAD,c,4,10,nfix,0,3,bedstraw,gamo,8,53
+7/1/26,UGRAD,c,4,10,nfix,0,3,tall goldenrod,soal,2,138
+7/1/26,UGRAD,c,4,10,nfix,0,3,sensitive fern,onse,8,54
+7/1/26,UGRAD,c,4,10,nfix,0,3,purple vetch,vicr,2,82
+7/1/26,UGRAD,c,4,10,nfix,0,3,tickle grass,agsc,17,20
+7/1/26,UGRAD,c,4,11,non,60,15,oregano,orvu,20,40
+7/1/26,UGRAD,c,4,11,non,60,15,diakons,rasa,10,5
+7/1/26,UGRAD,c,4,11,non,60,15,purple vetch,vicr,2,37
+7/1/26,UGRAD,c,4,11,non,60,15,tall goldenrod,soal,5,128
+7/1/26,UGRAD,c,4,11,non,60,15,quack grass,elre,20,75
+7/1/26,UGRAD,c,4,12,nfix,0,5,daikon,rasa,8,9
+7/1/26,UGRAD,c,4,12,nfix,0,5,tall goldenrod,soal,7,146
+7/1/26,UGRAD,c,4,12,nfix,0,5,quack grass,elre,30,105
+7/1/26,UGRAD,c,4,13,non,62,6,oregano,orvu,25,66
+7/1/26,UGRAD,c,4,13,non,62,6,tall goldenrod,soal,3,152
+7/1/26,UGRAD,c,4,13,non,62,6,daikon,rasa,12,9
+7/1/26,UGRAD,c,4,13,non,62,6,sulfur cinquefoil,pore,1,15
+7/1/26,UGRAD,c,4,13,non,62,6,bedstraw,gamo,9,41
+7/1/26,UGRAD,c,4,13,non,62,6,quack grass,elre,20,39
+7/1/26,UGRAD,c,4,14,non,25,15,oregano,orvu,6,36
+7/1/26,UGRAD,c,4,14,non,25,15,daikon,rasa,10,5
+7/1/26,UGRAD,c,4,14,non,25,15,purple vetch,vicr,2,37
+7/1/26,UGRAD,c,4,14,non,25,15,tall goldenrod,soal,5,128
+7/1/26,UGRAD,c,4,14,non,25,15,quackgrass,elre,10,72
+7/1/26,UGRAD,c,4,15,nfix,0,40,daikon,rasa,25,10
+7/1/26,UGRAD,c,4,15,nfix,0,40,bedstraw,gamo,40,38
+7/1/26,UGRAD,c,4,15,nfix,0,40,quack grass,elre,20,55
+7/2/26,EP+NH,c,5,0,non,12,5,chives,alsc,4,54
+7/2/26,EP+NH,c,5,0,non,12,5,strawberry,favi,3,10
+7/2/26,EP+NH,c,5,0,non,12,5,daikon,rasa,12,9
+7/2/26,EP+NH,c,5,0,non,12,5,bedstraw,gamo,15,72
+7/2/26,EP+NH,c,5,0,non,12,5,gigantic goldenrod,sogi,3,92
+7/2/26,EP+NH,c,5,0,non,12,5,purple loostrife,lysa,9,101
+7/2/26,EP+NH,c,5,0,non,12,5,white tinged sedge,caal,7,34
+7/2/26,CR+OS,c,5,1,nfix,0,5,daikons,rasa,15,6
+7/2/26,CR+OS,c,5,1,nfix,0,5,giant goldenrod,sogi,11,107
+7/2/26,CR+OS,c,5,1,nfix,0,5,purple loostrife,lysa,2,97
+7/2/26,CR+OS,c,5,1,nfix,0,5,sensitive fern,onse,8,67
+7/2/26,CR+OS,c,5,1,nfix,0,5,quack grass,elre,15,33
+7/2/26,CR+OS,c,5,1,nfix,0,5,purple vetch,vicr,1,10
+7/2/26,CR+OS,c,5,2,nfix,0,7,daikon,rasa,27,9
+7/2/26,CR+OS,c,5,2,nfix,0,7,gigantic goldenrod,sogi,8,98
+7/2/26,CR+OS,c,5,2,nfix,0,7,sensitive fern,onse,3,73
+7/2/26,CR+OS,c,5,2,nfix,0,7,cinnamon fern,osci,10,62
+7/2/26,CR+OS,c,5,2,nfix,0,7,bedstraw,gamo,4,18
+7/2/26,EP+NH,c,5,3,non,0,3,daikon,rasa,7,7
+7/2/26,EP+NH,c,5,3,non,0,3,sensitive fern,onse,20,77
+7/2/26,EP+NH,c,5,3,non,0,3,bedstraw,gamo,5,23
+7/2/26,EP+NH,c,5,3,non,0,3,tall goldenrod,soal,2,118
+7/2/26,EP+NH,c,5,3,non,0,3,cinnamon fern,osci,3,79
+7/2/26,CR +OS,c,5,4,nifix,0,5,daikon,rasa,13,9
+7/2/26,CR +OS,c,5,4,nifix,0,5,sensitive fern,onse,11,32
+7/2/26,CR +OS,c,5,4,nifix,0,5,cleavers,gaap,5,26
+7/2/26,CR +OS,c,5,4,nifix,0,5,blunt broom,catr,25,32
+7/2/26,CR +OS,c,5,4,nifix,0,5,purple loostrife ,lysa,6,70
+7/2/26,EP+NH,c,5,5,non,0,7,daikon,rasa,15,7
+7/2/26,EP+NH,c,5,5,non,0,7,white tinged sedge,caal,47,37
+7/2/26,EP+NH,c,5,5,non,0,7,tall goldenrod,soal,4,154
+7/2/26,EP+NH,c,5,5,non,0,7,purple loostrife,lysa,3,82
+7/2/26,EP+NH,c,5,6,non,0,5,daikon,rasa,12,8
+7/2/26,EP+NH,c,5,6,non,0,5,purple loostrife,lysa,5,111
+7/2/26,EP+NH,c,5,6,non,0,5,tall goldenrod,soal,7,135
+7/2/26,EP+NH,c,5,6,non,0,5,white tinged sedge,caal,33,27
+7/2/26,CR+OS,c,5,7,nfix,0,3,daikons,rasa,7,10
+7/2/26,CR+OS,c,5,7,nfix,0,3,tall goldenrod,soal,9,137
+7/2/26,CR+OS,c,5,7,nfix,0,3,sedge,wsedge,8,22
+7/2/26,CR+OS,c,5,7,nfix,0,3,giant goldenrod,sogi,2,136
+7/2/26,EP+NH,c,5,8,nfix,0,5,daikon,rasa,11,9
+7/2/26,EP+NH,c,5,8,nfix,0,5,bedstraw,gamo,11,25
+7/2/26,EP+NH,c,5,8,nfix,0,5,sensitive fern,onse,4,64
+7/2/26,EP+NH,c,5,8,nfix,0,5,tall goldenrod,soal,5,15
+7/2/26,CR+OS,c,5,9,non,0,2,daikon,rasa,4,5
+7/2/26,CR+OS,c,5,9,non,0,2,tall goldenrod,soal,6,143
+7/2/26,CR+OS,c,5,9,non,0,2,sensitive fern,onse,11,92
+7/2/26,CR+OS,c,5,9,non,0,2,bedstraw,gamo,10,45
+7/2/26,CR+OS,c,5,9,non,0,2,purple loostrife,lysa,2,55
+7/2/26,CR+OS,c,5,9,non,0,2,Forked catchfly,sidi,1,133
+7/2/26,EP + NH,c,5,10,non,12,5,oregano,orvu,12,45
+7/2/26,EP + NH,c,5,10,non,12,5,daikon,rasa,15,6
+7/2/26,EP + NH,c,5,10,non,12,5,tall goldenrod,soal,4,128
+7/2/26,EP + NH,c,5,10,non,12,5,sensitive fern,onse,9,74
+7/2/26,EP + NH,c,5,10,non,12,5,bedstraw,gamo,10,45
+7/2/26,EP + NH,c,5,10,non,12,5,horsetail,eqar,1,12
+7/2/26,EP + NH,c,5,10,non,12,5,white tinged sedge,caal,5,18
+7/2/26,CR +OS,c,5,11,nfix,0,7,daikon,rasa,9,10
+7/2/26,CR +OS,c,5,11,nfix,0,7,tall goldenrod,soal,5,160
+7/2/26,CR +OS,c,5,11,nfix,0,7,sensitive fern,onse,5,51
+7/2/26,CR +OS,c,5,11,nfix,0,7,bedstraw,gamo,9,55
+7/2/26,CR +OS,c,5,11,nfix,0,7,sedge ,wsedge,12,28
+7/2/26,CR +OS,c,5,12,non,15,10,oregano,orvu,9,22
+7/2/26,CR +OS,c,5,12,non,15,10,diakon,rasa,24,11
+7/2/26,CR +OS,c,5,12,non,15,10,tall goldenrod,soal,3,154
+7/2/26,CR +OS,c,5,12,non,15,10,sulfur cinquefoil,pore,2,48
+7/2/26,CR +OS,c,5,12,non,15,10,purple loostrife,lysa,1,57
+7/2/26,CR +OS,c,5,12,non,15,10,smooth vetch,vite,3,35
+7/2/26,CR +OS,c,5,12,non,15,10,bedstraw,gamo,3,18
+7/2/26,CR +OS,c,5,12,non,15,10,American fox sedge,cavu,10,15
+7/2/26,CR +OS,c,5,12,non,15,10,chives,alsc,2,17
+7/2/26,EP+NH,c,5,13,nfix,0,17,daikon,rasa,25,10
+7/2/26,EP+NH,c,5,13,nfix,0,17,purple vetch,vica,5,74
+7/2/26,EP+NH,c,5,13,nfix,0,17,tall goldenrod,soal,5,159
+7/2/26,EP+NH,c,5,13,nfix,0,17,quack grass,elre,11,87
+7/2/26,EP+NH,c,5,14,nfix,0,6,daikon,rasa,15,12
+7/2/26,EP+NH,c,5,14,nfix,0,6,horsetail,eqar,19,34
+7/2/26,EP+NH,c,5,14,nfix,0,6,tal goldenrod,soal,1,64
+7/2/26,EP+NH,c,5,14,nfix,0,6,quack grass,elre,7,85
+7/2/26,EP+NH,c,5,14,nfix,0,6,bedstraw,gamo,14,34
+7/2/26,EP+NH,c,5,14,nfix,0,6,clammy ground cherry,phhe,1,24
+7/2/26,CR + OS,c,5,15,non,15,20,oregano,orvu,10,32
+7/2/26,CR + OS,c,5,15,non,15,20,sulfer cinquefoil,pore,1,15
+7/2/26,CR + OS,c,5,15,non,15,20,daikon,rasa,27,9
+7/2/26,CR + OS,c,5,15,non,15,20,horsetail,eqar,6,19
+7/2/26,CR + OS,c,5,15,non,15,20,bedstraw,gamo,15,51
+7/2/26,NH+OS+EP,c,6,0,non,0,7,daikon,rasa,17,9
+7/2/26,NH+OS+EP,c,6,0,non,0,7,bestraw,gamo,14,33
+7/2/26,NH+OS+EP,c,6,0,non,0,7,wrinkle leaf,soru,3,90
+7/2/26,NH+OS+EP,c,6,0,non,0,7,sensitive fern,onse,6,84
+7/2/26,NH+OS+EP,c,6,0,non,0,7,rough meadow grass,potr,50,40
+7/2/26,NH+OS+EP,c,6,1,nfix,0,5,daikon,rasa,15,11
+7/2/26,NH+OS+EP,c,6,1,nfix,0,5,sensitive fern,onse,4,41
+7/2/26,NH+OS+EP,c,6,1,nfix,0,5,royal fern,sre,21,96
+7/2/26,NH+OS+EP,c,6,2,nfix,0,1,daikon,rasa,5,5
+7/2/26,NH+OS+EP,c,6,2,nfix,0,1,giant goldenrod,sogi,5,100
+7/2/26,NH+OS+EP,c,6,2,nfix,0,1,cinnamon fern,osci,16,90
+7/2/26,NH+OS+EP,c,6,2,nfix,0,1,sensitive fern,onse,2,90
+7/2/26,NH+OS+EP,c,6,3,non,1,10,daikon,rasa,22,7
+7/2/26,NH+OS+EP,c,6,3,non,1,10,oregano,orvu,3,12
+7/2/26,NH+OS+EP,c,6,3,non,1,10,purple loostrife,lysa,7,80
+7/2/26,NH+OS+EP,c,6,3,non,1,10,giant goldenrod,sogi,2,109
+7/2/26,NH+OS+EP,c,6,3,non,1,10,sensitive fern,onse,11,69
+7/2/26,NH+OS+EP,c,6,4,nfix,0,10,daikon,rasa,27,8
+7/2/26,NH+OS+EP,c,6,4,nfix,0,10,bedstraw,gamo,5,20
+7/2/26,NH+OS+EP,c,6,4,nfix,0,10,sensitive fern,onse,7,90
+7/2/26,NH+OS+EP,c,6,4,nfix,0,10,cinnamon fern,osci,18,71
+7/2/26,NH+OS+EP,c,6,5,non,0,8,daikon,rasa,17,8
+7/2/26,NH+OS+EP,c,6,5,non,0,8,purple loostrife,lysa,7,98
+7/2/26,NH+OS+EP,c,6,5,non,0,8,tall goldenrod,soal,6,93
+7/2/26,NH+OS+EP,c,6,5,non,0,8,sensitive fern,onse,4,17
+7/2/26,NH+OS+EP,c,6,5,non,0,8,purple vetch,vicr,2,13
+7/2/26,NH+OS+EP,c,6,5,non,0,8,bedstraw,gamo,3,7
+7/2/26,NH+OS+EP,c,6,5,non,0,8,blunt broom,catr,11,23
+7/2/26,NH+OS+EP,c,6,6,non,2,10,oregano ,orvu,2,22
+7/2/26,NH+OS+EP,c,6,6,non,2,10,daikon,rasa,21,7
+7/2/26,NH+OS+EP,c,6,6,non,2,10,tall goldenrod,soal,8,125
+7/2/26,NH+OS+EP,c,6,6,non,2,10,bedstraw,gamo,7,24
+7/2/26,NH+OS+EP,c,6,6,non,2,10,purple loostrife,lysa,1,66
+7/2/26,NH+OS+EP,c,6,6,non,2,10,blunt broom,catr,10,18
+7/2/26,NH+OS+EP,c,6,7,nfix,0,4,royal fern,osre,6,102
+7/2/26,NH+OS+EP,c,6,7,nfix,0,4,daikon,rasa,6,6
+7/2/26,NH+OS+EP,c,6,7,nfix,0,4,tall goldenrod,soal,5,122
+7/2/26,NH+OS+EP,c,6,7,nfix,0,4,"blunt broom,",catr,7,19
+7/2/26,NH+OS+EP,c,6,8,nfix,0,0.5,daikon,rasa,2,4
+7/2/26,NH+OS+EP,c,6,8,nfix,0,0.5,tall goldenrod,soal,3,122
+7/2/26,NH+OS+EP,c,6,8,nfix,0,0.5,purple loostrife,lysa,5,99
+7/2/26,NH+OS+EP,c,6,8,nfix,0,0.5,sensitive fern,onse,3,43
+7/2/26,NH+OS+EP,c,6,8,nfix,0,0.5,bedstraw,gamo,7,48
+7/2/26,NH+OS+EP,c,6,9,non,0,3,daikon,rasa,8,8
+7/2/26,NH+OS+EP,c,6,9,non,0,3,tall goldenrod,soal,8,142
+7/2/26,NH+OS+EP,c,6,9,non,0,3,sensitive fern,onse,17,45
+7/2/26,NH+OS+EP,c,6,9,non,0,3,bedstraw,gamo,16,19
+7/2/26,NH+OS+EP,c,6,10,non,0,5,daikon,rasa,9,9
+7/2/26,NH+OS+EP,c,6,10,non,0,5,tall,soal,4,148
+7/2/26,NH+OS+EP,c,6,10,non,0,5,sensitive fern,onse,6,35
+7/2/26,NH+OS+EP,c,6,10,non,0,5,bedstraw,gamo,3,6
+7/2/26,NH+OS+EP,c,6,11,nfix,0,5,daikon,rasa,8,8
+7/2/26,NH+OS+EP,c,6,11,nfix,0,5,tall goldenrod,soal,4,147
+7/2/26,NH+OS+EP,c,6,11,nfix,0,5,smooth vetch,vite,2,21
+7/2/26,NH+OS+EP,c,6,11,nfix,0,5,quack grass,elre,5,49
+7/2/26,NH+OS+EP,c,6,11,nfix,0,5,blunt broom sedge,catr,30,40
+7/2/26,NH+OS+EP,c,6,12,non,80,30,oregano,orvu,22,45
+7/2/26,NH+OS+EP,c,6,12,non,80,30,daikon,rasa,45,13
+7/2/26,NH+OS+EP,c,6,12,non,80,30,horsetail,eqar,2,23
+7/2/26,NH+OS+EP,c,6,12,non,80,30,tall ,soal,3,120
+7/2/26,NH+OS+EP,c,6,12,non,80,30,bedstraw,gamo,9,15
+7/2/26,NH+OS+EP,c,6,12,non,80,30,stitch wort,stgr,7,20
+7/2/26,NH+OS+EP,c,6,12,non,80,30,smooth vetch,vite,2,12
+7/2/26,NH+OS+EP,c,6,13,nfix,0,10,daikon,rasa,11,9
+7/2/26,NH+OS+EP,c,6,13,nfix,0,10,tall ,soal,5,112
+7/2/26,NH+OS+EP,c,6,13,nfix,0,10,purple vetch,vicr,1,38
+7/2/26,NH+OS+EP,c,6,13,nfix,0,10,smooth vetch,vite,1,39
+7/2/26,NH+OS+EP,c,6,13,nfix,0,10,creeping bent,agca,4,84
+7/2/26,NH+OS+EP,c,6,13,nfix,0,10,horsetail,eqar,2,20
+7/2/26,NH+OS+EP,c,6,13,nfix,0,10,bedstraw,gamo,17,32
+7/2/26,NH+OS+EP,c,6,13,nfix,0,10,stitchwart,stgr,2,24\
+7/2/26,NH+OS+EP,c,6,14,nfix,0,20,daikon,rasa,11,10
+7/2/26,NH+OS+EP,c,6,14,nfix,0,20,bedstraw,gamo,3,19
+7/2/26,NH+OS+EP,c,6,14,nfix,0,20,purple vetch,vicr,4,9
+7/2/26,NH+OS+EP,c,6,14,nfix,0,20,clammy ground cherry,phhe,3,13
+7/2/26,NH+OS+EP,c,6,14,nfix,0,20,blunt broom,catr,5,13
+7/2/26,NH+OS+EP,c,6,15,non,0,5,daikon,rasa,13,10
+7/2/26,NH+OS+EP,c,6,15,non,0,5,bedstraw,gamo,13,17
+7/2/26,NH+OS+EP,c,6,15,non,0,5,milkweed,assy,1,67
+7/2/26,NH+OS+EP,c,6,15,non,0,5,clammy ground cherry,phhe,2,50
+7/2/26,DH +NH,c,7,0,nfix,0,14,daikon,rasa,25,12
+7/2/26,DH +NH,c,7,0,nfix,0,14,bedstraw,gamo,9,84
+7/2/26,DH +NH,c,7,0,nfix,0,14,cinnamon fern,osci,7,28
+7/2/26,DH +NH,c,7,0,nfix,0,14,sensitive fern,onse,3,76
+7/2/26,DH +NH,c,7,0,nfix,0,14,purple loostrife strife,lysa,16,89
+7/2/26,DH +NH,c,7,1,non,0,4,daikon,rasa,10,8
+7/2/26,DH +NH,c,7,1,non,0,4,sensitive fern,onse,14,71
+7/2/26,DH +NH,c,7,1,non,0,4,royal lady fern,atan,4,99
+7/2/26,DH +NH,c,7,1,non,0,4,interupting fern,oscl,6,78
+7/2/26,DH +NH,c,7,2,non,0,10,daikon,rasa,20,10
+7/2/26,DH +NH,c,7,2,non,0,10,sensitive fern,onse,10,65
+7/2/26,DH +NH,c,7,2,non,0,10,tall golden rod,soal,2,96
+7/2/26,DH +NH,c,7,2,non,0,10,cinnamon fern,osci,7,88
+7/2/26,DH +NH,c,7,3,nfix,0,2,daikon,rasa,5,7
+7/2/26,DH +NH,c,7,3,nfix,0,2,sensitive fern,onse,11,81
+7/2/26,DH +NH,c,7,3,nfix,0,2,soft rush,juef,23,100
+7/2/26,DH +NH,c,7,3,nfix,0,2,quack grass,elre,7,50
+7/2/26,DH +NH,c,7,3,nfix,0,2,bedstraw,gamo,8,23
+7/2/26,DH +NH,c,7,4,non,0,6,daikon,rasa,12,7
+7/2/26,DH +NH,c,7,4,non,0,6,purple loostrife,lysa,8,74
+7/2/26,DH +NH,c,7,4,non,0,6,quack grass,elre,14,80
+7/2/26,DH +NH,c,7,5,nfix,0,2,daikon,rasa,6,7
+7/2/26,DH +NH,c,7,5,nfix,0,2,tall goldenrod,soal,2,103
+7/2/26,DH +NH,c,7,5,nfix,0,2,purple loostrife ,lysa,12,80
+7/2/26,DH +NH,c,7,5,nfix,0,2,wood sorrel,oxst,5,4
+7/2/26,DH +NH,c,7,5,nfix,0,2,quack grass,elre,10,90
+7/2/26,DH +NH,c,7,5,nfix,0,2,blunt broom sedge,catr,40,47
+7/2/26,DH +NH,c,7,6,nfix,0,5,daikon,rasa,12,10
+7/2/26,DH +NH,c,7,6,nfix,0,5,purple loostrife,lysa,6,85
+7/2/26,DH +NH,c,7,6,nfix,0,5,sensitive fern,onse,1,75
+7/2/26,DH +NH,c,7,6,nfix,0,5,poke weed,phde,10,137
+7/2/26,DH +NH,c,7,6,nfix,0,5,blunt broom sedge,catr,4,18
+7/2/26,DH +NH,c,7,6,nfix,0,5,field horsetail,eqar,1,12
+7/2/26,DH +NH,c,7,6,nfix,0,5,quack grass,elre,6,56
+7/2/26,DH +NH,c,7,7,non,8,6,oregano,orvu,6,10
+7/2/26,DH +NH,c,7,7,non,8,6,daikon,rasa,12,8
+7/2/26,DH +NH,c,7,7,non,8,6,sensitive fern,onse,8,98
+7/2/26,DH +NH,c,7,7,non,8,6,purple loostrife,lysa,2,66
+7/2/26,DH +NH,c,7,7,non,8,6,tall goldenrod,soal,3,105
+7/2/26,DH +NH,c,7,7,non,8,6,giant goldenrod,sogi,3,105
+7/2/26,DH +NH,c,7,8,non,0,8,daikon,rasa,18,10
+7/2/26,DH +NH,c,7,8,non,0,8,gaint goldenrod,sogi,1,106
+7/2/26,DH +NH,c,7,8,non,0,8,sensitive fern,onse,7,83
+7/2/26,DH +NH,c,7,8,non,0,8,tall goldenrod,soal,1,110
+7/2/26,DH +NH,c,7,8,non,0,8,purple loostrife,lysa,7,71
+7/2/26,DH +NH,c,7,8,non,0,8,quack grass,elre,15,106
+7/2/26,DH +NH,c,7,9,nfix,0,2,daikon,rasa,5,7
+7/2/26,DH +NH,c,7,9,nfix,0,2,sensitive fern,onse,6,89
+7/2/26,DH +NH,c,7,9,nfix,0,2,tall goldenrod,soal,4,140
+7/2/26,DH +NH,c,7,9,nfix,0,2,quack grass,elre,9,62
+7/2/26,DH +NH,c,7,10,nfix,5,3,daikon,rasa,6,7
+7/2/26,DH +NH,c,7,10,nfix,5,3,sensitive fern,onse,6,70
+7/2/26,DH +NH,c,7,10,nfix,5,3,tall goldenrod,soal,5,153
+7/2/26,DH +NH,c,7,10,nfix,5,3,lupin,lupe,1,26
+7/2/26,DH +NH,c,7,10,nfix,5,3,quack grass,elre,6,67
+7/2/26,DH +NH,c,7,11,non,4,3,oregano,orvu,5,41
+7/2/26,DH +NH,c,7,11,non,4,3,daikon,rasa,6,7
+7/2/26,DH +NH,c,7,11,non,4,3,sensitive fern,onse,4,68
+7/2/26,DH +NH,c,7,11,non,4,3,purple vetch,vicr,2,77
+7/2/26,DH +NH,c,7,11,non,4,3,tall golden rod,soal,7,138
+7/2/26,DH +NH,c,7,11,non,4,3,bedstraw,gamo,3,20
+7/2/26,DH +NH,c,7,11,non,4,3,chives,alsc,5,22
+7/2/26,DH +NH,c,7,12,nfix,0,5,daikon,rasa,10,10
+7/2/26,DH +NH,c,7,12,nfix,0,5,tall goldenrod,soal,4,160
+7/2/26,DH +NH,c,7,12,nfix,0,5,bedstraw,gamo,10,27
+7/2/26,DH +NH,c,7,12,nfix,0,5,horsetail,eqar,8,18
+7/2/26,DH +NH,c,7,12,nfix,0,5,meadow spikemoss,seap,30,1
+7/2/26,DH +NH,c,7,13,nfix,75,16,oregano,orvu,32,65
+7/2/26,DH +NH,c,7,13,nfix,75,16,bedstraw,gamo,7,37
+7/2/26,DH +NH,c,7,13,nfix,75,16,daikon,rasa,30,11
+7/2/26,DH +NH,c,7,13,nfix,75,16,tall golden rod,soal,2,148
+7/2/26,DH +NH,c,7,13,nfix,75,16,purple vetch,vicr,1,60
+7/2/26,DH +NH,c,7,14,non,5,15,oregano,orvu,4,39
+7/2/26,DH +NH,c,7,14,non,5,15,daikon,rasa,27,10
+7/2/26,DH +NH,c,7,14,non,5,15,tall goldenrod,soal,2,122
+7/2/26,DH +NH,c,7,14,non,5,15,purple vetch,vicr,2,57
+7/2/26,DH +NH,c,7,14,non,5,15,field horsetail,eqar,7,22
+7/2/26,DH +NH,c,7,14,non,5,15,bedstraw,gamo,5,23
+7/2/26,DH +NH,c,7,14,non,5,15,clammy ground cherry,phhe,2,33
+7/2/26,DH +NH,c,7,15,nfix,0,7,daikon,rasa,15,10
+7/2/26,DH +NH,c,7,15,nfix,0,7,milkweed,assy,1,52
+7/2/26,DH +NH,c,7,15,nfix,0,7,tall goldenrod,soal,2,94
+7/2/26,DH +NH,c,7,15,nfix,0,7,tickle grass,agsc,30,34
+7/2/26,DH +NH,c,7,15,nfix,0,7,field horsetail,eqar,2,18
+7/2/26,DH +NH,c,7,15,nfix,0,7,stitchwart,stgr,10,27
+7/2/26,DH +NH,c,7,15,nfix,0,7,purple vetch,vicr,1,67
+7/2/26,DH +NH,c,7,15,nfix,0,7,sulfur cinquefoil,pore,3,8
+7/2/26,DH +NH,c,7,15,nfix,0,7,bedstraw,gamo,6,23
+7/2/26,KB+OS,c,8,0,nfix,0,20,daikon,rasa,25,12
+7/2/26,KB+OS,c,8,0,nfix,0,20,royal fern,osre,18,92
+7/2/26,KB+OS,c,8,0,nfix,0,20,marginal wood fern,drma,2,30
+7/2/26,KB+OS,c,8,0,nfix,0,20,sensitive fern,onse,10,22
+7/2/26,KB+OS,c,8,0,nfix,0,20,blunt broom,catr,50,48
+7/2/26,KB+OS,c,8,1,non,3,10,oregano,orvu,3,20
+7/2/26,KB+OS,c,8,1,non,3,10,daikon,rasa,15,20
+7/2/26,KB+OS,c,8,1,non,3,10,royal fern,osre,15,113
+7/2/26,KB+OS,c,8,1,non,3,10,tall goldenrod,soal,7,96
+7/2/26,KB+OS,c,8,1,non,3,10,sensitive fern,onse,6,28
+7/2/26,KB+OS,c,8,1,non,3,10,smooth bedstraw,gamo,2,10
+7/2/26,KB+OS,c,8,1,non,3,10,bristly clubmoss,span,8,4
+7/2/26,KB+OS,c,8,2,non,0,12.5,daikon,rasa,23,8
+7/2/26,KB+OS,c,8,2,non,0,12.5,tall goldenrod,soal,5,89
+7/2/26,KB+OS,c,8,2,non,0,12.5,sensitive fern,onse,12,28
+7/2/26,KB+OS,c,8,2,non,0,12.5,interrupted fern,oscl,1,75
+7/2/26,KB+OS,c,8,3,nfix,0,5,daikon,rasa,10,7
+7/2/26,KB+OS,c,8,3,nfix,0,5,cinnamon fern,osci,10,76
+7/2/26,KB+OS,c,8,3,nfix,0,5,lady fern,atan,1,36
+7/2/26,KB+OS,c,8,3,nfix,0,5,sensitive fern,onse,3,29
+7/2/26,KB+OS,c,8,3,nfix,0,5,oval sedge,caov,25,54
+7/2/26,KB+OS,c,8,3,nfix,0,5,quackgrass,elre,7,85
+7/2/26,KB+OS,c,8,3,nfix,0,5,purple loostrife,lysa,2,63
+7/2/26,KB+OS,c,8,3,nfix,0,5,wrinkly goldenrod,soru,3,81
+7/2/26,KB+OS,c,8,4,non,40,8,oregano,orvu,17,34
+7/2/26,KB+OS,c,8,4,non,40,8,daikon,rasa,16,8
+7/2/26,KB+OS,c,8,4,non,40,8,sensitive fern,onse,18,68
+7/2/26,KB+OS,c,8,4,non,40,8,purple loostrife,lysa,4,85
+7/2/26,KB+OS,c,8,4,non,40,8,quackgrass,elre,20,92
+7/2/26,KB+OS,c,8,4,non,40,8,lady fern,atan,1,56
+7/2/26,KB+OS,c,8,4,non,40,8,common bent,agca,15,30
+7/2/26,KB+OS,c,8,5,nfix,0,5,daikon,rasa,12,8
+7/2/26,KB+OS,c,8,5,nfix,0,5,sensitive fern,onse,4,80
+7/2/26,KB+OS,c,8,5,nfix,0,5,purple loostrife,lysa,7,84
+7/2/26,KB+OS,c,8,5,nfix,0,5,common bent,agca,110,95
+7/2/26,KB+OS,c,8,5,nfix,0,5,bindweed,,2,40
+7/2/26,KB+OS,c,8,5,nfix,0,5,rough meadow grass,potr,12,92
+7/2/26,KB+OS,c,8,6,nfix,0,15,daikon,rasa,25,9
+7/2/26,KB+OS,c,8,6,nfix,0,15,giant goldenrod,sogi,2,63
+7/2/26,KB+OS,c,8,6,nfix,0,15,purple loostrife,lysa,13,86
+7/2/26,KB+OS,c,8,6,nfix,0,15,sensitive fern,onse,1,32
+7/2/26,KB+OS,c,8,6,nfix,0,15,oval sedge,caov,80,22
+7/2/26,KB+OS,c,8,7,non,2,3,oregao,orvu,3,8
+7/2/26,KB+OS,c,8,7,non,2,3,daikon,rasa,7,9
+7/2/26,KB+OS,c,8,7,non,2,3,tall goldenrod,soal,7,94
+7/2/26,KB+OS,c,8,7,non,2,3,purple loostrife,lysa,2,84
+7/2/26,KB+OS,c,8,7,non,2,3,giant goldenrod,sogi,2,79
+7/2/26,KB+OS,c,8,7,non,2,3,sensitive fern,onse,3,53
+7/2/26,KB+OS,c,8,7,non,2,3,blunt broom,catr,30,25
+7/2/26,KB+OS,c,8,8,non,2,10,oregano,orvu,1,15
+7/2/26,KB+OS,c,8,8,non,2,10,daikon,rasa,20,10
+7/2/26,KB+OS,c,8,8,non,2,10,wrinkly goldenrod,soru,8,87
+7/2/26,KB+OS,c,8,8,non,2,10,sensitive fern,onse,4,84
+7/2/26,KB+OS,c,8,9,nfix,0,11,daikon,rasa,23,12
+7/2/26,KB+OS,c,8,9,nfix,0,11,sensitive fern,onse,8,75
+7/2/26,KB+OS,c,8,9,nfix,0,11,giant goldenrod,sogi,5,82
+7/2/26,KB+OS,c,8,9,nfix,0,11,tall goldenrod,soal,1,80
+7/2/26,KB+OS,c,8,9,nfix,0,11,quackgrass,elre,10,75
+7/2/26,KB+OS,c,8,9,nfix,0,11,smooth vetch,vite,1,20
+7/2/26,KB+OS,c,8,10,nfix,0,22,daikon,rasa,46,12
+7/2/26,KB+OS,c,8,10,nfix,0,22,tall goldenrod,soal,1,82
+7/2/26,KB+OS,c,8,10,nfix,0,22,quackgrass,elre,30,85
+7/2/26,KB+OS,c,8,10,nfix,0,22,sensitive fern,onse,12,65
+7/2/26,KB+OS,c,8,10,nfix,0,22,purple vetch,vicr,1,60
+7/2/26,KB+OS,c,8,10,nfix,0,22,smooth bedstraw,gamo,7,11
+7/2/26,KB+OS,c,8,11,non,1,6,oregano,orvu,1,10
+7/2/26,KB+OS,c,8,11,non,1,6,daikon,rasa,10,11
+7/2/26,KB+OS,c,8,11,non,1,6,tall goldenrod,soal,9,110
+7/2/26,KB+OS,c,8,11,non,1,6,sensitive fern,onse,7,55
+7/2/26,KB+OS,c,8,11,non,1,6,purple vetch,vicr,1,50
+7/2/26,KB+OS,c,8,11,non,1,6,common cinquafoil,posi,1,20
+7/2/26,KB+OS,c,8,11,non,1,6,smooth bedstraw,gamo,1,15
+7/2/26,KB+OS,c,8,12,nfix,0,15,daikon,rasa,23,11
+7/2/26,KB+OS,c,8,12,nfix,0,15,tall goldenrod,soal,7,102
+7/2/26,KB+OS,c,8,12,nfix,0,15,horsetail,eqar,3,25
+7/2/26,KB+OS,c,8,12,nfix,0,15,smooth bedstraw,gamo,4,18
+7/2/26,KB+OS,c,8,13,non,85,10,oregano,orvu,20,38
+7/2/26,KB+OS,c,8,13,non,85,10,chives,alsc,26,78
+7/2/26,KB+OS,c,8,13,non,85,10,daikon,rasa,15,12
+7/2/26,KB+OS,c,8,13,non,85,10,purple loostrife,lysa,1,72
+7/2/26,KB+OS,c,8,13,non,85,10,stitchwort,stgr,15,20
+7/2/26,KB+OS,c,8,13,non,85,10,smooth bedstraw,gamo,25,35
+7/2/26,KB+OS,c,8,14,non,80,15,oregano,orvu,35,45
+7/2/26,KB+OS,c,8,14,non,80,15,daikon,rasa,27,12
+7/2/26,KB+OS,c,8,14,non,80,15,tall goldenrod,soal,4,85
+7/2/26,KB+OS,c,8,14,non,80,15,sulphur cinquafoil,pore,1,70
+7/2/26,KB+OS,c,8,14,non,80,15,strawberry,favi,2,18
+7/2/26,KB+OS,c,8,14,non,80,15,smooth vetch,vite,2,30
+7/2/26,KB+OS,c,8,14,non,80,15,greater straw sedge,cano,1,40
+7/2/26,KB+OS,c,8,14,non,80,15,horsetail,eqar,4,40
+7/2/26,KB+OS,c,8,15,nfix,0,5,daikon,rasa,11,10
+7/2/26,KB+OS,c,8,15,nfix,0,5,tall goldenrod,soal,6,105
+7/2/26,KB+OS,c,8,15,nfix,0,5,sulphur cinquafoil,pore,3,55
+7/2/26,KB+OS,c,8,15,nfix,0,5,smooth bedstraw,gamo,2,15
+7/2/26,KB+OS,c,8,15,nfix,0,5,blunt broom,catr,45,35
+7/2/26,KB+OS,c,8,15,nfix,0,5,stitchwort,stgr,5,20
+7/2/26,KB+OS,c,8,15,nfix,0,5,meadow spikemoss,seap,3,1
+7/2,EP+CR,c,9,0,non,5,10,daikon,rasa,15,7
+7/2,EP+CR,c,9,0,non,5,10,cinnamon fern,osci,13,49
+7/2,EP+CR,c,9,0,non,5,10,oregano,orvu,4,28
+7/2,EP+CR,c,9,0,non,5,10,sulfur cinquafoil,pore,6,41
+7/2,EP+CR,c,9,0,non,5,10,tall goldenrod,soal,4,75
+7/2,EP+CR,c,9,0,non,5,10,purple loostrife,lysa,1,85
+7/2,EP+CR,c,9,0,non,5,10,Blunt broom,catr,13,38
+7/2,EP+CR,c,9,0,non,5,10,quackgrass,elre,20,22
+7/2,EP+CR,c,9,0,non,5,10,bedstraw,gamo,2,32
+7/2,EP+CR,c,9,1,nfix,0,5,daikon,rasa,10,6
+7/2,EP+CR,c,9,1,nfix,0,5,sensitive fern,onse,9,61
+7/2,EP+CR,c,9,1,nfix,0,5,bedstraw,gamo,1,9
+7/2,EP+CR,c,9,1,nfix,0,5,tall goldenrod,soal,4,100
+7/2,EP+CR,c,9,1,nfix,0,5,meadow spikemoss,seap,2,2
+7/2,EP+CR,c,9,2,nfix,0,1,oregano,orvu,4,19
+7/2,EP+CR,c,9,2,nfix,0,1,daikon,rasa,3,5
+7/2,EP+CR,c,9,2,nfix,0,1,sensitive fern,onse,8,35
+7/2,EP+CR,c,9,2,nfix,0,1,tall goldenrod,soal,3,100
+7/2,EP+CR,c,9,2,nfix,0,1,purple loostrife,lysa,1,94
+7/2,EP+CR,c,9,3,non,1,5,daikon,rasa,10,8
+7/2,EP+CR,c,9,3,non,1,5,oregano,orvu,1,7
+7/2,EP+CR,c,9,3,non,1,5,tall goldenrod,soal,2,85
+7/2,EP+CR,c,9,3,non,1,5,purple loostrife,lysa,2,67
+7/2,EP+CR,c,9,3,non,1,5,sensitive fern,onse,8,10
+7/2,EP+CR,c,9,4,nfix,0,3,daikon,rasa,3,4
+7/2,EP+CR,c,9,4,nfix,0,3,purple loostrife,lysa,8,75
+7/2,EP+CR,c,9,4,nfix,0,3,sensitive fern,onse,4,57
+7/2,EP+CR,c,9,4,nfix,0,3,quack grass,elre,20,53
+7/2,EP+CR,c,9,4,nfix,0,3,blunt broom,catr,20,56
+7/2,EP+CR,c,9,5,non,20,1,oregano,orvu,6,34
+7/2,EP+CR,c,9,5,non,20,1,daikon,rasa,1,7
+7/2,EP+CR,c,9,5,non,20,1,purple loostrife,lysa,2,86
+7/2,EP+CR,c,9,5,non,20,1,sensitive fern,onse,2,42
+7/2,EP+CR,c,9,5,non,20,1,bind weed,,1,43
+7/2,EP+CR,c,9,5,non,20,1,path rush,jute,25,28
+7/2,EP+CR,c,9,5,non,20,1,bedstraw,gamo,2,34
+7/2,EP+CR,c,9,5,non,20,1,common bent,agca,1,37
+7/2,EP+CR,c,9,6,non,15,5,oregano,orvu,7,20
+7/2,EP+CR,c,9,6,non,15,5,daikon,rasa,6,7
+7/2,EP+CR,c,9,6,non,15,5,purple loostrife,lysa,4,95
+7/2,EP+CR,c,9,6,non,15,5,tall goldenrod,soal,3,131
+7/2,EP+CR,c,9,6,non,15,5,sensitive fern,onse,4,22
+7/2,EP+CR,c,9,6,non,15,5,common bent,agca,6,33
+7/2,EP+CR,c,9,6,non,15,5,path rush,jute,5,25
+7/2,EP+CR,c,9,7,nfix,0,5,daikon,rasa,9,10
+7/2,EP+CR,c,9,7,nfix,0,5,tall goldenrod,soal,10,120
+7/2,EP+CR,c,9,7,nfix,0,5,oval sedge,caov,80,34
+7/2,EP+CR,c,9,8,nfix,0,10,daikon,rasa,20,8
+7/2,EP+CR,c,9,8,nfix,0,10,sensitive fern,onse,4,53
+7/2,EP+CR,c,9,8,nfix,0,10,purple loostrife,lysa,5,92
+7/2,EP+CR,c,9,8,nfix,0,10,tall goldenrod,soal,4,110
+7/2,EP+CR,c,9,9,non,0,5,daikon,rasa,2,7
+7/2,EP+CR,c,9,9,non,0,5,tall goldenrod,soal,6,44
+7/2,EP+CR,c,9,9,non,0,5,giant goldenrod,sogi,1,102
+7/2,EP+CR,c,9,9,non,0,5,sensitive fern,onse,4,40
+7/2,EP+CR,c,9,9,non,0,5,quack grass,elre,10,61
+7/2,EP+CR,c,9,10,non,0,5,daikon,rasa,9,6
+7/2,EP+CR,c,9,10,non,0,5,bedstraw,gamo,2,10
+7/2,EP+CR,c,9,10,non,0,5,sensitive fern,onse,6,52
+7/2,EP+CR,c,9,10,non,0,5,tall goldenrod,soal,10,70
+7/2,EP+CR,c,9,10,non,0,5,quack grass,elre,15,57
+7/2,EP+CR,c,9,11,nfix,0,5,blunt broom sedge,catr,5,13
+7/2,EP+CR,c,9,11,nfix,0,5,daikon,rasa,11,8
+7/2,EP+CR,c,9,11,nfix,0,5,sensitive fern,onse,20,67
+7/2,EP+CR,c,9,11,nfix,0,5,tall goldenrod,soal,2,97
+7/2,EP+CR,c,9,11,nfix,0,5,bedstraw,gamo,5,7
+7/2,EP+CR,c,9,12,non,30,10,cinquafoil,posi,4,80
+7/2,EP+CR,c,9,12,non,30,10,oregano,orvu,10,41
+7/2,EP+CR,c,9,12,non,30,10,daikon,rasa,17,8
+7/2,EP+CR,c,9,12,non,30,10,tall goldenrod,soal,5,120
+7/2,EP+CR,c,9,12,non,30,10,bedstraw,gamo,2,43
+7/2,EP+CR,c,9,12,non,30,10,chives,alsc,20,25
+7/2,EP+CR,c,9,13,nfix,0,25,daikon,rasa,41,9
+7/2,EP+CR,c,9,13,nfix,0,25,bedstraw,gamo,16,27
+7/2,EP+CR,c,9,13,nfix,0,25,cinquafoil,posi,2,9
+7/2,EP+CR,c,9,13,nfix,0,25,blunt broom ,catr,10,20
+7/2,EP+CR,c,9,13,nfix,0,25,stitchwort,stgr,1,14
+7/2,EP+CR,c,9,13,nfix,0,25,oval sedge,caov,5,28
+7/2,EP+CR,c,9,13,nfix,0,25,horsetail,eqar,1,10
+7/2,EP+CR,c,9,13,nfix,0,25,sedge,wsedge,20,28
+7/2,EP+CR,c,9,14,nfix,0,0,bedstraw,gamo,15,35
+7/2,EP+CR,c,9,14,nfix,0,0,grass,ngrass,30,42
+7/2,EP+CR,c,9,14,nfix,0,0,tall goldenrod,soal,1,50
+7/2,EP+CR,c,9,15,non,30,10,oregano,orvu,10,45
+7/2,EP+CR,c,9,15,non,30,10,daikon,rasa,10,7
+7/2,EP+CR,c,9,15,non,30,10,bedstraw,gamo,34,46
+7/2,EP+CR,c,9,15,non,30,10,tickle grass,agsc,20,33
+7/2,KB+OS,c,10,0,non,0,3,daikon,rasa,10,9
+7/2,KB+OS,c,10,0,non,0,3,tall goldenrod,soal,4,82
+7/2,KB+OS,c,10,0,non,0,3,lady fern,atan,11,62
+7/2,KB+OS,c,10,0,non,0,3,sensitive fern,onse,14,35
+7/2,KB+OS,c,10,0,non,0,3,trailing cinquefoil,porep,2,30
+7/2,KB+OS,c,10,0,non,0,3,quack grass,elre,15,82
+7/2,KB+OS,c,10,0,non,0,3,purple loostrife,lysa,2,35
+7/2,KB+OS,c,10,1,nfix,0,2,daikon,rasa,6,9
+7/2,KB+OS,c,10,1,nfix,0,2,bluntbroom,catr,45,50
+7/2,KB+OS,c,10,1,nfix,0,2,cinnamon fern,osci,7,95
+7/2,KB+OS,c,10,1,nfix,0,2,sensitive fern,onse,2,80
+7/2,KB+OS,c,10,1,nfix,0,2,tall goldenrod,soal,4,90
+7/2,KB+OS,c,10,1,nfix,0,2,wrinkly goldenrod,soru,1,86
+7/2,KB+OS,c,10,1,nfix,0,2,quack grass,elre,3,72
+7/2,KB+OS,c,10,2,nfix,0,1,daikon,rasa,5,6
+7/2,KB+OS,c,10,2,nfix,0,1,sensitive fern,onse,5,65
+7/2,KB+OS,c,10,2,nfix,0,1,lady fern,atan,6,45
+7/2,KB+OS,c,10,2,nfix,0,1,purple loostrife,lysa,2,52
+7/2,KB+OS,c,10,2,nfix,0,1,oval sedge,caov,25,30
+7/2,KB+OS,c,10,3,non,10,3,oregano,orvu,5,55
+7/2,KB+OS,c,10,3,non,10,3,tall goldenrod,soal,5,85
+7/2,KB+OS,c,10,3,non,10,3,quack grass,elre,32,85
+7/2,KB+OS,c,10,3,non,10,3,purple loostrife,lysa,6,65
+7/2,KB+OS,c,10,3,non,10,3,purple vetch,vicr,2,60
+7/2,KB+OS,c,10,3,non,10,3,sensitive fern,onse,5,45
+7/2,KB+OS,c,10,3,non,10,3,orange hawkweed,piau,2,8
+7/2,KB+OS,c,10,3,non,10,3,daikon,rasa,7,9
+7/2,KB+OS,c,10,3,non,10,3,path rush,jute,15,45
+7/2,KB+OS,c,10,4,nfix,0,1,daikon,rasa,4,8
+7/2,KB+OS,c,10,4,nfix,0,1,tall goldenrod,soal,6,96
+7/2,KB+OS,c,10,4,nfix,0,1,quackgrass,elre,20,65
+7/2,KB+OS,c,10,4,nfix,0,1,sensitive fern,onse,4,65
+7/2,KB+OS,c,10,4,nfix,0,1,purple loostrife,lysa,3,60
+7/2,KB+OS,c,10,5,non,40,5,oregano,orvu,28,18
+7/2,KB+OS,c,10,5,non,40,5,daikon,rasa,12,10
+7/2,KB+OS,c,10,5,non,40,5,pathrush,jute,10,20
+7/2,KB+OS,c,10,5,non,40,5,tall goldenrod,soal,3,75
+7/2,KB+OS,c,10,5,non,40,5,common bent,agca,25,75
+7/2,KB+OS,c,10,5,non,40,5,purple loostrife,lysa,1,65
+7/2,KB+OS,c,10,5,non,40,5,sensitive fern,onse,3,65
+7/2,KB+OS,c,10,6,non,45,15,oregano,orvu,23,22
+7/2,KB+OS,c,10,6,non,45,15,daikon,rasa,22,11
+7/2,KB+OS,c,10,6,non,45,15,sensitive fern,onse,12,68
+7/2,KB+OS,c,10,6,non,45,15,bedstraw,gamo,10,65
+7/2,KB+OS,c,10,6,non,45,15,oval sedge,caov,12,30
+7/2,KB+OS,c,10,6,non,45,15,horsetail,eqar,1,18
+7/2,KB+OS,c,10,6,non,45,15,purple loostrife,lysa,15,60
+7/2,KB+OS,c,10,6,non,45,15,bindweed,,1,107
+7/2,KB+OS,c,10,7,nfix,0,5,daikon,rasa,15,5
+7/2,KB+OS,c,10,7,nfix,0,5,tall goldenrod,soal,4,115
+7/2,KB+OS,c,10,7,nfix,0,5,purple loostrife,lysa,7,99
+7/2,KB+OS,c,10,8,nfix,0,15,sheep sorrel,ruac,8,9
+7/2,KB+OS,c,10,8,nfix,0,15,daikon,rasa,16,9
+7/2,KB+OS,c,10,8,nfix,0,15,bedstraw,gamo,9,58
+7/2,KB+OS,c,10,8,nfix,0,15,tall goldenrod,soal,4,97
+7/2,KB+OS,c,10,9,non,5,5,oregano,orvu,1,12
+7/2,KB+OS,c,10,9,non,5,5,daikon,rasa,8,11
+7/2,KB+OS,c,10,9,non,5,5,purple loostrife,lysa,3,107
+7/2,KB+OS,c,10,9,non,5,5,tall goldenrod,soal,3,75
+7/2,KB+OS,c,10,9,non,5,5,sensitive fern,onse,6,15
+7/2,KB+OS,c,10,9,non,5,5,bedstraw,gamo,2,25
+7/2,NH+DH,c,10,10,non,50,10,oregano,orvu,13,67
+7/2,NH+DH,c,10,10,non,50,10,daikon,rasa,8,10
+7/2,NH+DH,c,10,10,non,50,10,tall goldenrod,soal,5,120
+7/2,NH+DH,c,10,10,non,50,10,sensitive fern,onse,4,45
+7/2,NH+DH,c,10,10,non,50,10,bedstraw,gamo,1,35
+7/2,NH+DH,c,10,10,non,50,10,purple loostrife,lysa,1,30
+7/2,NH+DH,c,10,11,nfix,0,10,daikon,rasa,8,7
+7/2,NH+DH,c,10,11,nfix,0,10,purple loostrife,lysa,4,86
+7/2,NH+DH,c,10,11,nfix,0,10,sensitive fern,onse,9,17
+7/2,NH+DH,c,10,12,non,15,40,oregano,orvu,5,29
+7/2,NH+DH,c,10,12,non,15,40,daikon,rasa,25,11
+7/2,NH+DH,c,10,12,non,15,40,tall goldenrod,soal,2,100
+7/2,NH+DH,c,10,12,non,15,40,bedstraw,gamo,5,19
+7/2,NH+DH,c,10,12,non,15,40,sedge,wsedge,4,25
+7/2,NH+DH,c,10,13,nfix,0,0,tall goldenrod,soal,1,100
+7/2,NH+DH,c,10,13,nfix,0,0,purple vetch,vicr,1,26
+7/2,NH+DH,c,10,13,nfix,0,0,tickle grass,agsc,8,32
+7/2,NH+DH,c,10,13,nfix,0,0,bedstraw,gamo,5,19
+7/2,NH+DH,c,10,13,nfix,0,0,Common Eastern Fleabane,eran,8,15
+7/2,NH+DH,c,10,13,nfix,0,0,milkweed,assy,1,38
+7/2,NH+DH,c,10,14,nfix,0,5,daikon,rasa,7,10
+7/2,NH+DH,c,10,14,nfix,0,5,zigzag clover,,3,35
+7/2,NH+DH,c,10,14,nfix,0,5,bedstraw,gamo,25,28
+7/2,NH+DH,c,10,15,non,20,25,oregano,orvu,6,20
+7/2,NH+DH,c,10,15,non,20,25,daikon,rasa,20,8
+7/2,NH+DH,c,10,15,non,20,25,bedstraw,gamo,15,29
+7/2,NH+DH,c,10,15,non,20,25,cinquafoil,posi,1,57
+7/2,NH+DH,c,10,15,non,20,25,quack grass,elre,25,48
+7/3,CR,c,11,0,nfix,0,3,daikon,rasa,4,6
+7/3,CR,c,11,0,nfix,0,3,soft rush,juef,2,84
+7/3,CR,c,11,0,nfix,0,3,sensitive fern,onse,5,31
+7/3,CR,c,11,0,nfix,0,3,sulfur cinquafoil,pore,8,16
+7/3,CR,c,11,0,nfix,0,3,purple loostrife,lysa,3,74
+7/3,CR,c,11,0,nfix,0,3,interupting fern,oscl,4,56
+7/3,CR,c,11,0,nfix,0,3,giant goldenrod,sogi,3,72
+7/3,CR,c,11,0,nfix,0,3,sedge,wsedge,6,8
+7/3,CR,c,11,1,non,0,1,daikon,rasa,2,5
+7/3,CR,c,11,1,non,0,1,giant goldenrod,sogi,1,117
+7/3,CR,c,11,1,non,0,1,interupting fern,oscl,6,67
+7/3,CR,c,11,1,non,0,1,sensitive fern,onse,12,70
+7/3,CR,c,11,1,non,0,1,quack grass,elre,15,74
+7/3,CR,c,11,1,non,0,1,common vetch,visa,1,40
+7/3,CR,c,11,2,non,0,1,daikon,rasa,2,8
+7/3,CR,c,11,2,non,0,1,purple loostrife,lysa,1,117
+7/3,CR,c,11,2,non,0,1,sensitive fern,onse,4,60
+7/3,CR,c,11,2,non,0,1,tall goldenrod,soal,3,128
+7/3,CR,c,11,2,non,0,1,interupting fern,oscl,3,30
+7/3,CR,c,11,2,non,0,1,quack grass,elre,8,50
+7/3,CR,c,11,3,nfix,0,3,daikon,rasa,7,6
+7/3,CR,c,11,3,nfix,0,3,quack grass,elre,8,54
+7/3,CR,c,11,3,nfix,0,3,purple loostrife,lysa,8,109
+7/3,CR,c,11,3,nfix,0,3,tall goldenrod,soal,1,106
+7/3,CR,c,11,3,nfix,0,3,sensitive fern,onse,6,55
+7/3,CR,c,11,4,non,0,5,daikon,rasa,6,6
+7/3,CR,c,11,4,non,0,5,bedstraw,gamo,30,64
+7/3,CR,c,11,4,non,0,5,sensitive fern,onse,3,48
+7/3,CR,c,11,4,non,0,5,tall goldenrod,soal,4,158
+7/3,CR,c,11,4,non,0,5,quack grass,elre,10,36
+7/3,CR,c,11,5,nfix,0,3,daikon,rasa,8,5
+7/3,CR,c,11,5,nfix,0,3,bedstraw,gamo,7,46
+7/3,CR,c,11,5,nfix,0,3,purple loostrife,lysa,7,68
+7/3,CR,c,11,5,nfix,0,3,common bent,agca,10,66
+7/3,CR,c,11,6,nfix,8,0,tall goldenrod,soal,2,142
+7/3,CR,c,11,6,nfix,8,0,sensitive fern,onse,6,66
+7/3,CR,c,11,6,nfix,8,0,bedstraw,gamo,5,51
+7/3,CR,c,11,6,nfix,8,0,quack grass,elre,10,49
+7/3,CR,c,11,7,non,10,5,oregano,orvu,8,21
+7/3,CR,c,11,7,non,10,5,tall goldenrod,soal,6,123
+7/3,CR,c,11,7,non,10,5,sensitive fern,onse,6,60
+7/3,CR,c,11,7,non,10,5,daikon,rasa,7,8
+7/3,CR,c,11,7,non,10,5,chives,alsc,3,23
+7/3,CR,c,11,8,non,15,10,oregano,orvu,4,26
+7/3,CR,c,11,8,non,15,10,daikon,rasa,10,8
+7/3,CR,c,11,8,non,15,10,tall goldenrod,soal,13,96
+7/3,CR,c,11,8,non,15,10,bedstraw,gamo,3,13
+7/3,CR,c,11,9,nfix,0,5,daikon,rasa,7,6
+7/3,CR,c,11,9,nfix,0,5,tall goldenrod,soal,12,104
+7/3,CR,c,11,9,nfix,0,5,bedstraw,gamo,1,47
+7/3,CR,c,11,9,nfix,0,5,sulfur cinquafoil,pore,1,12
+7/3,CR,c,11,10,nfix,0,10,daikon,rasa,15,8
+7/3,CR,c,11,10,nfix,0,10,sulfur cinquafoil,pore,1,31
+7/3,CR,c,11,10,nfix,0,10,tall goldenrod,soal,1,112
+7/3,CR,c,11,10,nfix,0,10,sensitive fern,onse,3,32
+7/3,CR,c,11,10,nfix,0,10,bedstraw,gamo,10,28
+7/3,CR,c,11,11,non,0,20,daikon,rasa,25,10
+7/3,CR,c,11,11,non,0,20,sulfur cinquafoil,pore,1,15
+7/3,CR,c,11,11,non,0,20,sensitive fern,onse,6,27
+7/3,CR,c,11,11,non,0,20,bedstraw,gamo,15,41
+7/3,CR,c,11,12,nfix,0,1,daikon,rasa,2,9
+7/3,CR,c,11,12,nfix,0,1,sensitive fern,onse,4,37
+7/3,CR,c,11,12,nfix,0,1,sumac,rhty,1,28
+7/3,CR,c,11,12,nfix,0,1,purple vetch,vicr,1,13
+7/3,CR,c,11,12,nfix,0,1,quack grass,elre,3,43
+7/3,CR,c,11,12,nfix,0,1,blunt broom ,catr,20,34
+7/3,CR,c,11,12,nfix,0,1,horsetail,eqar,1,15
+7/3,CR,c,11,13,non,70,20,oregano,orvu,15,56
+7/3,CR,c,11,13,non,70,20,chives,alsc,30,14
+7/3,CR,c,11,13,non,70,20,daikon,rasa,15,7
+7/3,CR,c,11,13,non,70,20,tall goldenrod,soal,5,128
+7/3,CR,c,11,13,non,70,20,purple vetch,vicr,2,49
+7/3,CR,c,11,13,non,70,20,stitchwort,stgr,2,40
+7/3,CR,c,11,13,non,70,20,horsetail,eqar,1,14
+7/3,CR,c,11,14,non,25,20,oregano,orvu,8,50
+7/3,CR,c,11,14,non,25,20,daikon,rasa,20,6
+7/3,CR,c,11,14,non,25,20,quack grass,elre,10,83
+7/3,CR,c,11,14,non,25,20,stitchwort,stgr,5,22
+7/3,CR,c,11,14,non,25,20,bedstraw,gamo,4,58
+7/3,CR,c,11,15,nfix,0,5, daikon,rasa,15,9
+7/3,CR,c,11,15,nfix,0,5,bedstraw,gamo,33,54
+7/3,CR,c,11,15,nfix,0,5,quack grass,elre,30,44
+7/3,CR,c,11,15,nfix,0,5,clammy ground cherry,phhe,2,19
+7/3,CR,c,11,15,nfix,0,5,horsetail,eqar,1,11
+7/3,OS,c,12,0,nfix,0,3,daikon,rasa,7,12
+7/3,OS,c,12,0,nfix,0,3,giant goldenrod,sogi,5,87
+7/3,OS,c,12,0,nfix,0,3,sensitive fern,onse,6,77
+7/3,OS,c,12,0,nfix,0,3,purple loostrife,lysa,1,82
+7/3,OS,c,12,0,nfix,0,3,blunt broom sedge,catr,1,55
+7/3,OS,c,12,0,nfix,0,3,marsh fern,thpa,36,79
+7/3,OS,c,12,0,nfix,0,3,common cinquefoil,posi,1,10
+7/3,OS,c,12,1,non,0,6,daikon,rasa,15,9
+7/3,OS,c,12,1,non,0,6,tall goldenrod,soal,2,81
+7/3,OS,c,12,1,non,0,6,purple loostrife,lysa,2,76
+7/3,OS,c,12,1,non,0,6,quack grass,elre,3,38
+7/3,OS,c,12,1,non,0,6,marsh fern,thpa,5,31
+7/3,OS,c,12,1,non,0,6,sensitive fern,onse,5,13
+7/3,OS,c,12,2,non,2,7,chives,alsc,5,40
+7/3,OS,c,12,2,non,2,7,daikon,rasa,11,7
+7/3,OS,c,12,2,non,2,7,tall goldenrod,soal,2,102
+7/3,OS,c,12,2,non,2,7,purple loostrife,lysa,1,93
+7/3,OS,c,12,2,non,2,7,marsh fern,thpa,9,65
+7/3,OS,c,12,2,non,2,7,bedstraw,gamo,3,32
+7/3,OS,c,12,2,non,2,7,quack grass,elre,5,61
+7/3,OS,c,12,2,non,2,7,sensitive fern,onse,8,62
+7/3,OS,c,12,2,non,2,7,blunt broom sedge,catr,2,35
+7/3,OS,c,12,3,nfix,0,5,daikon,rasa,11,10
+7/3,OS,c,12,3,nfix,0,5,cinnamon fern,osci,6,85
+7/3,OS,c,12,3,nfix,0,5,tall goldenrod,soal,3,126
+7/3,OS,c,12,3,nfix,0,5,bedstraw,gamo,8,39
+7/3,OS,c,12,3,nfix,0,5,quackgrass,elre,15,50
+7/3,OS,c,12,3,nfix,0,5,purple loostrife,lysa,2,81
+7/3,OS,c,12,4,non,0,9,daikon,rasa,20,14
+7/3,OS,c,12,4,non,0,9,purple loostrife,lysa,5,49
+7/3,OS,c,12,4,non,0,9,sensitive fern,onse,4,68
+7/3,OS,c,12,4,non,0,9,quack grass,elre,25,52
+7/3,OS,c,12,4,non,0,9,common soft rush,juef,11,34
+7/3,OS,c,12,4,non,0,9,bedstraw,gamo,3,19
+7/3,OS,c,12,5,nfix,0,5,daikon,rasa,8,9
+7/3,OS,c,12,5,nfix,0,5,tall goldenrod,soal,2,107
+7/3,OS,c,12,5,nfix,0,5,pruple loostrife,lysa,3,104
+7/3,OS,c,12,5,nfix,0,5,sensitive fern,onse,2,58
+7/3,OS,c,12,5,nfix,0,5,interupting fern,oscl,1,61
+7/3,OS,c,12,5,nfix,0,5,quack grass,elre,10,67
+7/3,OS,c,12,5,nfix,0,5,bedstraw,gamo,4,19
+7/3,OS,c,12,6,nfix,0,5,daikon,rasa,11,9
+7/3,OS,c,12,6,nfix,0,5,quackgrass,elre,35,85
+7/3,OS,c,12,6,nfix,0,5,sensitive fern,onse,4,72
+7/3,OS,c,12,6,nfix,0,5,purple loostrife,lysa,2,81
+7/3,OS,c,12,6,nfix,0,5,tall goldenrod,soal,3,111
+7/3,OS,c,12,6,nfix,0,5,cinnamon fern,osci,2,56
+7/3,OS,c,12,7,non,2,5,oregano,orvu,3,14
+7/3,OS,c,12,7,non,2,5,daikon,rasa,8,11
+7/3,OS,c,12,7,non,2,5,tall goldenrod,soal,10,94
+7/3,OS,c,12,7,non,2,5,bedstraw,gamo,11,46
+7/3,OS,c,12,7,non,2,5,sensitive fern,onse,9,70
+7/3,OS,c,12,7,non,2,5,purple loostrife,lysa,2,69
+7/3,OS,c,12,7,non,2,5,quackgrass,elre,3,58
+7/3,OS,c,12,8,non,5,6,oregano,orvu,5,19
+7/3,OS,c,12,8,non,5,6,daikon,rasa,11,9
+7/3,OS,c,12,8,non,5,6,tall goldenrod,soal,5,109
+7/3,OS,c,12,8,non,5,6,sensitive fern,onse,11,71
+7/3,OS,c,12,8,non,5,6,bedstraw,gamo,12,43
+7/3,OS,c,12,8,non,5,6,horsetail,eqar,1,26
+7/3,OS,c,12,9,nfix,0,35,daikon,rasa,41,14
+7/3,OS,c,12,9,nfix,0,35,cinnamon fern,osci,3,78
+7/3,OS,c,12,9,nfix,0,35,sensitive fern,onse,4,49
+7/3,OS,c,12,9,nfix,0,35,tall goldenrod,soal,9,127
+7/3,OS,c,12,9,nfix,0,35,bedstraw,gamo,4,5
+7/3,OS,c,12,10,nfix,0,1,daikon,rasa,2,6
+7/3,OS,c,12,10,nfix,0,1,tall goldenrod,soal,11,106
+7/3,OS,c,12,10,nfix,0,1,ticklegrass,agsc,1,39
+7/3,OS,c,12,11,non,3,7,oregano,oprvu,3,19
+7/3,OS,c,12,11,non,3,7,daikon,rasa,13,12
+7/3,OS,c,12,11,non,3,7,staghorn sumac,rhty,1,91
+7/3,OS,c,12,11,non,3,7,tall goldenrod,soal,5,106
+7/3,OS,c,12,11,non,3,7,bedstraw,gamo,3,26
+7/3,OS,c,12,11,non,3,7,sensitive fern,onse,9,34
+7/3,OS,c,12,11,non,3,7,purple loostrife,lysa,2,90
+7/3,OS,c,12,11,non,3,7,quack grass,elre,2,63
+7/3,OS,c,12,12,nfix,0,1,daikon,rasa,2,4
+7/3,OS,c,12,12,nfix,0,1,tall goldenrod,soal,3,104
+7/3,OS,c,12,12,nfix,0,1,quackgrass,elre,45,46
+7/3,OS,c,12,12,nfix,0,1,bedstraw,gamo,24,40
+7/3,OS,c,12,12,nfix,0,1,sensitive fern,onse,2,17
+7/3,OS,c,12,12,nfix,0,1,purple vetch,vicr,1,32
+7/3,OS,c,12,12,nfix,0,1,purple loostrife,lysa,1,24
+7/3,OS,c,12,12,nfix,0,1,horsetail,eqar,1,43
+7/3,OS,c,12,13,non,65,8,oregano,orvu,23,49
+7/3,OS,c,12,13,non,65,8,daikon,rasa,10,11
+7/3,OS,c,12,13,non,65,8,staghorn sumac,rhty,1,81
+7/3,OS,c,12,13,non,65,8,clammy ground cherry,phhe,1,36
+7/3,OS,c,12,13,non,65,8,bedstraw,gamo,5,27
+7/3,OS,c,12,13,non,65,8,tall goldenrod,soal,3,143
+7/3,OS,c,12,13,non,65,8,blunt broom sedge,catr,10,29
+7/3,OS,c,12,13,non,65,8,quack grass,elre,15,54
+7/3,OS,c,12,14,non,90,7,oregano,orvu,39,62
+7/3,OS,c,12,14,non,90,7,daikon,rasa,18,8
+7/3,OS,c,12,14,non,90,7,clammy ground cherry,phhe,2,37
+7/3,OS,c,12,14,non,90,7,chives,alsc,3,46
+7/3,OS,c,12,14,non,90,7,quackgrass,elre,26,7
+7/3,OS,c,12,14,non,90,7,purple vetch,vicr,1,50
+7/3,OS,c,12,14,non,90,7,bedstraw,gamo,3,12
+7/3,OS,c,12,15,nfix,0,6,daikon,rasa,13,9
+7/3,OS,c,12,15,nfix,0,6,quackgrass,elre,28,66
+7/3,OS,c,12,15,nfix,0,6,bedstraw,gamo,27,46
+7/3,OS,c,12,15,nfix,0,6,clammy ground cherry,phhe,2,32
+7/3,EP,c,13,0,non,0,1,cinnamon fern,osci,17,130
+7/3,EP,c,13,0,non,0,1,sensitive fern,onse,9,11
+7/3,EP,c,13,0,non,0,1,daikon,rasa,2,4
+7/3,EP,c,13,1,nfix,0,1,daikon,rasa,3,5
+7/3,EP,c,13,1,nfix,0,1,sensitive fern,onse,15,15
+7/3,EP,c,13,1,nfix,0,1,cinnamon fern,osci,7,48
+7/3,EP,c,13,1,nfix,0,1,quackgrass,elre,30,67
+7/3,EP,c,13,1,nfix,0,1,purple loostrife,lysa,2,85
+7/3,EP,c,13,2,nfix,0,0,sensitive fern,onse,10,60
+7/3,EP,c,13,2,nfix,0,0,giant goldenrod,sogi,1,92
+7/3,EP,c,13,2,nfix,0,0,sensitive fern,onse,1,80
+7/3,EP,c,13,2,nfix,0,0,cinnamon fern,osci,5,65
+7/3,EP,c,13,3,non,0,15,daikon,rasa,20,5
+7/3,EP,c,13,3,non,0,15,cinnamon fern,osci,20,100
+7/3,EP,c,13,3,non,0,15,tall goldenrod,soal,1,82
+7/3,EP,c,13,4,nfix,0,1,daikon,rasa,1,6
+7/3,EP,c,13,4,nfix,0,1,giant goldenrod,sogi,11,129
+7/3,EP,c,13,4,nfix,0,1,sensitive fern,onse,6,12
+7/3,EP,c,13,4,nfix,0,1,cinnamon fern,osci,3,53
+7/3,EP,c,13,5,non,0,1,daikon,rasa,6,3
+7/3,EP,c,13,5,non,0,1,sensitive fern,onse,5,48
+7/3,EP,c,13,5,non,0,1,tall goldenrod,soal,5,128
+7/3,EP,c,13,5,non,0,1,quackgrass,elre,20,19
+7/3,EP,c,13,6,non,3,5,oregano,orvu,6,36
+7/3,EP,c,13,6,non,3,5,bedstraw,gamo,8,42
+7/3,EP,c,13,6,non,3,5,daikon,rasa,15,5
+7/3,EP,c,13,6,non,3,5,tall goldenrod,soal,4,103
+7/3,EP,c,13,6,non,3,5,quackgrass,elre,25,67
+7/3,EP,c,13,7,nfix,0,5,daikon,rasa,12,3
+7/3,EP,c,13,7,nfix,0,5,tall goldenrod,soal,4,105
+7/3,EP,c,13,7,nfix,0,5,purple loostrife,lysa,2,108
+7/3,EP,c,13,7,nfix,0,5,bedstraw,gamo,3,25
+7/3,EP,c,13,7,nfix,0,5,ticklegrass,agsc,50,17
+7/3,EP,c,13,7,nfix,0,5,sensitive fern,onse,5,59
+7/3,EP,c,13,7,nfix,0,5,quackgrass,elre,15,67
+7/3,EP,c,13,8,nfix,0,5,daikon,rasa,17,4
+7/3,EP,c,13,8,nfix,0,5,quackgrass,elre,1,20
+7/3,EP,c,13,8,nfix,0,5,tall goldenrod,soal,6,84
+7/3,EP,c,13,8,nfix,0,5,purple loostrife,lysa,5,94
+7/3,EP,c,13,8,nfix,0,5,sensitive fern,onse,4,78
+7/3,EP,c,13,9,non,3,5,tall goldenrod,soal,7,110
+7/3,EP,c,13,9,non,3,5,sensitive fern,onse,3,87
+7/3,EP,c,13,9,non,3,5,daikon,rasa,10,2
+7/3,EP,c,13,9,non,3,5,oregano,orvu,4,15
+7/3,EP,c,13,9,non,3,5,bedstraw,gamo,5,10
+7/3,EP,c,13,10,non,0,5,daikon,rasa,8,12
+7/3,EP,c,13,10,non,0,5,sensitive fern,onse,6,31
+7/3,EP,c,13,10,non,0,5,marsh fern,thpa,15,33
+7/3,EP,c,13,11,nfix,0,1,daikon,rasa,4,5
+7/3,EP,c,13,11,nfix,0,1,sensitive fern,onse,6,74
+7/3,EP,c,13,11,nfix,0,1,sulfur cinquafoil,pore,1,22
+7/3,EP,c,13,11,nfix,0,1,tall goldenrod,soal,4,127
+7/3,EP,c,13,12,non,50,5,oregano,orvu,30,54
+7/3,EP,c,13,12,non,50,5,bedstraw,gamo,10,28
+7/3,EP,c,13,12,non,50,5,quackgrass,elre,20,32
+7/3,EP,c,13,12,non,50,5,daikon,rasa,10,3
+7/3,EP,c,13,12,non,50,5,purple vetch,vicr,1,42
+7/3,EP,c,13,12,non,50,5,horsetail,eqar,2,32
+7/3,EP,c,13,13,nfix,0,10,daikon,rasa,14,8
+7/3,EP,c,13,13,nfix,0,10,blunt broom sedge,catr,15,46
+7/3,EP,c,13,13,nfix,0,10,bedstraw,gamo,5,46
+7/3,EP,c,13,13,nfix,0,10,quackgrass,elre,50,75
+7/3,EP,c,13,13,nfix,0,10,stitchwort,stgr,2,33
+7/3,EP,c,13,13,nfix,0,10,staghorn sumac,rhty,1,85
+7/3,EP,c,13,14,nfix,10,1,tall goldenrod,soal,2,132
+7/3,EP,c,13,14,nfix,10,1,oregano,orvu,11,57
+7/3,EP,c,13,14,nfix,10,1,daikon,rasa,3,7
+7/3,EP,c,13,14,nfix,10,1,sulfur cinquafoil,pore,3,5
+7/3,EP,c,13,14,nfix,10,1,stitchwort,stgr,3,33
+7/3,EP,c,13,14,nfix,10,1,ticklegrass,agsc,30,32
+7/3,EP,c,13,14,nfix,10,1,quackgrass,elre,10,54
+7/3,EP,c,13,15,non,10,5,purple loostrife,lysa,4,103
+7/3,EP,c,13,15,non,10,5,bedstraw,gamo,12,38
+7/3,EP,c,13,15,non,10,5,ticklegrass,agsc,75,31
+7/3,EP,c,13,15,non,10,5,daikon,rasa,10,6
+7/3,EP,c,13,15,non,10,5,oregano,orvu,7,30
+7/3,EP,c,13,15,non,10,5,clammy ground cherry,phhe,2,44
+7/3,EP,c,13,15,non,10,5,quackgrass,elre,10,26
+7/3,EP,c,14,0,non,0,1,giant goldenrod,sogi,7,114
+7/3,EP,c,14,0,non,0,1,daikon,rasa,5,5
+7/3,EP,c,14,0,non,0,1,sensitive fern,onse,2,17
+7/3,EP,c,14,0,non,0,1,cinnamon fern,osci,14,61
+7/3,EP,c,14,1,nfix,0,1,cinnamon fern,osci,6,77
+7/3,EP,c,14,1,nfix,0,1,tall goldenrod,soal,9,113
+7/3,EP,c,14,1,nfix,0,1,sensitive fern,onse,3,60
+7/3,EP,c,14,1,nfix,0,1,daikon,rasa,2,5
+7/3,EP,c,14,1,nfix,0,1,purple loostrife,lysa,3,108
+7/3,EP,c,14,2,nfix,0,0,cinnamon fern,osci,6,42
+7/3,EP,c,14,2,nfix,0,0,sensitive fern,onse,7,47
+7/3,EP,c,14,2,nfix,0,0,giant goldenrod,sogi,3,99
+7/3,EP,c,14,2,nfix,0,0,path rush,jute,20,38
+7/3,EP,c,14,3,non,0,3,daikon,rasa,15,7
+7/3,EP,c,14,3,non,0,3,purple loostrife,lysa,5,67
+7/3,EP,c,14,3,non,0,3,giant goldenrod,sogi,1,69
+7/3,EP,c,14,3,non,0,3,sensitive fern,onse,5,25
+7/3,EP,c,14,3,non,0,3,quackgrass,elre,8,59
+7/3,EP,c,14,4,nfix,0,1,oregano,orvu,2,8
+7/3,EP,c,14,4,nfix,0,1,daikon,rasa,2,6
+7/3,EP,c,14,4,nfix,0,1,cinnamon fern,osci,1,35
+7/3,EP,c,14,4,nfix,0,1,sensitive fern,onse,7,59
+7/3,EP,c,14,4,nfix,0,1,tall goldenrod,soal,1,82
+7/3,EP,c,14,4,nfix,0,1,purple loostrife,lysa,1,63
+7/3,EP,c,14,5,non,0,7,tall goldenrod,soal,10,107
+7/3,EP,c,14,5,non,0,7,daikon,rasa,11,8
+7/3,EP,c,14,5,non,0,7,sensitive fern,onse,1,9
+7/3,EP,c,14,5,non,0,7,quackgrass,elre,5,31
+7/3,EP,c,14,6,non,15,3,purple loostrife,lysa,6,89
+7/3,EP,c,14,6,non,15,3,tall goldenrod,soal,5,62
+7/3,EP,c,14,6,non,15,3,quackgrass,elre,65,81
+7/3,EP,c,14,6,non,15,3,oregano,orvu,20,36
+7/3,EP,c,14,6,non,15,3,daikon,rasa,8,3
+7/3,EP,c,14,6,non,15,3,sensitive fern,onse,2,13
+7/3,EP,c,14,7,nfix,0,3,sensitive fern,onse,7,71
+7/3,EP,c,14,7,nfix,0,3,quackgrass,elre,30,84
+7/3,EP,c,14,7,nfix,0,3,purple loostrife,lysa,1,37
+7/3,EP,c,14,7,nfix,0,3,daikon,rasa,6,3
+7/3,EP,c,14,8,nfix,0,1,daikon,rasa,3,5
+7/3,EP,c,14,8,nfix,0,1,tall goldenrod,soal,4,122
+7/3,EP,c,14,8,nfix,0,1,purple loostrife,lysa,2,80
+7/3,EP,c,14,8,nfix,0,1,sensitive fern,onse,6,60
+7/3,EP,c,14,8,nfix,0,1,quackgrass,elre,3,39
+7/3,EP,c,14,8,nfix,0,1,cinnamon fern,osci,1,24
+7/3,EP+CR,c,14,9,non,40,1,oregano,orvu,27,34
+7/3,EP+CR,c,14,9,non,40,1,daikon,rasa,4,6
+7/3,EP+CR,c,14,9,non,40,1,sensitive fern,onse,4,62
+7/3,EP+CR,c,14,10,non,0,7,daikon,rasa,17,6
+7/3,EP+CR,c,14,10,non,0,7,tall goldenrod,soal,6,123
+7/3,EP+CR,c,14,11,nfix,0,3,daikon,rasa,7,5
+7/3,EP+CR,c,14,11,nfix,0,3,sensitive fern,onse,6,61
+7/3,EP+CR,c,14,11,nfix,0,3,bedstraw,gamo,5,30
+7/3,EP+CR,c,14,11,nfix,0,3,tall goldenrod,soal,2,119
+7/3,EP+CR,c,14,12,non,45,10,oregano,orvu,23,45
+7/3,EP+CR,c,14,12,non,45,10,daikons,rasa,15,4
+7/3,EP+CR,c,14,12,non,45,10,tall goldenrod,soal,1,101
+7/3,EP+CR,c,14,12,non,45,10,bedstraw,gamo,6,43
+7/3,EP+CR,c,14,12,non,45,10,sensitive fern,onse,2,28
+7/3,EP+CR,c,14,13,nfix,0,10,daikon,rasa,16,7
+7/3,EP+CR,c,14,13,nfix,0,10,bedstraw,gamo,2,13
+7/3,EP+CR,c,14,13,nfix,0,10,sensitive fern,onse,3,21
+7/3,EP+CR,c,14,13,nfix,0,10,tall goldenrod,soal,2,88
+7/3,EP+CR,c,14,13,nfix,0,10,blunt broom sedge,catr,30,48
+7/3,EP+CR,c,14,13,nfix,0,10,quackgrass,elre,10,54
+7/3,EP+CR,c,14,14,nfix,0,50,daikon,rasa,43,9
+7/3,EP+CR,c,14,14,nfix,0,50,tall goldenrod,soal,4,156
+7/3,EP+CR,c,14,14,nfix,0,50,purple vetch,vicr,3,46
+7/3,EP+CR,c,14,14,nfix,0,50,ticklegrass,agsc,35,32
+7/3,EP+CR,c,14,14,nfix,0,50,quackgrass,elre,10,65
+7/3,OS,c,14,15,non,10,30,oregano,orvu,10,30
+7/3,OS,c,14,15,non,10,30,daikon,rasa,41,11
+7/3,OS,c,14,15,non,10,30,tall goldenrod,soal,21,159
+7/3,OS,c,14,15,non,10,30,sulfur cinquafoil,pore,2,87
+7/3,OS,c,14,15,non,10,30,quackgrass,elre,7,86
+7/3,OS,c,14,15,non,10,30,bedstraw,gamo,6,41
+7/3,CR,c,15,0,nfix,0,10,daikon,rasa,13,9
+7/3,CR,c,15,0,nfix,0,10,interupting,oscl,17,50
+7/3,CR,c,15,0,nfix,0,10,purple loostrife,lysa,4,76
+7/3,CR,c,15,0,nfix,0,10,quack grass,elre,10,42
+7/3,CR,c,15,1,non,0,3,daikon,rasa,3,4
+7/3,CR,c,15,1,non,0,3,giant goldenrod,sogi,4,106
+7/3,CR,c,15,1,non,0,3,sensitive fern,onse,3,17
+7/3,CR,c,15,1,non,0,3,interupting,oscl,8,33
+7/3,CR,c,15,1,non,0,3,purple loostrife,lysa,2,67
+7/3,CR,c,15,2,non,0,2,daikon,rasa,4,4
+7/3,CR,c,15,2,non,0,2,interupting,oscl,11,56
+7/3,CR,c,15,2,non,0,2,sensitive fern,onse,12,52
+7/3,CR,c,15,2,non,0,2,quack grass,elre,3,52
+7/3,CR,c,15,3,nfix,0,1,daikon,rasa,2,3
+7/3,CR,c,15,3,nfix,0,1,sensitive fern,onse,13,79
+7/3,CR,c,15,3,nfix,0,1,interupting,oscl,4,55
+7/3,CR,c,15,3,nfix,0,1,bedstraw,gamo,1,8
+7/3,CR,c,15,3,nfix,0,1,tall goldenrod,soal,1,116
+7/3,CR,c,15,4,non,0,1,daikon,rasa,5,4
+7/3,CR,c,15,4,non,0,1,lady fern,atan,12,83
+7/3,CR,c,15,4,non,0,1,sensitive fern,onse,13,39
+7/3,CR,c,15,4,non,0,1,purple loostrife,lysa,1,27
+7/3,CR,c,15,4,non,0,1,quackgrass,elre,7,85
+7/3,CR,c,15,5,nfix,0,15,daikon,rasa,14,9
+7/3,CR,c,15,5,nfix,0,15,sensitive fern,onse,7,57
+7/3,CR,c,15,5,nfix,0,15,purple loostrife,lysa,2,60
+7/3,CR,c,15,5,nfix,0,15,river grape,viri,1,39
+7/3,CR,c,15,5,nfix,0,15,tall goldenrod,soal,1,99
+7/3,CR,c,15,5,nfix,0,15,quack grass,elre,5,39
+7/3,EP,c,15,6,nfix,0,3,sensitive fern,onse,3,34
+7/3,EP,c,15,6,nfix,0,3,tall goldenrod,soal,1,116
+7/3,EP,c,15,6,nfix,0,3,quack grass,elre,9,70
+7/3,EP,c,15,6,nfix,0,3,path rush,jute,10,12
+7/3,EP,c,15,6,nfix,0,3,blunt broom sedge,catr,15,16
+7/3,EP,c,15,6,nfix,0,3,daikon,rasa,9,6
+7/3,EP,c,15,6,nfix,0,3,purple loostrife,lysa,2,29
+7/3,OS,c,15,7,non,3,3,oregano,orvu,4,25
+7/3,OS,c,15,7,non,3,3,daikon,rasa,6,5
+7/3,OS,c,15,7,non,3,3,purple loostrife,lysa,7,91
+7/3,OS,c,15,7,non,3,3,sensitive fern,onse,7,75
+7/3,OS,c,15,7,non,3,3,oval sedge,caov,24,17
+7/3,OS,c,15,7,non,3,3,quack grass,elre,6,95
+7/3,OS,c,15,7,non,3,3,pathrush,jute,26,42
+7/3,OS,c,15,7,non,3,3,bedstraw,gamo,4,22
+7/3,OS,c,15,7,non,3,3,common bent,agca,2,96
+7/3,OS,c,15,7,non,3,3,wrinkly goldenrod,soru,1,57
+7/3,OS,c,15,7,non,3,3,climing nightshade,sodu,1,80
+7/3,EP,c,15,8,non,5,5,daikon,rasa,9,6
+7/3,EP,c,15,8,non,5,5,sensitive fern,onse,9,34
+7/3,EP,c,15,8,non,5,5,tall goldenrod,soal,6,94
+7/3,EP,c,15,8,non,5,5,purple loostrife,lysa,2,43
+7/3,EP,c,15,8,non,5,5,blunt broom sedge,catr,15,21
+7/3,EP,c,15,8,non,5,5,oregano,orvu,8,12
+7/3,OS,c,15,9,nfix,45,2,daikon,rasa,11,6
+7/3,OS,c,15,9,nfix,45,2,lupin,lupe,1,96
+7/3,OS,c,15,9,nfix,45,2,wrinkly goldenrod,soru,2,72
+7/3,OS,c,15,9,nfix,45,2,purple loostrife,lysa,2,108
+7/3,OS,c,15,9,nfix,45,2,sensitive fern,onse,4,34
+7/3,OS,c,15,9,nfix,45,2,bedstraw,gamo,3,5
+7/3,EP,c,15,10,nfix,0,1,daikon,rasa,2,4
+7/3,EP,c,15,10,nfix,0,1,sensitive fern,onse,3,6
+7/3,EP,c,15,10,nfix,0,1,bedstraw,gamo,2,32
+7/3,EP,c,15,10,nfix,0,1,tall goldenrod,soal,6,115
+7/3,EP,c,15,11,non,0,1,tall goldenrod,soal,9,111
+7/3,EP,c,15,11,non,0,1,sensitive fern,onse,7,41
+7/3,EP,c,15,11,non,0,1,daikon,rasa,5,6
+7/3,EP,c,15,11,non,0,1,bedstraw,gamo,6,31
+7/3,EP,c,15,11,non,0,1,purple loostrife,lysa,1,100
+7/3,OS,c,15,12,nfix,0,2,daikon,rasa,3,8
+7/3,OS,c,15,12,nfix,0,2,wrinkly goldenrod,soru,6,99
+7/3,OS,c,15,12,nfix,0,2,tall goldenrod,soal,1,119
+7/3,OS,c,15,12,nfix,0,2,sensitive fern,onse,7,33
+7/3,EP,c,15,13,non,0,1,daikon,rasa,3,0
+7/3,EP,c,15,13,non,0,1,tall goldenrod,soal,6,110
+7/3,EP,c,15,13,non,0,1,bedstraw,gamo,4,32
+7/3,EP,c,15,13,non,0,1,sensitive fern,onse,4,72
+7/3,EP,c,15,13,non,0,1,sulfur cinquafoil,pore,1,12
+7/3,OS,c,15,14,non,90,4,oregano,orvu,36,42
+7/3,OS,c,15,14,non,90,4,daikon,rasa,8,6
+7/3,OS,c,15,14,non,90,4,chives,alsc,4,43
+7/3,OS,c,15,14,non,90,4,tall goldenrod,soal,2,106
+7/3,OS,c,15,14,non,90,4,purple loostrife,lysa,2,71
+7/3,OS,c,15,14,non,90,4,quackgrass,elre,6,49
+7/3,OS,c,15,14,non,90,4,common cinquafoil,posi,1,21
+7/3,OS,c,15,14,non,90,4,bedstraw,gamo,1,6
+7/3,OS,c,15,14,non,90,4,smooth vetch,vite,2,22
+7/3,OS,c,15,15,nfix,3,7,daikon,rasa,16,9
+7/3,OS,c,15,15,nfix,3,7,oregano,orvu,2,44
+7/3,OS,c,15,15,nfix,3,7,milkweed,assy,1,29
+7/3,OS,c,15,15,nfix,3,7,common cinquafoil,posi,1,26
+7/3,OS,c,15,15,nfix,3,7,oval sedge,caov,135,42
+7/3,OS,c,15,15,nfix,3,7,tall goldenrod,soal,1,112
+7/3,OS,c,15,15,nfix,3,7,smooth vetch,vite,1,27
+7/3,OS,c,15,15,nfix,3,7,purple vetch,vicr,2,69
+7/3,OS,c,15,15,nfix,3,7,quack grass,elre,17,46
+7/3,OS,c,15,15,nfix,3,7,lesser stitchwart,stgr,1,36
+7/6/26,OS+NK,p,15,0,nfix,70,5,lupine,lupe,12,65
+7/6/26,OS+NK,p,15,0,nfix,70,5,daikon,rasa,10,6
+7/6/26,OS+NK,p,15,0,nfix,70,5,common cinquefoil,posi,5,20
+7/6/26,OS+NK,p,15,0,nfix,70,5,sensitive fern,onse,10,42
+7/6/26,OS+NK,p,15,0,nfix,70,5,strawberry,favi,2,7
+7/6/26,OS+NK,p,15,0,nfix,70,5,wood sorrel,oxst,10,8
+7/6/26,OS+NK,p,15,0,nfix,70,5,sheep sorrel,ruac,3,7
+7/6/26,OS+NK,p,15,0,nfix,70,5,flattop goldenrod,eugr,3,74
+7/6/26,OS+NK,p,15,0,nfix,70,5,lesser stitchwart,stgr,2,22
+7/6/26,OS+NK,p,15,0,nfix,70,5,ticklegrass,agsc,15,30
+7/6/26,OS+NK,p,15,0,nfix,70,5,carrot,daca,1,5
+7/6/26,OS+NK,p,15,0,nfix,70,5,white clover,trre,1,5
+7/6/26,OS+NK,p,15,0,nfix,70,5,oval sedge,caov,5,18
+7/6/26,OS+NK,p,15,0,nfix,70,5,orange hawkweed,piau,2,18
+7/6/26,OS+NK,p,15,1,non,11,0,oregano,orvu,10,20
+7/6/26,OS+NK,p,15,1,non,11,0,strawberry,favi,5,21
+7/6/26,OS+NK,p,15,1,non,11,0,flattop goldenrod,eugr,8,50
+7/6/26,OS+NK,p,15,1,non,11,0,bedstraw,gamo,9,40
+7/6/26,OS+NK,p,15,1,non,11,0,common bent,agca,4,43
+7/6/26,OS+NK,p,15,1,non,11,0,lesser stitchwart,stgr,2,38
+7/6/26,OS+NK,p,15,1,non,11,0,common cinquefoil,posi,10,16
+7/6/26,OS+NK,p,15,1,non,11,0,virginia creeper,paqu,1,18
+7/6/26,OS+NK,p,15,1,non,11,0,sensitive fern,onse,1,6
+7/6/26,OS+NK,p,15,1,non,11,0,soft rush,juef,14,42
+7/6/26,OS+NK,p,15,1,non,11,0,rough meadow grass,potr,3,40
+7/6/26,OS+NK,p,15,1,non,11,0,oval sedge,caov,10,53
+7/6/26,OS+NK,p,15,1,non,11,0,quackgrass,elre,4,27
+7/6/26,OS+NK,p,15,2,non,15,6,oregano,orvu,20,34
+7/6/26,OS+NK,p,15,2,non,15,6,common cinquefoil,posi,7,17
+7/6/26,OS+NK,p,15,2,non,15,6,strawberry,favi,4,16
+7/6/26,OS+NK,p,15,2,non,15,6,daikon,rasa,12,11
+7/6/26,OS+NK,p,15,2,non,15,6,giant goldenrod,Ky,2,77
+7/6/26,OS+NK,p,15,2,non,15,6,st. johns wart,hype,2,67
+7/6/26,OS+NK,p,15,2,non,15,6,oval sedge,caov,18,51
+7/6/26,OS+NK,p,15,2,non,15,6,sensitive fern,onse,2,16
+7/6/26,OS+NK,p,15,2,non,15,6,sheep's sorrel,ruactt,2,15
+7/6/26,OS+NK,p,15,2,non,15,6,wood sorrel,oxst,10,4
+7/6/26,OS+NK,p,15,2,non,15,6,bedstraw,gamo,1,14
+7/6/26,OS+NK,p,15,2,non,15,6,common bent,agca,7,30
+7/6/26,OS+NK,p,15,2,non,15,6,pathrush,jute,4,24
+7/6/26,OS+NK,p,15,3,nfix,25,3,lupine,lupe,3,30
+7/6/26,OS+NK,p,15,3,nfix,25,3,tall goldenrod,soal,1,98
+7/6/26,OS+NK,p,15,3,nfix,25,3,white clover,trre,3,7
+7/6/26,OS+NK,p,15,3,nfix,25,3,blunt broom sedge,catr,40,40
+7/6/26,OS+NK,p,15,3,nfix,25,3,quackgrass,elre,17,26
+7/6/26,OS+NK,p,15,3,nfix,25,3,sensitive fern,onse,4,34
+7/6/26,OS+NK,p,15,3,nfix,25,3,common cinquefoil,posi,1,24
+7/6/26,OS+NK,p,15,3,nfix,25,3,strawberry,favi,3,8
+7/6/26,OS+NK,p,15,3,nfix,25,3,wood sorrel,oxst,6,17
+7/6/26,OS+NK,p,15,3,nfix,25,3,carrot,daca,5,6
+7/6/26,OS+NK,p,15,3,nfix,25,3,ticklegrass,agsc,44,10
+7/6/26,OS+NK,p,15,3,nfix,25,3,daikon,rasa,6,6
+7/6/26,OS+NK,p,15,4,non,65,5,oregano,orvu,40,60
+7/6/26,OS+NK,p,15,4,non,65,5,chives,alsc,8,45
+7/6/26,OS+NK,p,15,4,non,65,5,strawberry,favi,3,15
+7/6/26,OS+NK,p,15,4,non,65,5,daikon,rasa,10,6
+7/6/26,OS+NK,p,15,4,non,65,5,timothy,phpr,16,90
+7/6/26,OS+NK,p,15,4,non,65,5,carrot,daca,4,17
+7/6/26,OS+NK,p,15,4,non,65,5,american fox sedge,cavu,6,48
+7/6/26,OS+NK,p,15,4,non,65,5,oval sedge,caov,6,39
+7/6/26,OS+NK,p,15,4,non,65,5,wood sorrel,oxst,4,4
+7/6/26,OS+NK,p,15,4,non,65,5,giant goldenrod,sogi,1,6
+7/6/26,OS+NK,p,15,4,non,65,5,common bent,agca,6,76
+7/6/26,OS+NK,p,15,5,nfix,0,15,daikon,rasa,26,10
+7/6/26,OS+NK,p,15,5,nfix,0,15,sensitive fern,onse,17,46
+7/6/26,OS+NK,p,15,5,nfix,0,15,blunt broom sedge,catr,20,32
+7/6/26,OS+NK,p,15,5,nfix,0,15,ticklegrass,agsc,6,46
+7/6/26,OS+NK,p,15,5,nfix,0,15,carrot,daca,2,7
+7/6/26,OS+NK,p,15,5,nfix,0,15,wood sorrel,oxst,4,6
+7/6/26,OS+NK,p,15,6,nfix,4,5,white clover,trre,8,8
+7/6/26,OS+NK,p,15,6,nfix,4,5,daikon,rasa,8,7
+7/6/26,OS+NK,p,15,6,nfix,4,5,sensitive fern,onse,10,29
+7/6/26,OS+NK,p,15,6,nfix,4,5,purple loosestrife,lysa,6,73
+7/6/26,OS+NK,p,15,6,nfix,4,5,strawberry,favi,1,9
+7/6/26,OS+NK,p,15,6,nfix,4,5,carrot,daca,8,9
+7/6/26,OS+NK,p,15,6,nfix,4,5,greater straw sedge,cano,23,74
+7/6/26,OS+NK,p,15,6,nfix,4,5,Bristly clubmoss,span,8,1
+7/6/26,OS+NK,p,15,6,nfix,4,5,bedstraw,gamo,6,17
+7/6/26,OS+NK,p,15,6,nfix,4,5,tall fescue,fear,8,78
+7/6/26,OS+NK,p,15,6,nfix,4,5,wood sorrel,oxst,6,14
+7/6/26,OS+NK,p,15,7,non,18,3,oregano,orvu,26,45
+7/6/26,OS+NK,p,15,7,non,18,3,daikon,rasa,7,7
+7/6/26,OS+NK,p,15,7,non,18,3,common cinquefoil,posi,1,27
+7/6/26,OS+NK,p,15,7,non,18,3,giant goldenrod,sogi,2,133
+7/6/26,OS+NK,p,15,7,non,18,3,quack grass,elre,8,78
+7/6/26,OS+NK,p,15,7,non,18,3,greater straw sedge,cano,22,62
+7/6/26,OS+NK,p,15,7,non,18,3,path rush,jute,6,51
+7/6/26,OS+NK,p,15,7,non,18,3,carrot,daca,10,7
+7/6/26,OS+NK,p,15,7,non,18,3,bedstraw,gamo,6,32
+7/6/26,OS+NK,p,15,7,non,18,3,wood sorrel,oxst,1,13
+7/6/26,OS+NK,p,15,7,non,18,3,sensitive fern,onse,1,9
+7/6/26,DH+NK,p,15,8,non,23,7,oregano,orvu,21,65
+7/6/26,DH+NK,p,15,8,non,23,7,daikon,rasa,14,9
+7/6/26,DH+NK,p,15,8,non,23,7,tall goldenrod,soal,6,104
+7/6/26,DH+NK,p,15,8,non,23,7,chives,alsc,5,22
+7/6/26,DH+NK,p,15,8,non,23,7,strawberry,favi,1,8
+7/6/26,DH+NK,p,15,8,non,23,7,bedstraw,gamo,15,24
+7/6/26,DH+NK,p,15,8,non,23,7,blunt broom sedge,catr,10,24
+7/6/26,DH+NK,p,15,8,non,23,7,wood sorrel,oxst,6,7
+7/6/26,DH+NK,p,15,8,non,23,7,ticklegrass,agsc,20,35
+7/6/26,DH+NK,p,15,9,nfix,0,11,daikon,rasa,18,11
+7/6/26,DH+NK,p,15,9,nfix,0,11,giant goldenrod,sogi,1,99
+7/6/26,DH+NK,p,15,9,nfix,0,11,purple loostrife,lysa,6,70
+7/6/26,DH+NK,p,15,9,nfix,0,11,carrot,daca,4,18
+7/6/26,DH+NK,p,15,9,nfix,0,11,blunt broom sedge,catr,8,41
+7/6/26,DH+NK,p,15,9,nfix,0,11,ticklegrass,agsc,35,34
+7/6/26,DH+NK,p,15,9,nfix,0,11,strawberry,favi,1,8
+7/6/26,DH+NK,p,15,9,nfix,0,11,bedstraw,gamo,5,4
+7/6/26,DH+NK,p,15,9,nfix,0,11,quack grass,elre,2,57
+7/6/26,DH+NK,p,15,10,nfix,0,10,daikon,rasa,19,6
+7/6/26,DH+NK,p,15,10,nfix,0,10,blunt broom sedge,catr,20,27
+7/6/26,DH+NK,p,15,10,nfix,0,10,purple loostrife,lysa,5,67
+7/6/26,DH+NK,p,15,10,nfix,0,10,carrot,daca,10,17
+7/6/26,DH+NK,p,15,10,nfix,0,10,strawberry,favi,3,7
+7/6/26,DH+NK,p,15,10,nfix,0,10,quack grass,elre,4,30
+7/6/26,DH+NK,p,15,10,nfix,0,10,bedstraw,gamo,7,3
+7/6/26,DH+NK,p,15,11,non,60,6,oregano,orvu,37,71
+7/6/26,DH+NK,p,15,11,non,60,6,strawberry,favi,4,8
+7/6/26,DH+NK,p,15,11,non,60,6,daikon,rasa,12,8
+7/6/26,DH+NK,p,15,11,non,60,6,tall goldenrod,soal,2,131
+7/6/26,DH+NK,p,15,11,non,60,6,blunt broom sedge,catr,12,73
+7/6/26,DH+NK,p,15,11,non,60,6,ticklegrass,agsc,10,35
+7/6/26,DH+NK,p,15,11,non,60,6,bedstraw,gamo,18,33
+7/6/26,DH+NK,p,15,11,non,60,6,carrot,daca,5,10
+7/6/26,DH+NK,p,15,12,nfix,0,4,daikon,rasa,7,6
+7/6/26,DH+NK,p,15,12,nfix,0,4,blunt broom sedge,catr,10,79
+7/6/26,DH+NK,p,15,12,nfix,0,4,carrot,daca,2,8
+7/6/26,DH+NK,p,15,12,nfix,0,4,bedstraw,gamo,40,32
+7/6/26,DH+NK,p,15,12,nfix,0,4,annual fleabane,eran,3,78
+7/6/26,DH+NK,p,15,12,nfix,0,4,wood sorrel,oxst,7,4
+7/6/26,DH+NK,p,15,12,nfix,0,4,trailing cinquafoil,porep,3,15
+7/6/26,DH+NK,p,15,13,non,60,10,oregano,orvu,40,55
+7/6/26,DH+NK,p,15,13,non,60,10,chives,alsc,13,20
+7/6/26,DH+NK,p,15,13,non,60,10,strawberry,favi,2,13
+7/6/26,DH+NK,p,15,13,non,60,10,daikon,rasa,20,9
+7/6/26,DH+NK,p,15,13,non,60,10,carrot ,daca,6,10
+7/6/26,DH+NK,p,15,13,non,60,10,blunt broom sedge,catr,5,50
+7/6/26,DH+NK,p,15,13,non,60,10,grass,wgrass,1,45
+7/6/26,DH+NK,p,15,13,non,60,10,path rush,jute,4,21
+7/6/26,DH+NK,p,15,13,non,60,10,bedstraw ,gamo,15,37
+7/6/26,DH+NK,p,15,14,non,56,0,chives,alsc,27,35
+7/6/26,DH+NK,p,15,14,non,56,0,oregano,orvu,11,47
+7/6/26,DH+NK,p,15,14,non,56,0,bedstraw,gamo,17,57
+7/6/26,DH+NK,p,15,14,non,56,0,strawberry,favi,7,17
+7/6/26,DH+NK,p,15,14,non,56,0,wood sorrel,oxst,13,5
+7/6/26,DH+NK,p,15,14,non,56,0,common self heal,prvu,1,8
+7/6/26,DH+NK,p,15,14,non,56,0,lesser stitchwart,stgr,1,55
+7/6/26,DH+NK,p,15,14,non,56,0,blunt broom sedge,catr,20,100
+7/6/26,DH+NK,p,15,14,non,56,0,quack grass,elre,7,47
+7/6/26,DH+NK,p,15,14,non,56,0,tall goldenrod,soal,1,37
+7/6/26,DH+NK,p,15,15,nfix,5,12,clover,trpr,4,13
+7/6/26,DH+NK,p,15,15,nfix,5,12,daikon,rasa,22,8
+7/6/26,DH+NK,p,15,15,nfix,5,12,blunt broom sedge,catr,5,57
+7/6/26,DH+NK,p,15,15,nfix,5,12,quack grass,elre,10,67
+7/6/26,DH+NK,p,15,15,nfix,5,12,wood sorrel ,oxst,5,4
+7/6/26,DH+NK,p,15,15,nfix,5,12,bedstraw,gamo,12,4
+7/6/26,DH+NK,p,15,15,nfix,5,12,ticklegrass,agsc,15,20
+7/6/26,DH+NK,p,15,15,nfix,5,12,strawberry,favi,13,20
+7/6/26,DH+NK,p,15,15,nfix,5,12,carrot,daca,9,17
+7/6/26,DH+NK,p,15,15,nfix,5,12,self heal,prvu,2,10
+7/7,CR+OS,p,14,15,non,75,3,oregano,orvu,31,54
+7/7/26,CR+OS,p,14,15,non,75,3,daikon,rasa,6,5
+7/7,CR+OS,p,14,15,non,75,3,tall golden,soal,2,55
+7/7/26,CR+OS,p,14,15,non,75,3,wood sorrel ,oxst,1,2
+7/7,CR+OS,p,14,15,non,75,3,bedstraw,gamo,9,15
+7/7/26,CR+OS,p,14,15,non,75,3,carrot,daca,1,4
+7/7,CR+OS,p,14,15,non,75,3,sedge,wsedge,6,28
+7/7/2026,CR+OS,p,14,15,non,75,3,red clover,trpr,1,12
+7/7/26,CR+OS,p,14,15,non,75,3,daikon,rasa,2,7
+7/7/26,CR+OS,p,14,15,non,75,3,carrots,daca,23,44
+7/7/26,CR+OS,p,14,15,non,75,3,bedstraw,gamo,19,49
+7/7/26,CR+OS,p,14,15,non,75,3,daisy fleabane,eran,1,71
+7/7/26,CR+OS,p,14,15,non,75,3,sulfur cinquafoil,pore ,1,46
+7/7/26,CR+OS,p,14,15,non,75,3,common cinquafoil,posi,1,16
+7/7/26,CR+OS,p,14,15,non,75,3,quack grass,elre,3,42
+7/7/26,CR+OS,p,14,15,non,75,3,sedge,wsedge,20,12
+7/7/26,CR+OS,p,14,13,nfix,0,10,daikon,rasa,24,7
+7/7/26,CR+OS,p,14,13,nfix,0,10,carrot,daca,11,77
+7/7/26,CR+OS,p,14,13,nfix,0,10,tall goldenrod,soal,3,66
+7/7/26,CR+OS,p,14,13,nfix,0,10,quackgrass,elre,12,33
+7/7/26,CR+OS,p,14,13,nfix,0,10,remote sedge,care,1,76
+7/7/26,CR+OS,p,14,13,nfix,0,10,bedstraw,gamo,15,5
+7/7/26,CR+OS,p,14,13,nfix,0,10,wood sorrel,oxst,15,5
+7/7/26,CR+OS,p,14,13,nfix,0,10,hawkeweed,piau,1,7
+7/7/26,CR+OS,p,14,12,non,50,0,oregano,orvu,13,37
+7/7/26,CR+OS,p,14,12,non,50,0,carrots,daca,9,14
+7/7/26,CR+OS,p,14,12,non,50,0,bedstraw,gamo,15,11
+7/7/26,CR+OS,p,14,12,non,50,0,common cinquafoil,posi,1,5
+7/7/26,CR+OS,p,14,12,non,50,0,sulfur cinquafoil,pore ,3,10
+7/7/26,CR+OS,p,14,12,non,50,0,blunt broom sedge,catr,1,33
+7/7/26,CR+OS,p,14,12,non,50,0,greater straw sedge,cano,5,32
+7/7/26,CR+OS,p,14,12,non,50,0,soft rush,juef,20,15
+7/7/26,CR+OS,p,14,12,non,50,0,wood sorrel,oxst,4,4
+7/7/26,CR+OS,p,14,11,nfix,0,16,daikon,rasa,30,9
+7/7/26,CR+OS,p,14,11,nfix,0,16,carrots,daca,24,21
+7/7/26,CR+OS,p,14,11,nfix,0,16,white tinged sedge,caal,1,67
+7/7/26,CR+OS,p,14,11,nfix,0,16,wood sorrel,oxst,7,9
+7/7/26,CR+OS,p,14,11,nfix,0,16,daisy fleabane,eran,1,78
+7/7/26,CR+OS,p,14,11,nfix,0,16,bedstraw,gamo,6,18
+7/7/26,CR+OS,p,14,11,nfix,0,16,blunt broom sedge,catr,3,35
+7/7/26,CR+OS,p,14,11,nfix,0,16,grass,wgrass,9,35
+7/7/26,CR+OS,p,14,10,non,80,0,white clover,trre,5,46
+7/7/26,CR+OS,p,14,10,non,80,0,oregano,orvu,26,37
+7/7/26,CR+OS,p,14,10,non,80,0,chives,alsc,5,20
+7/7/26,CR+OS,p,14,10,non,80,0,tall goldenrod,soal,1,48
+7/7/26,CR+OS,p,14,10,non,80,0,bedstraw,gamo,13,40
+7/7/26,CR+OS,p,14,10,non,80,0,wood sorrel,oxst,7,4
+7/7/26,CR+OS,p,14,10,non,80,0,grass,wgrass,10,15
+7/7/26,CR+OS,p,14,10,non,80,0,oval sedge,caov,30,17
+7/7/26,CR,p,14,9,non,90,10,oregano,orvu,45,49
+7/7/26,CR,p,14,9,non,90,10,trailing cinquafoil,porep,1,9
+7/7/26,CR,p,14,9,non,90,10,carrot,daca,3,16
+7/7/26,CR,p,14,9,non,90,10,daikon,rasa,15,7
+7/7/26,CR,p,14,9,non,90,10,common bent,agca,1,10
+7/7/26,CR,p,14,9,non,90,10,oval sedge,caov,8,30
+7/7/26,CR,p,14,9,non,90,10,bedstraw,gamo,1,50
+7/7/26,CR,p,14,8,nfix,5,10,daisy fleabane,eran,1,107
+7/7/26,CR,p,14,8,nfix,5,10,tall goldenrod,soal,5,120
+7/7/26,CR,p,14,8,nfix,5,10,wood sorrel,oxst,23,15
+7/7/26,CR,p,14,8,nfix,5,10,daikon,rasa,18,7
+7/7/26,CR,p,14,8,nfix,5,10,carrot,daca,13,10
+7/7/26,CR,p,14,8,nfix,5,10,sensitive fern,onse,3,36
+7/7/26,CR,p,14,8,nfix,5,10,blunt broom sedge,catr,20,20
+7/7/26,CR,p,14,8,nfix,5,10,white clover,trre,30,7
+7/7/26,CR,p,14,8,nfix,5,10,trailing cinquafoil,porep,2,20
+7/7/26,CR,p,14,8,nfix,5,10,quack grass,elre,5,30
+7/7/26,CR,p,14,8,nfix,5,10,bedstraw,gamo,1,27
+7/7/26,CR+OS,p,14,7,nfix,2,15,white clover,trre,4,5
+7/7/26,CR+OS,p,14,7,nfix,2,15,daikon,rasa,17,9
+7/7/26,CR+OS,p,14,7,nfix,2,15,wild carrot,daca,25,26
+7/7/26,CR+OS,p,14,7,nfix,2,15,wood sorrel,oxst,13,6
+7/7/26,CR+OS,p,14,7,nfix,2,15,quack grass,elre,31,48
+7/7/26,CR+OS,p,14,7,nfix,2,15,american fox sedge,cavu,10,81
+7/7/26,CR+OS,p,14,7,nfix,2,15,tall goldenrod,soal,1,57
+7/7/26,CR+OS,p,14,7,nfix,2,15,common dog violet,viso,7,17
+7/7/26,CR+OS,p,14,6,non,35,6,common cinquefoil,posi,1,20
+7/7/26,CR+OS,p,14,6,non,35,6,oregano,orvu,10,41
+7/7/26,CR+OS,p,14,6,non,35,6,daikon,rasa,9,10
+7/7/26,CR+OS,p,14,6,non,35,6,flattop,eugr,1,62
+7/7/26,CR+OS,p,14,6,non,35,6,sensitive fern,onse,4,50
+7/7/26,CR+OS,p,14,6,non,35,6,blunt broom sedge,catr,6,44
+7/7/26,CR+OS,p,14,6,non,35,6,remote sedge,care,30,32
+7/7/26,CR+OS,p,14,6,non,35,6,lesser stitchwart,stgr,1,38
+7/7/26,CR+OS,p,14,6,non,35,6,path rush,jute,10,29
+7/7/26,CR+OS,p,14,6,non,35,6,wood sorrel,oxst,4,12
+7/7/26,CR+OS,p,14,6,non,35,6,bedstraw,gamo,10,74
+7/7/26,CR+OS,p,14,6,non,35,6,quack grass,elre,2,42
+7/8/26,CR,p,14,5,non,15,5,oregano,orvu,3,49
+7/8/26,CR,p,14,5,non,15,5,daikon,rasa,4,11
+7/8/26,CR,p,14,5,non,15,5,tall goldenrod,soal,3,102
+7/8/26,CR,p,14,5,non,15,5,sensitive fern,onse,18,60
+7/8/26,CR,p,14,5,non,15,5,oval sedge,caov,10,44
+7/8/26,CR,p,14,5,non,15,5,path rush,jute,40,41
+7/8/26,CR,p,14,5,non,15,5,trailing cinquafoil,porep,1,17
+7/8/26,CR,p,14,5,non,15,5,chives,alsc,3,38
+7/8/26,CR,p,14,5,non,15,5,wood sorrel,oxst,2,26
+7/8/26,CR,p,14,5,non,15,5,common cinquafoil,posi,2,10
+7/8/26,CR,p,14,5,non,15,5,carrot,daca,5,5
+7/8/26,CR,p,14,5,non,15,5,bedstraw,gamo,1,6
+7/8/26,CR,p,14,5,non,15,5,common bent,agca,5,20
+7/8/26,CR,p,14,4,nfix,0,3,daikon,rasa,4,8
+7/8/26,CR,p,14,4,nfix,0,3,trailing cinquafoil,porep,9,30
+7/8/26,CR,p,14,4,nfix,0,3,lady fern,atan,6,48
+7/8/26,CR,p,14,4,nfix,0,3,sensitive fern,onse,4,48
+7/8/26,CR,p,14,4,nfix,0,3,tall goldenrod,soal,1,38
+7/8/26,CR,p,14,4,nfix,0,3,oval sedge,caov,20,69
+7/8/26,CR,p,14,4,nfix,0,3,path rush,jute,10,48
+7/8/26,CR,p,14,4,nfix,0,3,american fox sedge,cavu,20,39
+7/8/26,CR,p,14,4,nfix,0,3,bedstraw,gamo,2,32
+7/8/26,CR,p,14,4,nfix,0,3,lesser stitchwart,stgr,5,29
+7/8/26,CR,p,14,4,nfix,0,3,carrots,daca,3,7
+7/8/26,CR,p,14,4,nfix,0,3,wood sorrel, oxst,1,6
+7/8/26,CR,p,14,3,non,10,1,oregano,orvu,10,63
+7/8/26,CR,p,14,3,non,10,1,common cinquafoil,posi,3,42
+7/8/26,CR,p,14,3,non,10,1,daikon,rasa,2,3
+7/8/26,CR,p,14,3,non,10,1,sensitive fern,onse,4,39
+7/8/26,CR,p,14,3,non,10,1,wood sorrel,oxst,2,1
+7/8/26,CR,p,14,3,non,10,1,tall goldenrode,soal,2,87
+7/8/26,CR,p,14,3,non,10,1,carrot,daca,3,2
+7/8/26,CR,p,14,3,non,10,1,oval sedge,caov,10,20
+7/8/26,CR,p,14,3,non,10,1,american fox sedge,cavu,5,42
+7/8/26,CR,p,14,2,nfix,0,5,strawberry,favi,2,16
+7/8/26,CR,p,14,2,nfix,0,5,daikon,rasa,15,8
+7/8/26,CR,p,14,2,nfix,0,5,tall goldenrod,soal,4,106
+7/8/26,CR,p,14,2,nfix,0,5,wood sorrel,oxst,4,12
+7/8/26,CR,p,14,2,nfix,0,5,carrot,daca,8,11
+7/8/26,CR,p,14,2,nfix,0,5,bedstraw,gamo,2,30
+7/8/26,CR,p,14,2,nfix,0,5,oval sedge,caov,10,56
+7/8/26,CR,p,14,2,nfix,0,5,sensitive fern,onse,2,25
+7/8/26,CR,p,14,2,nfix,0,5,common bent,agca,5,33
+7/8/26,CR,p,14,2,nfix,0,5,common cinquafoil,posi,1,12
+7/8/26,CR,p,14,2,nfix,0,5,orange hawkweed,piau,2,8
+7/8/26,CR,p,14,1,nfix,0,0,tall goldenrod,soal,2,82
+7/8/26,CR,p,14,1,nfix,0,0,common cinquafoil,posi,6,25
+7/8/26,CR,p,14,1,nfix,0,0,trailing cinquafoil,porep,2,24
+7/8/26,CR,p,14,1,nfix,0,0,bedstraw,gamo,2,13
+7/8/26,CR,p,14,1,nfix,0,0,lesser stitchwart,stgr,3,14
+7/8/26,CR,p,14,1,nfix,0,0,oval sedge,caov,20,64
+7/8/26,CR,p,14,1,nfix,0,0,sensitive fern,onse,7,44
+7/8/26,CR,p,14,0,non,5,30,daikon,rasa,20,8
+7/8/26,CR,p,14,0,non,5,30,white clover,trre,1,29
+7/8/26,CR,p,14,0,non,5,30,greater straw sedge,cano,2,10
+7/8/26,CR,p,14,0,non,5,30,wood sorrel,oxst,10,26
+7/8/26,CR,p,14,0,non,5,30,trailing cinquafoil,porep,2,33
+7/8/26,CR,p,14,0,non,5,30,sensitive fern,onse,5,24
+7/8/26,CR,p,14,0,non,5,30,yarrow,acmi,11,27
+7/8/26,CR,p,14,0,non,5,30,oregano,orvu,1,20
+7/8/26,CR,p,14,0,non,5,30,common cinquafoil,posi,8,26
+7/8/26,CR,p,14,0,non,5,30,blunt broom sedge,catr,10,59
+7/8/26,CR,p,14,0,non,5,30,ticklegrass,agsc,20,15
+7/8/26,CR,p,14,0,non,5,30,tall goldenrod,soal,1,54
+7/7/26,EO,p,13,0,non,10,3,oregano,orvu,6,32
+7/7/26,EO,p,13,0,non,10,3,strawberry,favi,9,14
+7/7/26,EO,p,13,0,non,10,3,daikon,rasa,7,11
+7/7/26,EO,p,13,0,non,10,3,annual fleabane,eran,4,19
+7/7/26,EO,p,13,0,non,10,3,giant goldenrod,sogi,2,48
+7/7/26,EO,p,13,0,non,10,3,sensitive fern,onse,4,39
+7/7/26,EO,p,13,0,non,10,3,blunt broom sedge,catr,10,31
+7/7/26,EO,p,13,0,non,10,3,sweet vernal grass,anod,2,40
+7/7/26,EO,p,13,0,non,10,3,oval sedge,caov,35,54
+7/7/26,EO,p,13,0,non,10,3,common cinquefoil,posi,2,4
+7/7/26,EO,p,13,1,nfix,12,4,lupin,lupe,7,43
+7/7/26,EO,p,13,1,nfix,12,4,daikon,rasa,7,11
+7/7/26,EO,p,13,1,nfix,12,4,trailing cinquafoil,porep,15,17
+7/7/26,EO,p,13,1,nfix,12,4,oval sedge,caov,15,44
+7/7/26,EO,p,13,1,nfix,12,4,bedstraw,gamo,1,33
+7/7/26,EO,p,13,2,nfix,2,7,daikon,rasa,12,7
+7/7/26,EO,p,13,2,nfix,2,7,white clover,trre,4,4
+7/7/26,EO,p,13,2,nfix,2,7,tall goldenrod,soal,3,108
+7/7/26,EO,p,13,2,nfix,2,7,bedstraw,gamo,6,27
+7/7/26,EO,p,13,2,nfix,2,7,wood sorrel,oxst,18,2
+7/7/26,EO,p,13,2,nfix,2,7,trailing cinquafoil,porep,3,13
+7/7/26,EO,p,13,2,nfix,2,7,strawberry,favi,2,12
+7/7/26,EO,p,13,2,nfix,2,7,wild carrot,daca,3,4
+7/7/26,EO,p,13,2,nfix,2,7,oval sedge,caov,26,99
+7/7/26,EO,p,13,2,nfix,2,7,common bent,agca,9,32
+7/7/26,EO,p,13,3,non,0,0,sensitive fern,onse,7,52
+7/7/26,EO,p,13,3,non,0,0,bedstraw,gamo,7,40
+7/7/26,EO,p,13,3,non,0,0,blunt broom sedge,catr,15,38
+7/7/26,EO,p,13,3,non,0,0,tall goldenrod,soal,3,127
+7/7/26,EO,p,13,3,non,0,0,wild carrot,daca,7,3
+7/7/26,EO,p,13,3,non,0,0,white clover,trre,2,3
+7/7/26,EO,p,13,4,fix,3,5,sensitive fern,onse,13,35
+7/7/26,EO,p,13,4,fix,3,5,path rush,jute,7,81
+7/7/26,EO,p,13,4,fix,3,5,remote sedge,care,12,56
+7/7/26,EO,p,13,4,fix,3,5,blunt broom sedge,catr,20,43
+7/7/26,EO,p,13,4,fix,3,5,bedstraw,gamo,4,38
+7/7/26,EO,p,13,4,fix,3,5,carrot,daca,5,7
+7/7/26,EO,p,13,4,fix,3,5,clover,trre,3,5
+7/7/26,EO,p,13,4,fix,3,5,daikon,rasa,9,6
+7/7/26,EO,p,13,5,non,20,9,oregano,rorvu,6,58
+7/7/26,EO,p,13,5,non,20,9,chives,alsc,7,41
+7/7/26,EO,p,13,5,non,20,9,daikon,rasa,19,4
+7/7/26,EO,p,13,5,non,20,9,sensitive fern,onse,10,34
+7/7/26,EO,p,13,5,non,20,9,strawberry,favi,10,34
+7/7/26,EO,p,13,5,non,20,9,quack grass,elre,10,41
+7/7/26,EO,p,13,5,non,20,9,blunt broom sedge,catr,20,44
+7/7/26,EO,p,13,5,non,20,9,american fox sedge,cavu,5,57
+7/7/26,EO,p,13,5,non,20,9,bedtraw,gamo,2,28
+7/7/26,EO,p,13,5,non,20,9,wild carrot,daca,5,9
+7/7/26,EO+NK,p,13,6,non,5,6,daikon,rasa,14,2
+7/7/26,EO+NK,p,13,6,non,5,6,strawberry,favi,6,18
+7/7/26,EO+NK,p,13,6,non,5,6,oregano,orvu,2,28
+7/7/26,EO+NK,p,13,6,non,5,6,bedstraw,gamo,9,53
+7/7/26,EO+NK,p,13,6,non,5,6,sensitive fern,onse,2,5
+7/7/26,EO+NK,p,13,6,non,5,6,smooth rush,juef,10,36
+7/7/26,EO+NK,p,13,6,non,5,6,blunt broom sedge,catr,25,39
+7/7/26,EO+NK,p,13,6,non,5,6,quack grass,elre,15,65
+7/7/26,EO+NK,p,13,6,non,5,6,fleasbane,eran,16,68
+7/7/26,EO+NK,p,13,6,non,5,6,purple loostrife,lysa,2,56
+7/7/26,EO+NK,p,13,7,fix,20,10,tall,soal,7,104
+7/7/26,EO+NK,p,13,7,fix,20,10,clover,trre,23,6
+7/7/26,EO+NK,p,13,7,fix,20,10,trailing cinquafoil,porep,3,5
+7/7/26,EO+NK,p,13,7,fix,20,10,bedstraw,gamo,4,18
+7/7/26,EO+NK,p,13,7,fix,20,10,remote sedge,care,6,17
+7/7/26,EO+NK,p,13,7,fix,20,10,path rush,jute,10,21
+7/7/26,EO+NK,p,13,8,fix,15,3,daikon,rasa,3,3
+7/7/26,EO+NK,p,13,8,fix,15,3,clover,trre,20,6
+7/7/26,EO+NK,p,13,8,fix,15,3,tall goldenrod,soal,3,86
+7/7/26,EO+NK,p,13,8,fix,15,3,trailing cinquafoil,porep,5,16
+7/7/26,EO+NK,p,13,8,fix,15,3,bedstraw,gamo,4,14
+7/7/26,EO+NK,p,13,8,fix,15,3,common bent,agca,3,15
+7/7/26,EO+NK,p,13,8,fix,15,3,remote sedge,care,20,37
+7/7/26,EO+NK,p,13,8,fix,15,3,carrot,daca,7,20
+7/7/26,EO+NK,p,13,8,fix,15,3,quack grass,elre,4,40
+7/7/26,EO+NK,p,13,9,non,10,10,daikon,rasa,20,8
+7/7/26,EO+NK,p,13,9,non,10,10,oregano,orvu,10,44
+7/7/26,EO+NK,p,13,9,non,10,10,trailing cinquafoil,porep,2,21
+7/7/26,EO+NK,p,13,9,non,10,10,blunt broom sedge,catr,14,37
+7/7/26,EO+NK,p,13,9,non,10,10,carrot,daca,7,4
+7/7/26,EO+NK,p,13,9,non,10,10,sedge,wsedge,5,32
+7/7/26,EO+NK,p,13,9,non,10,10,bedstraw,gamo,14,37
+7/7/26,EO+NK,p,13,9,non,10,10,clover,trre,6,7
+7/7/26,EO+NK,p,13,9,non,10,10,wood sorrel,oxst,4,6
+7/7/26,EO+NK,p,13,10,non,50,16,oregano,orvu,41,50
+7/7/26,EO+NK,p,13,10,non,50,16,chives,alsc,5,44
+7/7/26,EO+NK,p,13,10,non,50,16,daikon,rasa,30,10
+7/7/26,EO+NK,p,13,10,non,50,16,oval sedge,caov,18,238
+7/7/26,EO+NK,p,13,10,non,50,16,sulfur cinquafoil,pore,4,18
+7/7/26,EO+NK,p,13,10,non,50,16,timothy,phpr,6,18
+7/7/26,EO+NK,p,13,10,non,50,16,bedstraw,gamo,10,41
+7/7/26,EO+NK,p,13,10,non,50,16,wild carrot,daca,5,9
+7/7/26,EO+NK,p,13,11,fix,5,3,path rush,jute,15,74
+7/7/26,EO+NK,p,13,11,fix,5,3,sulfur cinquafoil,pore,1,59
+7/7/26,EO+NK,p,13,11,fix,5,3,tall goldenrod,soal,1,71
+7/7/26,EO+NK,p,13,11,fix,5,3,carrot,daca,11,26
+7/7/26,EO+NK,p,13,11,fix,5,3,wood sorrel ,oxst,10,8
+7/7/26,EO+NK,p,13,11,fix,5,3,clover,trre,7,4
+7/7/26,EO+NK,p,13,11,fix,5,3,daikon,rasa,3,3
+7/7/26,EO+NK,p,13,11,fix,5,3,bedstraw,gamo,2,31
+7/7/26,EO+NK,p,13,11,fix,5,3,common bent,agca,10,38
+7/7/26,EO+NK,p,13,11,fix,5,3,stitchwort,stgr,2,25
+7/7/26,EO+NK,p,13,12,non,26,6,oregano,orvu,26,47
+7/7/26,EO+NK,p,13,12,non,26,6,daikon,rasa,12,12
+7/7/26,EO+NK,p,13,12,non,26,6,blunt broom sedge,catr,16,45
+7/7/26,EO+NK,p,13,12,non,26,6,bedstraw,gamo,20,40
+7/7/26,EO+NK,p,13,12,non,26,6,sulfur cinquafoil,pore,5,10
+7/7/26,EO+NK,p,13,12,non,26,6,sensitive fern,onse,2,22
+7/7/26,EO+NK,p,13,12,non,26,6,wild carrot,daca,5,10
+7/7/26,EO+NK,p,13,12,non,26,6,timothy grass,phpr,7,41
+7/7/26,EO+NK,p,13,13,fix,5,5,tall goldenrod,soal,2,60
+7/7/26,EO+NK,p,13,13,fix,5,5,carrot,daca,17,32
+7/7/26,EO+NK,p,13,13,fix,5,5,wood sorrel,oxst,15,6
+7/7/26,EO+NK,p,13,13,fix,5,5,bedstraw,gamo,3,33
+7/7/26,EO+NK,p,13,13,fix,5,5,annual fleabane,eran,2,
+7/7/26,EO+NK,p,13,13,fix,5,5,clover,trre,7,8
+7/7/26,EO+NK,p,13,13,fix,5,5,daikon,rasa,4,5
+7/7/26,EO+NK,p,13,14,fix,0,3,daikon,rasa,3,5
+7/7/26,EO+NK,p,13,14,fix,0,3,carrot,daca,20,17
+7/7/26,EO+NK,p,13,14,fix,0,3,wood sorrel,oxst,30,7
+7/7/26,EO+NK,p,13,14,fix,0,3,trailing cinquafoil,porep,1,13
+7/7/26,EO+NK,p,13,14,fix,0,3,bedstraw,gamo,1,19
+7/7/26,EO+NK,p,13,14,fix,0,3,quack grass,elre,5,9
+7/7/26,EO+NK,p,13,15,non,91,8,daikon,rasa,16,12
+7/7/26,EO+NK,p,13,15,non,91,8,oregano,orvu,103,50
+7/7/26,EO+NK,p,13,15,non,91,8,bedstraw,gamo,23,45
+7/7/26,EO+NK,p,13,15,non,91,8,wood sorrel,oxst,12,3
+7/7/26,EO+NK,p,13,15,non,91,8,sweet vernal grass,anod,7,43
+7/7/26,EO+NK,p,13,15,non,91,8,blunt broom sedge,catr,15,37
+7/7/26,EO+NK,p,13,15,non,91,8,sulfur cinquafoil,pore,1,12
+7/7/26,EO+NK,p,12,15,fix,0,15,bedstraw,gamo,6,33
+7/8/26,EO+NK,p,12,15,fix,0,15,tall goldenrod,soal,1,66
+7/8/26,EO+NK,p,12,15,fix,0,15,daikon,rasa,19,11
+7/8/26,EO+NK,p,12,15,fix,0,15,carrot,daca,15,30
+7/8/26,EO+NK,p,12,15,fix,0,15,trailing cinquafoil,porep,1,8
+7/8/26,EO+NK,p,12,15,fix,0,15,blunt broom sedge,catr,15,33
+7/8/26,EO+NK,p,12,14,non,72,17,oregano,orvu,81,40
+7/8/26,EO+NK,p,12,14,non,72,17,daikon,rasa,34,12
+7/8/26,EO+NK,p,12,14,non,72,17,wild carrot,daca,8,16
+7/8/26,EO+NK,p,12,14,non,72,17,sulfur cinquafoil,porep,2,8
+7/8/26,EO+NK,p,12,14,non,72,17,bedstraw,gamo,19,51
+7/8/26,EO+NK,p,12,14,non,72,17,timothy,phpr,9,35
+7/8/26,EO+NK,p,12,14,non,72,17,blunt broom sedge,catr,6,46
+7/8/26,EO+NK,p,12,14,non,72,17,foxtail ahhh grass,cavu,5,75
+7/8/26,EO+NK,p,12,13,non,47,7,oregano,orvu,51,38
+7/8/26,EO+NK,p,12,13,non,47,7,tall goldenrod,soal,3,50
+7/8/26,EO+NK,p,12,13,non,47,7,daikon,rasa,14,12
+7/8/26,EO+NK,p,12,13,non,47,7,bedstraw,gamo,10,35
+7/8/26,EO+NK,p,12,13,non,47,7,wild carrot,daca,6,8
+7/8/26,EO+NK,p,12,13,non,47,7,common cinquefoil,posi,5,6
+7/8/26,EO+NK,p,12,13,non,47,7,wood sorrel,oxst,13,3
+7/8/26,EO+NK,p,12,13,non,47,7,timothy,phpr,5,37
+7/8/26,EO+NK,p,12,13,non,47,7,blunt broom sedge,catr,18,34
+7/8/26,EO+NK,p,12,13,non,47,7,ticklegrass,agsc,10,22
+7/8/26,EO,p,12,12,fix,1,40,daikon,rasa,28,9
+7/8/26,EO,p,12,12,fix,1,40,carrot,daca,18,38
+7/8/26,EO,p,12,12,fix,1,40,blunt broom sedge,catr,10,44
+7/8/26,EO,p,12,12,fix,1,40,sensitive fern,onse,3,15
+7/8/26,EO,p,12,12,fix,1,40,wood sorrel,oxst,5,9
+7/8/26,EO,p,12,12,fix,1,40,clover,trre,4,13
+7/8/26,EO,p,12,12,fix,1,40,timothy,phpr,25,57
+7/8/26,NK,p,12,11,non,46,1,oregano,orvu,40,53
+7/8/26,NK,p,12,11,non,46,1,wood sorrel,oxst,15,12
+7/8/26,NK,p,12,11,non,46,1,tall goldenrod,soal,3,110
+7/8/26,NK,p,12,11,non,46,1,trailing cinquafoil,porep,2,14
+7/8/26,NK,p,12,11,non,46,1,sulfur cinquafoil,pore,2,13
+7/8/26,NK,p,12,11,non,46,1,wild carrot;7,daca,7,6
+7/8/26,NK,p,12,11,non,46,1,bedstraw,gamo,5,10
+7/8/26,NK,p,12,11,non,46,1,lesser stitchwart,stgr,1,10
+7/8/26,NK,p,12,11,non,46,1,timothy,phpr,9,43
+7/8/26,NK,p,12,11,non,46,1,blunt broom sedge,catr,5,10
+7/8/26,NK,p,12,11,non,46,1,ticklegrass,agsc,15,49
+7/8/26,NK,p,12,11,non,46,1,path rush,jute,11,44
+7/8/26,NK,p,12,11,non,46,1,daikon,rasa,1,10
+7/8/26,EP,p,12,10,fix,10,5,lupine,lupe,2,34
+7/8/26,EP,p,12,10,fix,10,5,wood sorrel,oxst,22,22
+7/8/26,EP,p,12,10,fix,10,5,daikon,rasa,10,8
+7/8/26,EP,p,12,10,fix,10,5,remote sedge,care,25,50
+7/8/26,EP,p,12,10,fix,10,5,carrot,daca,6,15
+7/8/26,EP,p,12,10,fix,10,5,tall goldenrod,soal,1,103
+7/8/26,EP,p,12,9,fix,0,5,annual fleabane,eran ,2,69
+7/8/26,EP,p,12,9,fix,0,5,smooth meadow,popr,20,72
+7/8/26,EP,p,12,9,fix,0,5,blunt broom sedge,catr,30,77
+7/8/26,EP,p,12,9,fix,0,5,carrot,daca,12,28
+7/8/26,EP,p,12,9,fix,0,5,daikon,rasa,14,7
+7/8/26,EP,p,12,9,fix,0,5,trailing cinquafoil,porep,1,14
+7/8/26,EP,p,12,9,fix,0,5,bedstraw,gamo,2,12
+7/8/26,EP,p,12,9,fix,0,5,wood sorrel,oxst,1,3
+7/8/26,EP,p,12,9,fix,0,5,common bent,agca,6,61
+7/8/26,NK,p,12,8,non,27,4,oregano,orvu,23,42
+7/8/26,NK,p,12,8,non,27,4,chives,alsc,5,26
+7/8/26,NK,p,12,8,non,27,4,tall goldenrod,soal,4,107
+7/8/26,NK,p,12,8,non,27,4,bedstraw,gamo,17,84
+7/8/26,NK,p,12,8,non,27,4,wild carrot,daca,18,7
+7/8/26,NK,p,12,8,non,27,4,strawberry,favi,1,6
+7/8/26,NK,p,12,8,non,27,4,wood sorrel,oxst,35,9
+7/8/26,NK,p,12,8,non,27,4,moss,hycu,7,27
+7/8/26,NK,p,12,8,non,27,4,cinquefoil,posi,2,7
+7/8/26,NK,p,12,8,non,27,4,timothy,phpr,7,27
+7/8/26,NK,p,12,8,non,27,4,blunt broom sedge,catr,12,55
+7/8/26,NK,p,12,8,non,27,4,ticklegrass,agsc,11,41
+7/8/26,NK,p,12,8,non,27,4,path rush,jute,5,35
+7/8/26,NK,p,12,8,non,27,4,lesser stitchwart,stgr,1,55
+7/8/26,NK,p,12,7,non,25,3,oregano,orvu,11,37
+7/8/26,NK,p,12,7,non,25,3,chives,alsc,2,44
+7/8/26,NK,p,12,7,non,25,3,strawberry,favi,9,14
+7/8/26,NK,p,12,7,non,25,3,daikon,rasa,7,8
+7/8/26,NK,p,12,7,non,25,3,violet,viso,8,5
+7/8/26,NK,p,12,7,non,25,3,bedstraw,gamo,25,31
+7/8/26,NK,p,12,7,non,25,3,wild carrot,daca,2,5
+7/8/26,NK,p,12,7,non,25,3,common cinquefoil,posi,3,6
+7/8/26,NK,p,12,7,non,25,3,tall goldenrod,soal,2,55
+7/8/26,NK,p,12,7,non,25,3,timothy,phpr,20,56
+7/8/26,NK,p,12,7,non,25,3,blunt broom sedge,catr,7,87
+7/8/26,NK,p,12,7,non,25,3,trailing cinquafoil,porep,1,20
+7/8/26,EP,p,12,6,fix,1,1,blunt broom sedge,catr,15,81
+7/8/26,EP,p,12,6,fix,1,1,carrot,daca,11,18
+7/8/26,EP,p,12,6,fix,1,1,clover,trre,3,5
+7/8/26,EP,p,12,6,fix,1,1,common cinquefoil,posi,10,27
+7/8/26,EP,p,12,6,fix,1,1,bedstraw,gamo,1,29
+7/8/26,EP,p,12,6,fix,1,1,strawberry,favi,1,12
+7/8/26,EP,p,12,6,fix,1,1,daikon,rasa,3,8
+7/8/26,EP,p,12,6,fix,1,1,tall goldenrod,soal,1,73
+7/8/26,EP,p,12,6,fix,1,1,sensitive fern,onse,1,16
+7/8/26,EP,p,12,6,fix,1,1,common bent,agca,10,52
+7/8/26,EP,p,12,5,fix,40,1,sensitive fern,onse,9,26
+7/8/26,EP,p,12,5,fix,40,1,lupine,lupe,7,44
+7/8/26,EP,p,12,5,fix,40,1,oats,phau,1,146
+7/8/26,EP,p,12,5,fix,40,1,american fox sedge,cavu,10,52
+7/8/26,EP,p,12,5,fix,40,1,tall goldenrod,soal,4,62
+7/8/26,EP,p,12,5,fix,40,1,blunt broom sedge,catr,10,51
+7/8/26,EP,p,12,5,fix,40,1,daikon,rasa,3,7
+7/8/26,EP,p,12,5,fix,40,1,wood sorrel,oxst,4,3
+7/8/26,EP,p,12,5,fix,40,1,path rush,jute,10,38
+7/8/26,EP,p,12,5,fix,40,1,carrot,daca,4,24
+7/8/26,EP,p,12,5,fix,40,1,bedstraw,gamo,1,10
+7/8/26,EP,p,12,5,fix,40,1,clover,trre,1,4
+7/8/26,EP,p,12,5,fix,40,1,purple loostrife,lysa,1,28
+7/8/26,NK,p,12,4,non,1,5,button bush,,3,45
+7/8/26,NK,p,12,4,non,1,5,strawberry,favi,1,11
+7/8/26,NK,p,12,4,non,1,5,tall goldenrod,soal,3,167
+7/8/26,NK,p,12,4,non,1,5,daikon,rasa,10,9
+7/8/26,NK,p,12,4,non,1,5,sensitive fern,onse,7,48
+7/8/26,NK,p,12,4,non,1,5,purple loostrife,lysa,1,59
+7/8/26,NK,p,12,4,non,1,5,blunt broom sedge,catr,8,53
+7/8/26,NK,p,12,4,non,1,5,american fox sedge,cavu,14,94
+7/8/26,NK,p,12,4,non,1,5,carrot,daca,7,17
+7/8/26,NK,p,12,4,non,1,5,common bent,agca,4,37
+7/8/26,NK,p,12,4,non,1,5,lupine ,lupe,1,5
+7/8/26,EP,p,12,3,fix,0,1,daikon,rasa,3,7
+7/8/26,EP,p,12,3,fix,0,1,bedstraw,gamo,7,32
+7/8/26,EP,p,12,3,fix,0,1,sensitive fern,onse,9,42
+7/8/26,EP,p,12,3,fix,0,1,tall goldenrod,soal,1,83
+7/8/26,EP,p,12,3,fix,0,1,wide sedge,wsedge,10,29
+7/8/26,NK,p,12,2,non,10,18,oregano,orvu,8,41
+7/8/26,NK,p,12,2,non,10,18,strawberry,favi,4,7
+7/8/26,NK,p,12,2,non,10,18,daikon,rasa,27,12
+7/8/26,NK,p,12,2,non,10,18,tall goldenrod,soal,10,72
+7/8/26,NK,p,12,2,non,10,18,blunt broom sedge,catr,18,73
+7/8/26,NK,p,12,2,non,10,18,trailing cinquafoil,porep,1,27
+7/8/26,NK,p,12,2,non,10,18,sensitive fern,onse,11,33
+7/8/26,NK,p,12,2,non,10,18,bedstraw,gamo,20,45
+7/8/26,NK,p,12,2,non,10,18,wood sorrel,oxst,17,21
+7/8/26,NK,p,12,2,non,10,18,wild carrot,daca,4,7
+7/8/26,NK,p,12,2,non,10,18,yarrow,acmi,1,21
+7/8/26,NK,p,12,1,non,6,3,strawberry,favi,8,11
+7/8/26,NK,p,12,1,non,6,3,daikon,rasa,6,9
+7/8/26,NK,p,12,1,non,6,3,wrinkle leaf goldenrod,soru,1,82
+7/8/26,NK,p,12,1,non,6,3,tall goldenrod,soal,1,78
+7/8/26,NK,p,12,1,non,6,3,st. johns wort,,1,79
+7/8/26,NK,p,12,1,non,6,3,sensitive fern,onse,13,50
+7/8/26,NK,p,12,1,non,6,3,blunt broom sedge,catr,19,56
+7/8/26,NK,p,12,1,non,6,3,bedstraw,gamo,11,45
+7/8/26,NK,p,12,1,non,6,3,carrot,daca,3,5
+7/8/26,NK,p,12,1,non,6,3,trailing cinquafoil,porep,5,13
+7/8/26,NK,p,12,1,non,6,3,club moss,span,5,6
+7/8/26,NK,p,12,1,non,6,3,wood sorrel,oxst,4,23
+7/8/26,EP,p,12,0,fix,40,1,lupine,lupe,8,89
+7/8/26,EP,p,12,0,fix,40,1,daikon,rasa,3,4
+7/8/26,EP,p,12,0,fix,40,1,bedstrraw,gamo,3,21
+7/8/26,EP,p,12,0,fix,40,1,trailing cinquafoil,porep,5,79
+7/8/26,EP,p,12,0,fix,40,1,sensitive fern,onse,12,4
+7/8/26,EP,p,12,0,fix,40,1,wide sedge,wsedge,5,21
+7/8/26,EP,p,12,0,fix,40,1,rasberry,rual,2,10
+7/8/26,EP,p,11,15,fix,0,5,bedstraw,gamo,3,30
+7/8/26,EP,p,11,15,fix,0,5,carrot,daca,16,87
+7/8/26,EP,p,11,15,fix,0,5,blunt broom sedge,catr,15,27
+7/8/26,EP,p,11,15,fix,0,5,timothy,phpr,10,24
+7/8/26,EP,p,11,15,fix,0,5,daikon,rasa,10,11
+7/8/26,EP,p,11,15,fix,0,5,wood sorrel,oxst,10,6
+7/8/26,CR,p,11,14,non,75,75,oregano,orvu,21,42
+7/8/26,CR,p,11,14,non,75,75,daikon,rasa,40,13
+7/8/26,CR,p,11,14,non,75,75,tall goldenrod,soal,2,112
+7/8/26,CR,p,11,14,non,75,75,bedstraw,gamo,8,33
+7/8/26,CR,p,11,14,non,75,75,common bent,agca,5,58
+7/8/26,CR,p,11,14,non,75,75,common cinquefoil,posi,2,25
+7/8/26,CR,p,11,13,non,80,50,oregano,orvu,50,59
+7/8/26,CR,p,11,13,non,80,50,daikon,rasa,30,10
+7/8/26,CR,p,11,13,non,80,50,bedstraw,gamo,7,59
+7/8/26,CR,p,11,13,non,80,50,oval sedge,caov,10,19
+7/8/26,CR,p,11,13,non,80,50,clovers,trre,2,14
+7/8/26,CR,p,11,13,non,80,50,carrots,daca,5,10
+7/8/26,CR,p,11,13,non,80,50,lesser stitchwart,stgr,5,32
+7/8/26,CR,p,11,13,non,80,50,tall goldenrod,soal,1,96
+7/8/26,CR,p,11,13,non,80,50,timothy,phpr,5,29
+7/8/26,EP,p,11,12,fix,0,30,daikon,rasa,26,9
+7/8/26,EP,p,11,12,fix,0,30,carrots,daca,25,35
+7/8/26,EP,p,11,12,fix,0,30,wood sorrel,oxst,10,6
+7/8/26,EP,p,11,12,fix,0,30,bedstraw,gamo,1,26
+7/8/26,EP,p,11,12,fix,0,30,trailing cinquafoil,porep,1,11
+7/8/26,EP,p,11,12,fix,0,30,tall goldenrod,soal,1,12
+7/8/26,CR,p,11,11,non,50,40,oregano,orvu,19,54
+7/8/26,CR,p,11,11,non,50,40,daikon,rasa,40,9
+7/8/26,CR,p,11,11,non,50,40,carrot,daca,10,6
+7/8/26,CR,p,11,11,non,50,40,tall goldenrod,soal,2,81
+7/8/26,CR,p,11,11,non,50,40,timothy,phpr,15,48
+7/8/26,CR,p,11,11,non,50,40,common cinquefoil,posi,3,12
+7/8/26,CR,p,11,11,non,50,40,blunt broom sedge,catr,10,28
+7/8/26,CR,p,11,11,non,50,40,wood sorrel,oxst,5,3
+7/8/26,CR,p,11,11,non,50,40,clover,trre,5,3
+7/10/26,OS,p,11,10,nfix,0,7,timothy,phpr,9,79
+7/10/26,OS,p,11,10,nfix,0,7,purple loostrife,lysa,2,84
+7/10/26,OS,p,11,10,nfix,0,7,carrot,daca,7,39
+7/10/26,OS,p,11,10,nfix,0,7,wood sorrel,oxst,3,24
+7/10/26,OS,p,11,10,nfix,0,7,greater straw sedge,,13,89
+7/10/26,OS,p,11,10,nfix,0,7,blunt broom sedge,,7,42
+7/10/26,OS,p,11,10,nfix,0,7,tall fescue,,87,12
+7/10/26,OS,p,11,10,nfix,0,7,daikon,rasa,13,9
+7/10/26,OS,p,11,10,nfix,0,7,common cinquefoil,posi,3,25
+7/10/26,OS,p,11,10,nfix,0,7,bedstraw,gamo,5,22
+7/10/26,OS,p,11,10,nfix,0,7,oval sedge,caov,4,27
+7/8/26,EP,p,11,9,nfix,0,7,daikon,rasa,13,11
+7/8/26,EP,p,11,9,nfix,0,7,carrot,daca,7,74
+7/8/26,EP,p,11,9,nfix,0,7,timothy,phpr,25,81
+7/8/26,EP,p,11,9,nfix,0,7,trailing cinquafoil,porep,3,29
+7/8/26,EP,p,11,9,nfix,0,7,wood sorrel,oxst,16,33
+7/8/26,EP,p,11,9,nfix,0,7,blunt broom,catr,25,91
+7/8/26,EP,p,11,9,nfix,0,7,bedstraw,gamo,1,17
+7/8/26,CR,p,11,8,non,40,20,oregano,orvu,20,38
+7/8/26,CR,p,11,8,non,40,20,daikon,rasa,10,15
+7/8/26,CR,p,11,8,non,40,20,timothy,phpr,7,51
+7/8/26,CR,p,11,8,non,40,20,carrot,daca,8,28
+7/8/26,CR,p,11,8,non,40,20,common cinquafoil,posi,1,16
+7/8/26,CR,p,11,8,non,40,20,path rush,jute,15,41
+7/8/26,CR,p,11,8,non,40,20,trailing cinquafoil,porep,1,29
+7/8/26,CR,p,11,8,non,40,20,strawberries,favi,3,15
+7/8/26,CR,p,11,8,non,40,20,violets,viso,5,13
+7/8/26,CR,p,11,8,non,40,20,orange hawkweed,piau,1,20
+7/8/26,CR,p,11,8,non,40,20,white bedstraw,gamo,4,87
+7/8/26,CR,p,11,8,non,40,20,maiden pink,dide,1,63
+7/8/26,CR,p,11,7,non,10,3,oregano,orvu,6,41
+7/8/26,CR,p,11,7,non,10,3,daikon,rasa,6,7
+7/8/26,CR,p,11,7,non,10,3,tall goldenrod,soal,3,136
+7/8/26,CR,p,11,7,non,10,3,bedstraw,gamo,4,53
+7/8/26,CR,p,11,7,non,10,3,violets,viso,6,12
+7/8/26,CR,p,11,7,non,10,3,wood sorrel,oxst,8,9
+7/8/26,CR,p,11,7,non,10,3,trailing cinquafoil,porep,2,44
+7/8/26,CR,p,11,7,non,10,3,american fox sedge,cavu,1,20
+7/8/26,CR,p,11,7,non,10,3,blunt broom,catr,10,54
+7/8/26,CR,p,11,7,non,10,3,carrot,daca,4,11
+7/8/26,CR,p,11,7,non,10,3,common bent,agca,6,55
+7/8/26,CR,p,11,7,non,10,3,orange hawkweed,piau,1,10
+7/8/26,EP,p,11,6,nfix,10,10,lupine,lupe,3,13
+7/8/26,EP,p,11,6,nfix,10,10,daikons,rasa,12,12
+7/8/26,EP,p,11,6,nfix,10,10,trailing cinquafoil,porep,7,17
+7/8/26,EP,p,11,6,nfix,10,10,tall goldenrod,soal,1,62
+7/8/26,EP,p,11,6,nfix,10,10,bedstraw,gamo,12,70
+7/8/26,EP,p,11,6,nfix,10,10,timothy,phpr,10,71
+7/8/26,EP,p,11,6,nfix,10,10,blunt broom,catr,30,36
+7/8/26,EP,p,11,6,nfix,10,10,strawberry,favi,1,7
+7/8/26,EP,p,11,6,nfix,10,10,purple loostrife,lysa,1,40
+7/8/26,EP,p,11,5,nfix,25,1,lupine,lupe,6,62
+7/8/26,EP,p,11,5,nfix,25,1,trailing cinquafoil,porep,3,26
+7/8/26,EP,p,11,5,nfix,25,1,blunt broom,catr,50,58
+7/8/26,EP,p,11,5,nfix,25,1,daikon,rasa,1,3
+7/8/26,EP,p,11,5,nfix,25,1,purple loostrife,lysa,1,66
+7/8/26,CR,p,11,4,non,5,3,oregano,orvu,6,29
+7/8/26,CR,p,11,4,non,5,3,daikon,rasa,11,9
+7/8/26,CR,p,11,4,non,5,3,path rush,jute,40,33
+7/8/26,CR,p,11,4,non,5,3,tall goldenrod,soal,1,69
+7/8/26,CR,p,11,4,non,5,3,sensitive fern,onse,7,15
+7/8/26,CR,p,11,4,non,5,3,carrot,daca,3,8
+7/8/26,CR,p,11,4,non,5,3,orange hawkweed,piau,6,10
+7/8/26,CR,p,11,4,non,5,3,bedstraw,gamo,4,22
+7/8/26,CR,p,11,4,non,5,3,wood sorrel,oxst,5,13
+7/8/26,CR,p,11,4,non,5,3,blunt broom,catr,27,23
+7/8/26,EP,p,11,3,nfix,0,0,common cinquafoil,posi,4,22
+7/8/26,EP,p,11,3,nfix,0,0,blunt broom,catr,25,102
+7/8/26,EP,p,11,3,nfix,0,0,american fox sedge,cavu,25,108
+7/8/26,EP,p,11,3,nfix,0,0,sallow sedge,calu,25,48
+7/8/26,EP,p,11,3,nfix,0,0,sensitive fern,onse,8,44
+7/8/26,EP,p,11,3,nfix,0,0,wood sorrel,oxst,6,5
+7/8/26,CR,p,11,2,non,10,5,oregano,orvu,6,56
+7/8/26,CR,p,11,2,non,10,5,daikon,rasa,8,5
+7/8/26,CR,p,11,2,non,10,5,sensitive fern,onse,6,45
+7/8/26,CR,p,11,2,non,10,5,path rush,jute,4,95
+7/8/26,CR,p,11,2,non,10,5,sallow sedge,calu,1,21
+7/8/26,CR,p,11,2,non,10,5,oval sedge,caov,30,70
+7/8/26,CR,p,11,2,non,10,5,tall goldenrod,soal,4,124
+7/8/26,CR,p,11,1,non,20,5,daikon,rasa,8,7
+7/8/26,CR,p,11,1,non,20,5,strawberries,favi,1,12
+7/8/26,CR,p,11,1,non,20,5,tall goldenrod,soal,4,96
+7/8/26,CR,p,11,1,non,20,5,blunt broom,catr,5,77
+7/8/26,CR,p,11,1,non,20,5,common cinquafoil,posi,2,19
+7/8/26,CR,p,11,1,non,20,5,glossy buckthorn,fral,5,80
+7/8/26,CR,p,11,1,non,20,5,sensitive fern,onse,2,52
+7/8/26,CR,p,11,1,non,20,5,sallow sedge,calu,1,35
+7/8/26,CR,p,11,1,non,20,5,oregano,orvu,1,11
+7/8/26,CR,p,11,1,non,20,5,bedstraw,gamo,7,48
+7/8/26,OS,p,11,0,nfix,0,5,strawberry,favi,2,29
+7/8/26,OS,p,11,0,nfix,0,5,daikon,rasa,9,9
+7/8/26,OS,p,11,0,nfix,0,5,sensitive fern,onse,12,29
+7/8/26,OS,p,11,0,nfix,0,5,smooth bedstraw,gamo,17,15
+7/8/26,OS,p,11,0,nfix,0,5,wood sorrel,oxst,2,10
+7/8/26,OS,p,11,0,nfix,0,5,blunt broom,catr,20,44
+7/8/26,OS,p,11,0,nfix,0,5,common cinquafoil,posi,2,16
+7/8/26,OS,p,11,0,nfix,0,5,common bent,agca,15,42
+7/9/26,DH,p,10,0,non,5,2,tall goldenrod,soal,1,78
+7/9/26,DH,p,10,0,non,5,2,blunt broom,catr,14,26
+7/9/26,DH,p,10,0,non,5,2,sensitive fern,onse,7,63
+7/9/26,DH,p,10,0,non,5,2,oregano,orvu,3,26
+7/9/26,DH,p,10,0,non,5,2,daikon,rasa,8,4
+7/9/26,DH,p,10,0,non,5,2,bedstraw,gamo,4,4
+7/9/26,DH,p,10,0,non,5,2,common raseberry,rual,1,11
+7/9/26,DH,p,10,1,nfix,0,0,tall goldenrod,soal,2,141
+7/9/26,DH,p,10,1,nfix,0,0,sensitive fern,onse,6,73
+7/9/26,DH,p,10,1,nfix,0,0,bedstraw,gamo,6,19
+7/9/26,DH,p,10,1,nfix,0,0,raspberry,rual,1,21
+7/9/26,DH,p,10,1,nfix,0,0,wood sorrel,oxst,9,4
+7/9/26,DH,p,10,1,nfix,0,0,blunt broom,catr,11,26
+7/9/26,DH,p,10,2,nfix,0,0,tall goldenrod,soal,1,169
+7/9/26,DH,p,10,2,nfix,0,0,blunt broom,catr,17,67
+7/9/26,DH,p,10,2,nfix,0,0,sensitive fern,onse,1,58
+7/9/26,DH,p,10,2,nfix,0,0,bedstraw,gamo,3,18
+7/9/26,DH,p,10,3,non,0,0,tall goldenrod,soal,2,120
+7/9/26,DH,p,10,3,non,0,0,common cinquafoil,posi,6,30
+7/9/26,DH,p,10,3,non,0,0,sensitive fern,onse,6,83
+7/9/26,DH,p,10,3,non,0,0,blunt broom,catr,17,67
+7/9/26,DH,p,10,3,non,0,0,wood sorrel,oxst,4,3
+7/9/26,DH,p,10,4,nfix,0,3,sensitive fern,onse,6,25
+7/9/26,DH,p,10,4,nfix,0,3,carrot,daca,2,5
+7/9/26,DH,p,10,4,nfix,0,3,blunt broom,catr,29,32
+7/9/26,DH,p,10,4,nfix,0,3,cinquafoil,posi,4,26
+7/9/26,DH,p,10,4,nfix,0,3,daikon,rasa,3,4
+7/9/26,DH,p,10,5,non,9,10,oregano,orvu,4,37
+7/9/26,DH,p,10,5,non,9,10,blunt broom,catr,30,70
+7/9/26,DH,p,10,5,non,9,10,sensitive fern,onse,3,32
+7/9/26,DH,p,10,5,non,9,10,daikon,rasa,3,32
+7/9/26,DH,p,10,5,non,9,10,strawberry,favi,4,14
+7/9/26,DH,p,10,5,non,9,10,carrot,daca,3,10
+7/9/26,DH,p,10,5,non,9,10,wood sorrel,oxst,14,6
+7/9/26,DH,p,10,5,non,9,10,bedstraw,gamo,3,9
+7/9/26,DH,p,10,5,non,9,10,tall goldenrod,soal,1,38
+7/9/26,DH,p,10,6,non,19,12,tall goldenrod,soal,6,114
+7/9/26,DH,p,10,6,non,19,12,oregano,orvu,9,32
+7/9/26,DH,p,10,6,non,19,12,carrot,daca,10,25
+7/9/26,DH,p,10,6,non,19,12,yarrow,acmi,5,22
+7/9/26,DH,p,10,6,non,19,12,blunt broom,catr,14,51
+7/9/26,DH,p,10,6,non,19,12,daikon,rasa,13,7
+7/9/26,DH,p,10,7,nfix,0,15,daikon,rasa,12,10
+7/9/26,DH,p,10,7,nfix,0,15,carrot,daca,16,27
+7/9/26,DH,p,10,7,nfix,0,15,bedstraw,gamo,8,66
+7/9/26,DH,p,10,7,nfix,0,15,blunt broom,catr,18,91
+7/9/26,DH,p,10,7,nfix,0,15,giant goldenrod,sogi,4,39
+7/9/26,DH,p,10,7,nfix,0,15,wood sorrel,oxst,3,5
+7/9/26,DH,p,10,8,nfix,0,14,bedstraw,gamo,6,75
+7/9/26,DH,p,10,8,nfix,0,14,carrot,daca,12,20
+7/9/26,DH,p,10,8,nfix,0,14,fleasbane,eran,3,46
+7/9/26,DH,p,10,8,nfix,0,14,cinquefoil,posi,4,5
+7/9/26,DH,p,10,8,nfix,0,14,daikon,rasa,8,6
+7/9/26,DH,p,10,8,nfix,0,14,blunt broom,catr,16,52
+7/9/26,DH,p,10,8,nfix,0,14,wood sorrel,oxst,2,3
+7/9/26,DH,p,10,9,non,13,4,oregano,orvu,9,35
+7/9/26,DH,p,10,9,non,13,4,blunt broom,catr,16,58
+7/9/26,DH,p,10,9,non,13,4,bedstraw,gamo,7,15
+7/9/26,DH,p,10,9,non,13,4,daikon,rasa,8,6
+7/9/26,DH,p,10,9,non,13,4,carrot,daca,6,3
+7/8/26,DH,p,10,10,non,60,5,oregano,orvu,20,49
+7/8/26,DH,p,10,10,non,60,5,bedstraw,gamo,9,26
+7/8/26,DH,p,10,10,non,60,5,daikon,rasa,4,3
+7/8/26,DH,p,10,10,non,60,5,carrot,daca,5,7
+7/8/26,DH,p,10,10,non,60,5,blunt broom,catr,9,52
+7/8/26,DH,p,10,11,nfix,0,8,daikon,rasa,9,6
+7/8/26,DH,p,10,11,nfix,0,8,tall goldenrod,soal,1,74
+7/8/26,DH,p,10,11,nfix,0,8,carrot,daca,8,12
+7/8/26,DH,p,10,11,nfix,0,8,wood sorrel,oxst,3,3
+7/8/26,DH,p,10,11,nfix,0,8,bedstraw,gamo,8,9
+7/8/26,DH,p,10,12,non,45,0,oregano,orvu,12,48
+7/8/26,DH,p,10,12,non,45,0,tall goldenrod,soal,3,62
+7/8/26,DH,p,10,12,non,45,0,bedstraw,gamo,3,53
+7/8/26,DH,p,10,12,non,45,0,wood sorrel,oxst,3,4
+7/8/26,DH,p,10,12,non,45,0,carrot,daca,1,2
+7/8/26,DH,p,10,12,non,45,0,blunt broom,catr,11,18
+7/8/26,DH,p,10,12,non,45,0,stichwart,stgr,3,11
+7/8/26,DH,p,10,13,nfix,0,10,daikon,rasa,13,7
+7/8/26,DH,p,10,13,nfix,0,10,sensitive fern,onse,3,16
+7/8/26,DH,p,10,13,nfix,0,10,common cinquafoil,posi,2,22
+7/8/26,DH,p,10,13,nfix,0,10,carrot ,daca,1,10
+7/8/26,DH,p,10,13,nfix,0,10,bedstraw,gamo,4,52
+7/8/26,DH,p,10,13,nfix,0,10,fleasbane,eran,4,20
+7/8/26,DH,p,10,13,nfix,0,10,creeping cinquafoil,porep,1,12
+7/8/26,DH,p,10,13,nfix,0,10,blunt broom,catr,9,26
+7/8/26,DH,p,10,13,nfix,0,10,timothy,phpr,1,12
+7/8/26,DH,p,10,14,nfix,5,15,daikon,rasa,18,8
+7/8/26,DH,p,10,14,nfix,5,15,carrot,daca,8,40
+7/8/26,DH,p,10,14,nfix,5,15,cinquafoil,posi,3,17
+7/8/26,DH,p,10,14,nfix,5,15,clover,trre,4,4
+7/8/26,DH,p,10,14,nfix,5,15,wood sorrel,oxst,6,3
+7/8/26,DH,p,10,14,nfix,5,15,tall goldenrod,soal,1,87
+7/8/26,DH,p,10,15,non,60,15,oregano,orvu,16,57
+7/8/26,DH,p,10,15,non,60,15,daikon,rasa,10,6
+7/8/26,DH,p,10,15,non,60,15,bedstraw,gamo,9,36
+7/8/26,NK,p,9,15,non,80,3,oregano,orvu,83,62
+7/8/26,NK,p,9,15,non,80,3,bedstraw,gamo,20,74
+7/8/26,NK,p,9,15,non,80,3,daikon,rasa,7,9
+7/8/26,NK,p,9,15,non,80,3,wood sorrel,oxst,5,16
+7/8/26,NK,p,9,15,non,80,3,fleasbane,eran,4,22
+7/8/26,NK,p,9,15,non,80,3,blunt broom,catr,21,70
+7/8/26,NK,p,9,15,non,80,3,common cinquafoil,posi,4,14
+7/8/26,NK,p,9,15,non,80,3,trailing cinquafoil,porep,1,20
+7/8/26,EP,p,9,14,nfix,10,10,strawberry,favi,7,31
+7/8/26,EP,p,9,14,nfix,10,10,blunt broom,catr,8,67
+7/8/26,EP,p,9,14,nfix,10,10,red clover,trpr,2,16
+7/8/26,EP,p,9,14,nfix,10,10,timothy,phpr,7,28
+7/8/26,EP,p,9,14,nfix,10,10,daikon,rasa,12,8
+7/8/26,EP,p,9,14,nfix,10,10,wood sorrel,oxst,16,10
+7/8/26,EP,p,9,14,nfix,10,10,bedstraw,gamo,3,49
+7/8/26,EP,p,9,14,nfix,10,10,carrot,daca,12,14
+7/8/26,NK,p,9,13,non,0,6,tall goldenrod,soal,3,48
+7/8/26,NK,p,9,13,non,0,6,trailing cinquafoil,porep,3,26
+7/8/26,NK,p,9,13,non,0,6,blunt broom,catr,26,52
+7/8/26,NK,p,9,13,non,0,6,wood sorrel,oxst,12,5
+7/8/26,NK,p,9,13,non,0,6,bedstraw,gamo,37,46
+7/8/26,NK,p,9,13,non,0,6,carrot,daca,23,55
+7/8/26,NK,p,9,13,non,0,6,daikon,rasa,12,14
+7/8/26,NK,p,9,12,non,24,12,oregano,orvu,16,35
+7/8/26,NK,p,9,12,non,24,12,path rush,jute,11,39
+7/8/26,NK,p,9,12,non,24,12,daikon,rasa,26,11
+7/8/26,NK,p,9,12,non,24,12,wood sorrel,oxst,21,11
+7/8/26,NK,p,9,12,non,24,12,blunt broom,catr,33,64
+7/8/26,NK,p,9,12,non,24,12, common cinquafoil,posi,1,7
+7/8/26,NK,p,9,12,non,24,12,timothy,phpr,4,20
+7/8/26,NK,p,9,12,non,24,12,carrot,daca,10,5
+7/8/26,NK,p,9,12,non,24,12,bedstraw,gamo,10,26
+7/8/26,NK,p,9,12,non,24,12,common bent,agca,4,38
+7/8/26,EP,p,9,11,nfix,0,1,trailing cinquafoil,porep,2,14
+7/8/26,EP,p,9,11,nfix,0,1,bedstraw,gamo,4,15
+7/8/26,EP,p,9,11,nfix,0,1,wood sorrel,oxst,13,12
+7/8/26,EP,p,9,11,nfix,0,1,daikon,rasa,1,2
+7/8/26,EP,p,9,11,nfix,0,1,tall goldenrod,soal,1,89
+7/8/26,EP,p,9,11,nfix,0,1,carrot,daca,8,12
+7/8/26,NK,p,9,10,non,70,14,oregano,orvu,67,52
+7/8/26,NK,p,9,10,non,70,14,daikon,rasa,33,12
+7/8/26,NK,p,9,10,non,70,14,bedstraw,gamo,8,60
+7/8/26,NK,p,9,10,non,70,14,blunt broom,catr,20,52
+7/8/26,NK,p,9,10,non,70,14,timothy,phpr,7,45
+7/8/26,NK,p,9,10,non,70,14,wood sorrel,oxst,13,7
+7/8/26,NK,p,9,10,non,70,14,carrot,daca,3,7
+7/8/26,NK,p,9,9,non,33,10,oregano,orvu,35,46
+7/8/26,NK,p,9,9,non,33,10,bedstraw,gamo,23,40
+7/8/26,NK,p,9,9,non,33,10,common bent,agca,4,40
+7/8/26,NK,p,9,9,non,33,10,lesser stitchwart,stgr,2,57
+7/8/26,NK,p,9,9,non,33,10,daikon,rasa,18,13
+7/8/26,NK,p,9,9,non,33,10,blunt broom,catr,43,79
+7/8/26,NK,p,9,9,non,33,10,carrot,daca,17,8
+7/8/26,NK,p,9,9,non,33,10,timothy,phpr,7,52
+7/8/26,NK,p,9,9,non,33,10,trailing cinquafoil,porep,1,22
+7/8/26,NK,p,9,9,non,33,10,common cinquafoil,posi,4,7
+7/8/26,NK,p,9,9,non,33,10,wood sorrel,oxst,6,6
+7/8/26,NK,p,9,9,non,33,10,violet,viso,1,5
+7/8/26,EP,p,9,8,nfix,1,5,daikon,rasa,11,8
+7/8/26,EP,p,9,8,nfix,1,5,wood sorrel,oxst,10,25
+7/8/26,EP,p,9,8,nfix,1,5,trailing cinquafoil,porep,2,20
+7/8/26,EP,p,9,8,nfix,1,5,carrot,daca,13,17
+7/8/26,EP,p,9,8,nfix,1,5,fleasbane,eran,2,7
+7/8/26,EP,p,9,8,nfix,1,5,bedstraw,gamo,3,26
+7/8/26,EP,p,9,8,nfix,1,5,timothy,phpr,15,22
+7/8/26,EP,p,9,8,nfix,1,5,blunt broom,catr,12,57
+7/8/26,EP,p,9,8,nfix,1,5,clover,trre,3,6
+7/8/26,EP,p,9,7,nfix,1,4,daikon,rasa,8,12
+7/8/26,EP,p,9,7,nfix,1,4,bedstraw,gamo,17,49
+7/8/26,EP,p,9,7,nfix,1,4,trailing cinquafoil,porep,1,29
+7/8/26,EP,p,9,7,nfix,1,4,red clover,trpr,4,4
+7/8/26,EP,p,9,7,nfix,1,4,tall goldenrod,soal,3,116
+7/8/26,EP,p,9,7,nfix,1,4,timothy,phpr,20,62
+7/8/26,EP,p,9,7,nfix,1,4,blunt broom,catr,7,18
+7/8/26,NK,p,9,6,non,0,6,tall goldenrod,soal,1,85
+7/8/26,NK,p,9,6,non,0,6,flat-top goldenrod,eugr,9,66
+7/8/26,NK,p,9,6,non,0,6,blunt broom,catr,27,41
+7/8/26,NK,p,9,6,non,0,6,daikon,rasa,13,14
+7/8/26,NK,p,9,6,non,0,6,carrot,daca,7,6
+7/8/26,NK,p,9,6,non,0,6,purple loostrife,lysa,1,88
+7/8/26,NK,p,9,6,non,0,6,path rush,jute,9,51
+7/8/26,NK,p,9,6,non,0,6,bedstraw,gamo,10,33
+7/8/26,NK,p,9,6,non,0,6,common cinquafoil,posi,2,7
+7/8/26,NK,p,9,6,non,0,6,timothy,phpr,3,56
+7/8/26,OS,p,9,5,non,25,8,oregano,orvu,18,41
+7/8/26,OS,p,9,5,non,25,8,daikon,rasa,17,12
+7/8/26,OS,p,9,5,non,25,8,greater straw sedge,cano,16,69
+7/8/26,OS,p,9,5,non,25,8,wild carrot,daca,6,15
+7/8/26,OS,p,9,5,non,25,8,creeping cinquafoil,porep,1,35
+7/8/26,OS,p,9,5,non,25,8,bedstraw,gamo,10,44
+7/8/26,OS,p,9,5,non,25,8,flat-top goldenrod,eugr,1,101
+7/8/26,OS,p,9,5,non,25,8,strawberry,favi,1,16
+7/8/26,OS,p,9,5,non,25,8,path rush,jute,20,27
+7/8/26,OS,p,9,5,non,25,8,american fox sedge,cavu,3,50
+7/8/26,OS,p,9,4,nfix,25,0,lupin,lupe,2,55
+7/8/26,OS,p,9,4,nfix,25,0,trailing st johns wart,hyhu,3,82
+7/8/26,OS,p,9,4,nfix,25,0,oats,avsa,2,109
+7/8/26,OS,p,9,4,nfix,25,0,path rush,jute,25,38
+7/8/26,OS,p,9,4,nfix,25,0,american fox sedge,cavu,7,62
+7/8/26,OS,p,9,4,nfix,25,0,flat top goldenrod,eugr,4,86
+7/8/26,OS,p,9,4,nfix,25,0,wood sorrel,oxst,4,18
+7/8/26,OS,p,9,4,nfix,25,0,bedstraw,gamo,5,30
+7/8/26,OS,p,9,4,nfix,25,0,common cinquafoil,posi,1,27
+7/8/26,OS,p,9,4,nfix,25,0,oval sedge,caov,5,34
+7/8/26,OS,p,9,4,nfix,25,0,wild carrot,daca,4,32
+7/8/26,OS,p,9,4,nfix,25,0,blunt broom,catr,10,31
+7/8/26,OS,p,9,4,nfix,25,0,sensitive fern,onse,6,11
+7/8/26,OS,p,9,4,nfix,25,0,common bent,agca,10,36
+7/8/26,OS,p,9,4,nfix,25,0,trailing st johns wart,hyhu,6,42
+7/8/26,OS,p,9,4,nfix,25,0,lesser stitchwart,stgr,1,56
+7/8/26,OS,p,9,4,nfix,25,0,spikemoss,seap,1,2
+7/8/26,OS,p,9,4,nfix,25,0,speedwell,veof,2,3
+7/8/26,OS,p,9,3,non,0,2,daikon,rasa,3,4
+7/8/26,OS,p,9,3,non,0,2,flat-top goldenrod,eugr,8,126
+7/8/26,OS,p,9,3,non,0,2,american fox sedge,cavu,8,68
+7/8/26,OS,p,9,3,non,0,2,blunt broom,catr,35,65
+7/8/26,OS,p,9,3,non,0,2,wood sorrel,oxst,1,11
+7/8/26,OS,p,9,3,non,0,2,trailing st johns wart,hyhu,4,89
+7/8/26,OS,p,9,3,non,0,2,bedstraw,gamo,7,57
+7/8/26,OS,p,9,3,non,0,2,common bent,agca,2,54
+7/8/26,OS,p,9,3,non,0,2,orange hawkweed,piau,1,2
+7/8/26,OS,p,9,3,non,0,2,soft rush,jual,5,42
+7/8/26,OS,p,9,3,non,0,2,carrot,daca,1,5
+7/8/26,OS,p,9,2,nfix,0,4,daikon,rasa,9,8
+7/8/26,OS,p,9,2,nfix,0,4,tall goldenrod,soal,2,149
+7/8/26,OS,p,9,2,nfix,0,4,oval sedge,caov,13,27
+7/8/26,OS,p,9,2,nfix,0,4,oats,,1,51
+7/8/26,OS,p,9,2,nfix,0,4,creeping cinquafoil,porep,1,12
+7/8/26,OS,p,9,2,nfix,0,4,blunt broom,catr,39,37
+7/8/26,OS,p,9,2,nfix,0,4,white tinged sedege,caal,10,26
+7/8/26,OS,p,9,2,nfix,0,4,wood sorrel,oxst,6,7
+7/8/26,OS,p,9,2,nfix,0,4,bedstraw,gamo,3,4
+7/8/26,OS,p,9,2,nfix,0,4,speedwell,veof,2,2
+7/8/26,OS,p,9,1,nfix,0,10,daikon,rasa,21,10
+7/8/26,OS,p,9,1,nfix,0,10,tall goldenrod,soal,1,122
+7/8/26,OS,p,9,1,nfix,0,10,giant goldenrod,sogi,4,88
+7/8/26,OS,p,9,1,nfix,0,10,wrinkle goldenrod,soru,1,109
+7/8/26,OS,p,9,1,nfix,0,10,strawberry,favi,3,19
+7/8/26,OS,p,9,1,nfix,0,10,blunt broom,catr,10,35
+7/8/26,OS,p,9,1,nfix,0,10,bedstraw,gamo,9,92
+7/8/26,OS,p,9,0,non,0,3,daikon,rasa,5,9
+7/8/26,OS,p,9,0,non,0,3,orange hawkweed,piau,5,14
+7/8/26,OS,p,9,0,non,0,3,sallow sedge,calu,13,41
+7/8/26,OS,p,9,0,non,0,3,bedstraw,gamo,10,22
+7/8/26,OS,p,9,0,non,0,3,sensitive fern,onse,7,34
+7/8/26,OS,p,9,0,non,0,3,oval sedge,caov,17,33
+7/8/26,OS,p,9,0,non,0,3,greater straw sedge,cano,3,39
+7/8/26,OS,p,9,0,non,0,3,wood sorrel,oxst,1,12
+7/9/26,EP,p,8,15,nfix,0,1,sensitive fern,onse,11,25
+7/9/26,EP,p,8,15,nfix,0,1,daikon,rasa,5,9
+7/9/26,EP,p,8,15,nfix,0,1,black raspberry,rual,2,10
+7/9/26,EP,p,8,15,nfix,0,1,bedstraw,gamo,3,13
+7/9/26,NK,p,8,14,non,16,4,daikon,rasa,9,8
+7/9/26,NK,p,8,14,non,16,4,oregano,orvu,15,32
+7/9/26,NK,p,8,14,non,16,4,bedstraw,gamo,18,30
+7/9/26,NK,p,8,14,non,16,4,sensitive fern,onse,2,23
+7/9/26,NK,p,8,14,non,16,4,common cinquafoil,posi,2,8
+7/9/26,NK,p,8,14,non,16,4,wood sorrel,oxst,5,7
+7/9/26,NK,p,8,14,non,16,4,carrot ,daca,15,6
+7/9/26,NK,p,8,14,non,16,4,sulfur cinquafoil,pore,3,7
+7/9/26,NK,p,8,14,non,16,4,path rush,jute,13,30
+7/9/26,NK,p,8,14,non,16,4,blunt broom,catr,7,26
+7/9/26,NK,p,8,14,non,16,4,common bent,agca,3,21
+7/9/26,NK,p,8,14,non,16,4,flat-top goldenrod,eugr,1,45
+7/9/26,NK,p,8,13,non,24,1,oregano,orvu,23,40
+7/9/26,NK,p,8,13,non,24,1,daikon,rasa,3,8
+7/9/26,NK,p,8,13,non,24,1,strawberry,favi,1,5
+7/9/26,NK,p,8,13,non,24,1,tall goldenrod,soal,3,73
+7/9/26,NK,p,8,13,non,24,1,sulfur cinquafoil,pore,2,57
+7/9/26,NK,p,8,13,non,24,1,blunt broom,catr,7,83
+7/9/26,NK,p,8,13,non,24,1,lesser stitchwart,stgr,1,20
+7/9/26,NK,p,8,13,non,24,1,bedstraw,gamo,8,29
+7/9/26,NK,p,8,13,non,24,1,carrot,daca,7,7
+7/9/26,NK,p,8,13,non,24,1,creeping cinquafoil,porep,3,11
+7/9/26,NK,p,8,13,non,24,1,red clover,trpr,5,4
+7/9/26,NK,p,8,13,non,24,1,path rush,jute,17,28
+7/9/26,NK,p,8,13,non,24,1,american foxtail sedge,cavu,13,47
+7/9/26,NK,p,8,13,non,24,1,wood sorrel,oxst,1,4
+7/9/26,EP,p,8,12,nfix,0,10,carrot,daca,23,77
+7/9/26,EP,p,8,12,nfix,0,10,bedstraw,gamo,2,17
+7/9/26,EP,p,8,12,nfix,0,10,strawberry,favi,7,10
+7/9/26,EP,p,8,12,nfix,0,10,daikon,rasa,15,10
+7/9/26,EP,p,8,12,nfix,0,10,trailing cinquafoil,porep,4,21
+7/9/26,EP,p,8,12,nfix,0,10,wood sorrel,oxst,15,5
+7/9/26,EP,p,8,12,nfix,0,10,blunt broom,catr,4,26
+7/9/26,NK,p,8,11,non,33,1,daikon,rasa,3,7
+7/9/26,NK,p,8,11,non,33,1,oregano,orvu,31,88
+7/9/26,NK,p,8,11,non,33,1,blunt broom,catr,37,95
+7/9/26,NK,p,8,11,non,33,1,path rush,jute,6,26
+7/9/26,NK,p,8,11,non,33,1,carrot,daca,2,4
+7/9/26,NK,p,8,11,non,33,1,red clover,trpr,5,3
+7/9/26,NK,p,8,11,non,33,1,bedstraw,gamo,13,55
+7/9/26,EP,p,8,10,nfix,0,3,blunt broom,catr,12,53
+7/9/26,EP,p,8,10,nfix,0,3,lupin,lupe,6,51
+7/9/26,EP,p,8,10,nfix,0,3,carrot,daca,17,67
+7/9/26,EP,p,8,10,nfix,0,3,smooth meadow,popr,8,41
+7/9/26,EP,p,8,10,nfix,0,3,bedstraw,gamo,10,13
+7/9/26,EP,p,8,10,nfix,0,3,wood sorrel,oxst,12,4
+7/9/26,EP,p,8,10,nfix,0,3,st johns wart,hype,1,81
+7/9/26,EP,p,8,10,nfix,0,3,trailing cinquafoil,porep,1,11
+7/9/26,EP,p,8,10,nfix,0,3,daikon,rasa,7,11
+7/9/26,EP,p,8,9,nfix,0,3,black raspberry,rual,7,10
+7/9/26,EP,p,8,9,nfix,0,3,trailing cinquafoil,porep,2,20
+7/9/26,EP,p,8,9,nfix,0,3,carrot,daca,9,21
+7/9/26,EP,p,8,9,nfix,0,3,timothy,phpr,6,61
+7/9/26,EP,p,8,9,nfix,0,3,blunt broom,catr,10,29
+7/9/26,EP,p,8,9,nfix,0,3,daikon,rasa,8,9
+7/9/26,EP,p,8,9,nfix,0,3,bedstraw,gamo,3,16
+7/9/26,NK,p,8,8,non,25,3,oregano,orvu,23,35
+7/9/26,NK,p,8,8,non,25,3,strawberry,favi,3,13
+7/9/26,NK,p,8,8,non,25,3,daikon,rasa,7,10
+7/9/26,NK,p,8,8,non,25,3,bedstraw,gamo,31,55
+7/9/26,NK,p,8,8,non,25,3,common cinquafoil,posi,2,13
+7/9/26,NK,p,8,8,non,25,3,trailing cinquafoil,porep,3,30
+7/9/26,NK,p,8,8,non,25,3,sweet vernal grass,anod,10,21
+7/9/26,NK,p,8,8,non,25,3,soft rush,jual,13,40
+7/9/26,NK,p,8,8,non,25,3,carrot,daca,25,14
+7/9/26,NK,p,8,8,non,25,3,red clover ,trpr,23,13
+7/9/26,NK,p,8,8,non,25,3,wood sorrel,oxst,9,5
+7/9/26,NK,p,8,8,non,25,3,orange hawkweed,piau,3,15
+7/9/26,NK,p,8,7,non,4,5,daikon,rasa,10,8
+7/9/26,NK,p,8,7,non,4,5,strawberry,favi,4,7
+7/9/26,NK,p,8,7,non,4,5,gaint goldenrod,sogi,3,74
+7/9/26,NK,p,8,7,non,4,5,bedstraw,gamo,20,43
+7/9/26,NK,p,8,7,non,4,5,carrot,daca,15,7
+7/9/26,NK,p,8,7,non,4,5,common buckthorn,rhca,7,54
+7/9/26,NK,p,8,7,non,4,5,wood sorrel,oxst,7,3
+7/9/26,NK,p,8,7,non,4,5,spiky moss,seap,14,1
+7/9/26,NK,p,8,7,non,4,5,red clover,trpr,3,5
+7/9/26,NK,p,8,7,non,4,5,ticklegrass,agsc,23,69
+7/9/26,NK,p,8,7,non,4,5,common bent,agca,11,34
+7/9/26,NK,p,8,7,non,4,5,path rush,jute,4,31
+7/9/26,EP,p,8,6,nfix,10,6,trailing cinquafoil,porep,3,11
+7/9/26,EP,p,8,6,nfix,10,6,bedstraw,gamo,2,8
+7/9/26,EP,p,8,6,nfix,10,6,tall goldenrod,soal,3,120
+7/9/26,EP,p,8,6,nfix,10,6,sensitive fern,onse,3,51
+7/9/26,EP,p,8,6,nfix,10,6,clover,trre,16,6
+7/9/26,EP,p,8,6,nfix,10,6,sweet vernal grass,anod,10,62
+7/9/26,EP,p,8,6,nfix,10,6,american fox sedge,cavu,25,74
+7/9/26,EP,p,8,6,nfix,10,6,blunt broom,catr,25,70
+7/9/26,EP,p,8,6,nfix,10,6,daikon,rasa,12,7
+7/9/26,EP,p,8,6,nfix,10,6,smooth meadow,popr,10,58
+7/9/26,EP,p,8,6,nfix,10,6,carrot,daca,6,28
+7/9/26,EP,p,8,5,nfix,20,1,purple loostrife,lysa,7,107
+7/9/26,EP,p,8,5,nfix,20,1,lupine,lupe,5,89
+7/9/26,EP,p,8,5,nfix,20,1,timothy,phpr,25,72
+7/9/26,EP,p,8,5,nfix,20,1,american fox sedge,cavu,30,51
+7/9/26,EP,p,8,5,nfix,20,1,wood sorrel,oxst,16,27
+7/9/26,EP,p,8,5,nfix,20,1,daikon,rasa,3,6
+7/9/26,NK,p,8,4,non,0,2,daikon,rasa,5,7
+7/9/26,NK,p,8,4,non,0,2,sensitive fern,onse,13,40
+7/9/26,NK,p,8,4,non,0,2,purple loostrife,lysa,5,88
+7/9/26,NK,p,8,4,non,0,2,wood sorrel,oxst,17,13
+7/9/26,NK,p,8,4,non,0,2,strawberry,favi,2,10
+7/9/26,NK,p,8,4,non,0,2,trailing cinquafoil,porep,2,30
+7/9/26,NK,p,8,4,non,0,2,carrot,daca,5,7
+7/9/26,NK,p,8,4,non,0,2,american fox sedge,cavu,21,79
+7/9/26,NK,p,8,4,non,0,2,blunt broom,catr,13,62
+7/9/26,NK,p,8,4,non,0,2,path rush,jute,17,45
+7/9/26,NK,p,8,4,non,0,2,lesser stitchwart,stgr,1,23
+7/9/26,EP,p,8,3,nfix,10,1,lupine,lupe,3,58
+7/9/26,EP,p,8,3,nfix,10,1,sensitive fern,onse,5,36
+7/9/26,EP,p,8,3,nfix,10,1,tall goldenrod,soal,3,120
+7/9/26,EP,p,8,3,nfix,10,1,bedstraw,gamo,3,5
+7/9/26,EP,p,8,3,nfix,10,1,daikon,rasa,2,4
+7/9/26,EP,p,8,3,nfix,10,1,american fox sedge,cavu,9,29
+7/9/26,NK,p,8,2,non,0,3,daikon,rasa,7,11
+7/9/26,NK,p,8,2,non,0,3,trailing cinquafoil,porep,1,17
+7/9/26,NK,p,8,2,non,0,3,tall goldenrod,soal,2,121
+7/9/26,NK,p,8,2,non,0,3,wrinkle goldenrod,soru,1,24
+7/9/26,NK,p,8,2,non,0,3,bedstraw,gamo,4,40
+7/9/26,NK,p,8,2,non,0,3,wood sorrel,oxst,13,10
+7/9/26,NK,p,8,2,non,0,3,carrot,daca,1,2
+7/9/26,NK,p,8,2,non,0,3,american fox sedge,cavu,23,102
+7/9/26,NK,p,8,2,non,0,3,blunt broom,catr,21,50
+7/9/26,NK,p,8,2,non,0,3,path rush,jute,14,48
+7/9/26,NK,p,8,1,non,1,2,daikon,rasa,4,5
+7/9/26,NK,p,8,1,non,1,2,strawberry,favi,2,4
+7/9/26,NK,p,8,1,non,1,2,wood sorrel,oxst,7,5
+7/9/26,NK,p,8,1,non,1,2,oats,,1,110
+7/9/26,NK,p,8,1,non,1,2,path rush,jute,11,92
+7/9/26,NK,p,8,1,non,1,2,common cinquafoil,posi,7,12
+7/9/26,NK,p,8,1,non,1,2,blunt broom,catr,17,72
+7/9/26,NK,p,8,1,non,1,2,tall goldenrod,soal,7,118
+7/9/26,NK,p,8,1,non,1,2,bedstraw,gamo,5,15
+7/9/26,NK,p,8,1,non,1,2,carrot,daca,2,7
+7/9/26,EP,p,8,0,nfix,0,1,tall goldenrod,soal,5,122
+7/9/26,EP,p,8,0,nfix,0,1,bedstraw,gamo,4,51
+7/9/26,EP,p,8,0,nfix,0,1,daikon,rasa,4,6
+7/9/26,EP,p,8,0,nfix,0,1,wood sorrel,oxst,11,19
+7/9/26,EP,p,8,0,nfix,0,1,blunt broom,catr,40,102
+7/9/26,OS,p,7,15,nfix,1,6,daikon,rasa,8,8
+7/9/26,OS,p,7,15,nfix,1,6,carrot,daca,29,46
+7/9/26,OS,p,7,15,nfix,1,6,flat top goldenrod,eugr,1,40
+7/9/26,OS,p,7,15,nfix,1,6,bedstraw,gamo,10,35
+7/9/26,OS,p,7,15,nfix,1,6,wood sorrel,oxst,7,7
+7/9/26,OS,p,7,15,nfix,1,6,strawberry,favi,1,7
+7/9/26,OS,p,7,15,nfix,1,6,orange hawkweed,,1,4
+7/9/26,OS,p,7,15,nfix,1,6,common cinquafoil,posi,1,19
+7/9/26,OS,p,7,15,nfix,1,6,white clover,trre,3,5
+7/9/26,OS,p,7,15,nfix,1,6,sweet vernal grass,,2,26
+7/9/26,OS,p,7,15,nfix,1,6,blunt broom sedge,catr,3,25
+7/9/26,CR,p,7,14,non,90,5,oregano,orvu,40,44
+7/9/26,CR,p,7,14,non,90,5,sensitive fern,onse,3,60
+7/9/26,CR,p,7,14,non,90,5,trailing cinquafoil,porep,2,28
+7/9/26,CR,p,7,14,non,90,5,raspberry,rual,1,45
+7/9/26,CR,p,7,14,non,90,5,daikon,rasa,8,10
+7/9/26,CR,p,7,14,non,90,5,wood sorrel,oxst,6,9
+7/9/26,CR,p,7,14,non,90,5,ticklegrass,agsc,5,61
+7/9/26,CR,p,7,14,non,90,5,blunt broom sedge,catr,5,58
+7/9/26,CR,p,7,14,non,90,5,path rush,jute,5,45
+7/9/26,CR,p,7,14,non,90,5,bedstraw,gamo,2,20
+7/9/26,CR,p,7,13,non,10,5,oregano,orvu,8,23
+7/9/26,CR,p,7,13,non,10,5,daikon,rasa,3,9
+7/9/26,CR,p,7,13,non,10,5,sensitive fern,onse,10,26
+7/9/26,CR,p,7,13,non,10,5,wood sorrel,oxst,10,7
+7/9/26,CR,p,7,13,non,10,5,bedstraw,gamo,14,36
+7/9/26,CR,p,7,13,non,10,5,path rush,jute,5,27
+7/9/26,CR,p,7,13,non,10,5,sedge,wsedge,3,36
+7/9/26,CR,p,7,13,non,10,5,blunt broom sedge,catr,3,36
+7/9/26,CR,p,7,13,non,10,5,sulfur cinquafoil,pore ,5,75
+7/9/26,OS,p,7,12,nfix,1,2,smooth meadow,,3,25
+7/9/26,OS,p,7,12,nfix,1,2,carrot,daca,42,59
+7/9/26,OS,p,7,12,nfix,1,2,daisy fleabane,,1,78
+7/9/26,OS,p,7,12,nfix,1,2,mullein,veth,1,91
+7/9/26,OS,p,7,12,nfix,1,2,white clover,trre,2,13
+7/9/26,OS,p,7,12,nfix,1,2,tall goldenrod,soal,1,39
+7/9/26,OS,p,7,12,nfix,1,2,wood sorrel,oxst,13,5
+7/9/26,OS,p,7,12,nfix,1,2,common cinquafoil,posi,1,18
+7/9/26,OS,p,7,12,nfix,1,2,sulfur cinquafoil,pore,1,12
+7/9/26,OS,p,7,12,nfix,1,2,daikon,rasa,4,8
+7/9/26,CR,p,7,11,non,75,1,oregano,orvu,22,64
+7/9/26,CR,p,7,11,non,75,1,daikon,rasa,2,3
+7/9/26,CR,p,7,11,non,75,1,tall goldenrod,soal,2,114
+7/9/26,CR,p,7,11,non,75,1,sensitive fern,onse,5,31
+7/9/26,CR,p,7,11,non,75,1,bedstraw,gamo,5,31
+7/9/26,CR,p,7,11,non,75,1,blunt broom sedge,catr,10,76
+7/9/26,CR,p,7,11,non,75,1,chives,,5,21
+7/9/26,OS,p,7,10,nfix,1,3,sensitive fern,onse,5,9
+7/9/26,OS,p,7,10,nfix,1,3,bedstraw,gamo,10,29
+7/9/26,OS,p,7,10,nfix,1,3,daikon,rasa,7,7
+7/9/26,OS,p,7,10,nfix,1,3,white clover,trre,1,6
+7/9/26,OS,p,7,10,nfix,1,3,carrot,daca,4,4
+7/9/26,OS,p,7,10,nfix,1,3,wood sorrel,oxst,6,11
+7/9/26,OS,p,7,10,nfix,1,3,sulfur cinquafoil,pore,1,6
+7/9/26,OS,p,7,10,nfix,1,3,american fox sedge,cavu,6,37
+7/9/26,OS,p,7,10,nfix,1,3,blunt broom sedge,catr,4,34
+7/9/26,OS,p,7,10,nfix,1,3,common cinquafoil,posi,1,14
+7/9/26,OS,p,7,10,nfix,1,3,clammy ground cherry,,1,5
+7/9/26,OS,p,7,10,nfix,1,3,lesser stitchwart,stgr,1,9
+7/9/26,OS,p,7,9,nfix,0,5,sensitive fern,onse,5,34
+7/9/26,OS,p,7,9,nfix,0,5,bedstraw,gamo,8,36
+7/9/26,OS,p,7,9,nfix,0,5,daikon,rasa,9,10
+7/9/26,OS,p,7,9,nfix,0,5,carrot,daca,12,14
+7/9/26,OS,p,7,9,nfix,0,5,common cinquafoil,posi,2,6
+7/9/26,OS,p,7,9,nfix,0,5,wood sorrel,oxst,6,11
+7/9/26,OS,p,7,9,nfix,0,5,blunt broom sedge,catr,5,32
+7/9/26,OS,p,7,9,nfix,0,5,clammy ground cherry,,2,8
+7/9/26,OS,p,7,9,nfix,0,5,greater straw sedge,cano,2,59
+7/9/26,CR,p,7,8,non,25,5,oregano,orvu,7,
+7/9/26,CR,p,7,8,non,25,5,daikon,rasa,5,10
+7/9/26,CR,p,7,8,non,25,5,bedstraw,gamo,10,72
+7/9/26,CR,p,7,8,non,25,5,raspberry,rual,2,14
+7/9/26,CR,p,7,8,non,25,5,sulfur cinquafoil,pore,2,17
+7/9/26,CR,p,7,8,non,25,5,blunt broom sedge,catr,20,38
+7/9/26,CR,p,7,8,non,25,5,flat top goldenrod,,5,68
+7/9/26,CR,p,7,8,non,25,5,carrot,daca,10,6
+7/9/26,CR,p,7,8,non,25,5,wood sorrel,oxst,6,19
+7/9/26,CR,p,7,8,non,25,5,chives,,3,25
+7/9/26,CR,p,7,7,non,0,5,daikon,rasa,3,6
+7/9/26,CR,p,7,7,non,0,5,raspberry,rual,5,15
+7/9/26,CR,p,7,7,non,0,5,common cinquafoil,posi,2,20
+7/9/26,CR,p,7,7,non,0,5,sensitive fern,onse,2,25
+7/9/26,CR,p,7,7,non,0,5,bedstraw,gamo,9,38
+7/9/26,CR,p,7,7,non,0,5,sedge,wsedge,10,34
+7/9/26,CR,p,7,7,non,0,5,common bent,,5,42
+7/9/26,CR,p,7,7,non,0,5,ground moss,,,
+7/9/26,OS,p,7,6,nfix,1,6,white clover,trre,1,5
+7/9/26,OS,p,7,6,nfix,1,6,oval sedge,caov,3,22
+7/9/26,OS,p,7,6,nfix,1,6,greater straw sedge,cano,4,71
+7/9/26,OS,p,7,6,nfix,1,6,tall goldenrod,soal,3,135
+7/9/26,OS,p,7,6,nfix,1,6,bedstraw,gamo,4,79
+7/9/26,OS,p,7,6,nfix,1,6,carrot,daca,11,18
+7/9/26,OS,p,7,6,nfix,1,6,raspberry,rual,1,17
+7/9/26,OS,p,7,6,nfix,1,6,smooth meadow,,10,63
+7/9/26,OS,p,7,6,nfix,1,6,sensitive fern,onse,9,61
+7/9/26,OS,p,7,6,nfix,1,6,common cinquafoil,posi,1,21
+7/9/26,OS,p,7,6,nfix,1,6,daikon,rasa,9,7
+7/9/26,OS,p,7,6,nfix,1,6,lesser stitchwart,stgr,1,8
+7/9/26,OS,p,7,5,nfix,75,3,daikon,rasa,6,8
+7/9/26,OS,p,7,5,nfix,75,3,common cinquafoil,posi,1,21
+7/9/26,OS,p,7,5,nfix,75,3,lupine,lupe,2,98
+7/9/26,OS,p,7,5,nfix,75,3,american fox sedge,cavu,5,48
+7/9/26,OS,p,7,5,nfix,75,3,carrot,daca,1,3
+7/9/26,OS,p,7,5,nfix,75,3,sensitive fern,onse,2,5
+7/9/26,OS,p,7,5,nfix,75,3,wood sorrel,oxst,1,4
+7/9/26,OS,p,7,5,nfix,75,3,path rush,jute,3,15
+7/9/26,OS,p,7,5,nfix,75,3,flat top goldenrod,,3,69
+7/9/26,CR,p,7,4,non,20,5,oregano,orvu,8,43
+7/9/26,CR,p,7,4,non,20,5,daikon,rasa,3,7
+7/9/26,CR,p,7,4,non,20,5,sensitive fern,onse,11,41
+7/9/26,CR,p,7,4,non,20,5,flat top goldenrod,,6,86
+7/9/26,CR,p,7,4,non,20,5,american fox sedge,cavu,5,33
+7/9/26,CR,p,7,4,non,20,5,carrot,daca,8,24
+7/9/26,CR,p,7,4,non,20,5,wood sorrel,oxst,4,18
+7/9/26,CR,p,7,4,non,20,5,blunt broom sedge,catr,10,43
+7/9/26,CR,p,7,4,non,20,5,common bent,,5,55
+7/9/26,CR,p,7,4,non,20,5,path rush,jute,5,38
+7/9/26,CR,p,7,4,non,20,5,loostrife,lysa,1,56
+7/9/26,CR,p,7,4,non,20,5,trailing cinquafoil,porep,1,20
+7/9/26,CR,p,7,4,non,20,5,orange hawkweed,,1,1
+7/9/26,CR,p,7,3,nfix,1,5,daikon,rasa,11,12
+7/9/26,CR,p,7,3,nfix,1,5,white clover,trre,2,9
+7/9/26,CR,p,7,3,nfix,1,5,tall goldenrod,soal,4,121
+7/9/26,CR,p,7,3,nfix,1,5,purple loostrife,lysa,2,109
+7/9/26,CR,p,7,3,nfix,1,5,sensitive fern,onse,10,52
+7/9/26,CR,p,7,3,nfix,1,5,carrot,daca,17,15
+7/9/26,CR,p,7,3,nfix,1,5,common cinquafoil,posi,1,13
+7/9/26,CR,p,7,3,nfix,1,5,american fox sedge,cavu,8,50
+7/9/26,CR,p,7,3,nfix,1,5,path rush,jute,5,28
+7/9/26,CR,p,7,3,nfix,1,5,bedstraw,gamo,9,4
+7/9/26,CR,p,7,3,nfix,1,5,sedge,wsedge,25,27
+7/9/26,CR,p,7,3,nfix,1,5,sheet moss,,,
+7/9/26,CR,p,7,2,non,20,0,oregano,orvu,4,23
+7/9/26,CR,p,7,2,non,20,0,oats,,2,125
+7/9/26,CR,p,7,2,non,20,0,tall goldenrod,soal,3,36
+7/9/26,CR,p,7,2,non,20,0,path rush,jute,50,47
+7/9/26,CR,p,7,2,non,20,0,strawberry,favi,5,15
+7/9/26,CR,p,7,2,non,20,0,wood sorrel,oxst,6,19
+7/9/26,CR,p,7,2,non,20,0,carrot,daca,7,31
+7/9/26,CR,p,7,2,non,20,0,sedge,wsedge,5,39
+7/9/26,CR,p,7,2,non,20,0,orange hawkweed,,12,12
+7/9/26,CR,p,7,2,non,20,0,bedstraw,gamo,3,40
+7/9/26,CR,p,7,2,non,20,0,violet,viso,2,4
+7/9/26,NK,p,7,1,non,25,3,oregano,orvu,25,28
+7/9/26,NK,p,7,1,non,25,3,daikon,rasa,7,13
+7/9/26,NK,p,7,1,non,25,3,sensitive fern,onse,9,47
+7/9/26,NK,p,7,1,non,25,3,strawberry,favi,1,6
+7/9/26,NK,p,7,1,non,25,3,violet,viso,2,4
+7/9/26,NK,p,7,1,non,25,3,wood sorrel,oxst,19,5
+7/9/26,NK,p,7,1,non,25,3,bedstraw,gamo,19,6
+7/9/26,NK,p,7,1,non,25,3,american fox sedge,cavu,23,54
+7/9/26,NK,p,7,1,non,25,3,blunt broom,catr,8,42
+7/9/26,NK,p,7,1,non,25,3,path rush,jute,11,37
+7/9/26,CR,p,7,0,nfix,0,4,daikon,rasa,7,12
+7/9/26,CR,p,7,0,nfix,0,4,sensitive fern,onse,18,78
+7/9/26,CR,p,7,0,nfix,0,4,soft rush,,15,104
+7/9/26,CR,p,7,0,nfix,0,4,blunt broom,catr,22,70
+7/9/26,CR,p,7,0,nfix,0,4,path rush,jute,8,52
+7/9/26,CR,p,7,0,nfix,0,4,smooth bedstraw,gamo,16,61
+7/9/26,CR,p,7,0,nfix,0,4,smooth meadow,,4,29
+7/9/26,DH,p,6,15,nfix,25,5,oregano,orvu,12,34
+7/9/26,DH,p,6,15,nfix,25,5,raspberry,rual,2,17
+7/9/26,DH,p,6,15,nfix,25,5,bedstraw,gamo,8,29
+7/9/26,DH,p,6,15,nfix,25,5,daikon,rasa,6,4
+7/9/26,DH,p,6,14,non,0,5,blunt broom,catr,14,76
+7/9/26,DH,p,6,14,non,0,5,sensitive fern,onse,6,44
+7/9/26,DH,p,6,14,non,0,5,carrot,daca,8,18
+7/9/26,DH,p,6,14,non,0,5,bedstraw,gamo,5,16
+7/9/26,DH,p,6,14,non,0,5,daikon,rasa,12,7
+7/9/26,DH,p,6,14,non,0,5,wood sorrel,oxst,7,4
+7/9/26,DH,p,6,14,non,0,5,common cinquafoil,posi,2,20
+7/9/26,DH,p,6,13,non,0,4,sensitive fern,onse,5,31
+7/9/26,DH,p,6,13,non,0,4,wood sorrel,oxst,16,16
+7/9/26,DH,p,6,13,non,0,4,bedstraw,gamo,4,11
+7/9/26,DH,p,6,13,non,0,4,carrot,daca,11,21
+7/9/26,DH,p,6,13,non,0,4,daikon,rasa,8,12
+7/9/26,DH,p,6,12,nfix,6,4,giant goldenrod,sogi,1,91
+7/9/26,DH,p,6,12,nfix,6,4,oregano,orvu,6,29
+7/9/26,DH,p,6,12,nfix,6,4,sensitive fern,onse,2,26
+7/9/26,DH,p,6,12,nfix,6,4,cinquefoil,posi,3,11
+7/9/26,DH,p,6,12,nfix,6,4,daikon,rasa,9,6
+7/9/26,DH,p,6,12,nfix,6,4,blunt broom sedge,catr,11,14
+7/9/26,DH,p,6,11,non,0,8,tall goldenrod,soal,1,140
+,DH,p,6,11,non,0,8,sensitive fern,onse,3,44
+,DH,p,6,11,non,0,8,daikon,rasa,11,8
+,DH,p,6,11,non,0,8,bedstraw,gamo,3,24
+,DH,p,6,11,non,0,8,carrot,daca,6,14
+,DH,p,6,11,non,0,8,wood sorrel,oxst,10,5
+,DH,p,6,10,nfix,15,1,oregano,orvu,8,48
+,DH,p,6,10,nfix,15,1,blunt broom,catr,21,49
+,DH,p,6,10,nfix,15,1,bedstraw,gamo,4,16
+,DH,p,6,10,nfix,15,1,sulfur cinquafoil,pore,2,17
+,DH,p,6,10,nfix,15,1,sensitive fern,onse,1,4
+,DH,p,6,10,nfix,15,1,daikon,rasa,4,3
+,DH,p,6,9,nfix,8,5,oregano,orvu,4,33
+,DH,p,6,9,nfix,8,5,cinquefoil,posi,6,24
+,DH,p,6,9,nfix,8,5,blunt broom,catr,16,21
+,DH,p,6,9,nfix,8,5,sensitive fern,onse,1,35
+,DH,p,6,9,nfix,8,5,daikon,rasa,9,6
+,DH,p,6,9,nfix,8,5,carrot,daca,6,4
+,DH,p,6,8,non,0,10,tall goldenrod,soal,1,57
+,DH,p,6,8,non,0,10,bedstraw,gamo,8,14
+,DH,p,6,8,non,0,10,cinquefoil,posi,5,15
+,DH,p,6,8,non,0,10,daikon,rasa,9,7
+,DH,p,6,8,non,0,10,sensitive fern,onse,4,23
+,EP,p,6,7,fix,0,3,daikon,rasa,5,5
+,,,,,,,,sensitive fern,onse,10,38
+,,,,,,,,bedstraw,gamo,6,23
+,,,,,,,,trailing cinquafoil,porep,1,15
+,,,,,,,,strawberry,favi,2,6
+,,,,,,,,blunt broom sedge,catr,15,35
+,,,,,,,,carrot,daca,1,20
+,,,6,6,non,10,1,oregano,orvu,4,16
+,,,,,,,,trailing cinquafoil,porep,4,21
+,,,,,,,,strawberry,favi,4,9
+,,,,,,,,sesnitive fern,onse,1,12
+,,,,,,,,carrot,daca,7,15
+,,,,,,,,wood sorrel,oxst,10,8
+,,,,,,,,blunt broom,catr,8,33
+,,,,,,,,daikon,rasa,1,2
+,,,6,5,non,3,0,carrot,daca,3,22
+,,,,,,,,wood sorrel,oxst,14,30
+,,,,,,,,strawberry,favi,4,9
+,,,,,,,,sensitive fern,onse,4,25
+,,,,,,,,tall goldenrod,soal,1,46
+,,,,,,,,path rush,jute,15,70
+,,,,,,,,blunt boom,catr,30,61
+,,,,,,,,bedstraw,gamo,4,41
+,,,6,4,fix,10,1,daikon,rasa,3,7
+,,,,,,,,lupine,lupe,3,36
+,,,,,,,,sensitive fern,onse,6,40
+,,,,,,,,tall goldenrod,soal,2,84
+,,,,,,,,american fox sedge,cavu,10,67
+,,,,,,,,timothy,phpr,5,83
+,,,,,,,,trailing cinquafoil,porep,1,23
+,,,6,3,non,3,3,oats,,2,116
+,,,,,,,,sensitive fern,onse,12,32
+,,,,,,,,blunt broom,catr,20,48
+,,,,,,,,tall goldenrod,soal,1,61
+,,,,,,,,strawberry,favi,3,7
+,,,,,,,,daikon,rasa,5,4
+,,,,,,,,bedstraw,gamo,3,8
+,,,,,,,,carrot,daca,3,12
+,,,6,2,fix,0,3,strawberry,favi,3,5
+,,,,,,,,daikon,rasa,2,6
+,,,,,,,,sensitive fern,onse,6,36
+,,,,,,,,blunt broom,catr,33,66
+,,,,,,,,common cinquafoil,posi,1,19
+,,,,,,,,timothy,phpr,7,71
+,,,6,1,fix,0,3,daikon,rasa,3,4
+,,,,,,,,trailing cinquafoil,porep,4,19
+,,,,,,,,sensitive fern,onse,14,34
+,,,,,,,,daikon,rasa,8,6
+,,,,,,,,bedstraw,gamo,5,11
+,,,,,,,,blunt broom,catr,20,46
+,,,6,0,non,1,1,strawberry,favi,1,8
+,,,,,,,,sensitive fern,onse,13,36
+,,,,,,,,bedstraw,gamo,3,19
+,,,,,,,,oats,,1,128
+,,,,,,,,blunt broom,catr,20,59
+,,,,,,,,timothy,phpr,15,69
+,EP,,5,15,non,80,5,oregano,orvu,60,56
+,,,,,,,,carrots,daca,4,19
+,,,,,,,,daikon,rasa,8,6
+,,,,,,,,bedstraw,gamo,16,18
+,,,,,,,,sulfur cinquafoil,pore,4,61\
+,,,,,,,,wood sorrel,oxst,9,7
+,,,,,,,,lesser stitchwart,stgr,2,31
+,,,,,,,,timothy,phpr,10,46
+,,,,,,,,blunt broom,catr,15,39
+,NK,,5,14,nfix,0,3,daikon,rasa,7,8
+,,,,,,,,common cinquafoil,posi,5,7
+,,,,,,,,trailing cinquafoil,porep,2,26
+,,,,,,,,sensitive fern,onse,18,60
+,,,,,,,,wood sorrel,oxst,5,7
+,,,,,,,,carrot,daca,6,7
+,,,,,,,,bedstraw,gamo,6,5
+,,,,,,,,common bent,,11,18
+,,,,,,,,blunt broom sedge,catr,5,13
+,NK,,5,13,nfix,0,5,strawberry,favi,1,5
+,,,,,,,,daikon,rasa,10,10
+,,,,,,,,carrot,daca,6,12
+,,,,,,,,wood sorrel,oxst,10,15
+,,,,,,,,blunt broom sedge,catr,20,31
+,,,,,,,,sweet vernal grass,,12,34
+,,,,,,,,clammy ground cherry,,3,10
+,,,,,,,,trailing cinquafoil,porep,1,7
+,,,,,,,,dandelion,,1,6
+,,,,,,,,sensitive fern,onse,17,54
+,,,,,,,,bedstraw,gamo,14,15
+,EP,,5,12,non,25,1,daikon,rasa,2,6
+,,,,,,,,oregano,orvu,10,57
+,,,,,,,,sensitive fern,onse,9,56
+,,,,,,,,bedstraw,gamo,5,35
+,,,,,,,,chive,,7,28
+,,,,,,,,carrot,daca,2,8
+,,,,,,,,blunt broom sedge,catr,20,92
+,,,,,,,,common bent,,5,37
+,,,,,,,,sulfur cinquafoil,pore,1,7
+,NK,,5,11,nfix,0,7,daikon,rasa,10,12
+,,,,,,,,sensitive fern,onse,20,45
+,,,,,,,,bedstraw,gamo,9,30
+,,,,,,,,blunt broom sedge,catr,7,25
+,,,,,,,,trailing cinquafoil,porep,2,12
+,,,,,,,,carrot,daca,4,5
+,,,,,,,,tall goldenrod,soal,1,96
+,EP,,5,10,non,15,1,chive,,3,27
+,,,,,,,,oregano,orvu,6,26
+,,,,,,,,daikon,rasa,3,4
+,,,,,,,,sensitive fern,onse,6,28
+,,,,,,,,strawberry,favi,2,3
+,,,,,,,,wood sorrel,oxst,4,7
+,,,,,,,,blunt broom sedge,catr,15,75
+,,,5,9,non,8,5,oregano,orvu,4,43
+,,,,,,,,trailing cinquafoil,porep,3,21
+,,,,,,,,sensitive fern,onse,10,24
+,,,,,,,,carrot,daca,3,6
+,,,,,,,,daikon,rasa,3,7
+,,,,,,,,blunt broom sedge,catr,20,67
+,,,,,,,,strawberry,favi,1,6
+,EP,,5,8,nfix,0,1,sensitive fern,onse,7,52
+,,,,,,,,daikon,rasa,3,6
+,,,,,,,,wood sorrel,oxst,3,3
+,,,,,,,,common cinquafoil,posi,4,21
+,,,,,,,,path ruish,jute,12,65
+,,,,,,,,blunt broom sedge,catr,5,39
+,,,,,,,,strawberry,favi,2,14
+,NK,,5,7,nfix,0,4,daikon,rasa,7,7
+,,,,,,,,trailing cinquafoil,porep,3,9
+,,,,,,,,sensitive fern,onse,34,65
+,,,,,,,,wood sorrel,oxst,7,5
+,,,,,,,,bedstraw,gamo,10,63
+,EP,,5,6,non,20,1,purple loostrife,lysa,5,75
+,,,,,,,,bedstraw,gamo,4,35
+,,,,,,,,chive,,10,44
+,,,,,,,,strawberry,favi,7,9
+,,,,,,,,blunt broom sedge,catr,20,87
+,,,,,,,,tall goldenrod,soal,1,60
+,,,,,,,,wood sorrel,oxst,6,11
+,,,,,,,,american fox sedge,cavu,10,67
+,,,,,,,,sensitive fern,onse,1,9
+,,,,,,,,daikon,rasa,2,8
+,,,5,5,non,0,3,st. johns wart,,2,57
+,,,,,,,,common cinquafoil,posi,3,15
+,,,,,,,,trailing cinquafoil,porep,1,10
+,,,,,,,,path rush,jute,10,74
+,,,,,,,,blunt broom sedge,catr,10,49
+,,,,,,,,bedstraw,gamo,4,38
+,,,,,,,,carrot,daca,3,8
+,,,,,,,,daikon,rasa,5,6
+,NK,,5,4,nfix,0,10,daikon,rasa,16,13
+,,,,,,,,sensitive fern,onse,10,60
+,,,,,,,,tall goldenrod,soal,2,134
+,,,,,,,,timothy,phpr,17,76
+,,,,,,,,blunt broom sedge,catr,11,50
+,,,,,,,,carrot,daca,4,8
+,,,,,,,,oats,,1,49
+,,,,,,,,common stitchwart,stgr,1,23
+,EP,,5,3,non,10,3,daikon,rasa,4,6
+,,,,,,,,tall goldenrod,soal,1,102
+,,,,,,,,trailing cinquafoil,porep,3,29
+,,,,,,,,smooth rush,,10,50
+,,,,,,,,sensitive fern,onse,11,18
+,,,,,,,,wood sorrel,oxst,10,13
+,,,,,,,,oregano,orvu,4,38
+,,,,,,,,bedstraw,gamo,6,41
+,,,,,,,,blunt broom sedge,catr,20,53
+,NK,,5,2,nfix,0,3,daikon,rasa,6,11
+,,,,,,,,tall goldenrod,soal,1,124
+,,,,,,,,sensitive fern,onse,17,35
+,,,,,,,,carrot,daca,10,9
+,,,,,,,,bedstraw,gamo,3,6
+,,,,,,,,soft rush,,8,90
+,,,,,,,,american fox sedge,cavu,7,66
+,,,,,,,,common bent,,17,80
+,,,,,,,,common cinquafoil,posi,1,7
+,,,5,1,nfix,0,7,daikon,rasa,13,12
+,,,,,,,,sensitive fern,onse,5,47
+,,,,,,,,oats,avsa,3,165
+,,,,,,,,soft rush,,27,87
+,,,,,,,,blunt broom sedge,catr,33,70
+,,,,,,,,carrot,daca,13,8
+,,,,,,,,bedstraw,gamo,7,11
+,,,,,,,,moss,,7,1
+,,,,,,,,timothy,phpr,6,60
+,,,,,,,,purple loostrife,lysa,1,48
+,EP,,5,0,non,25,5,chive,,8,57
+,,,,,,,,path rush,jute,10,41
+,,,,,,,,bedstraw,gamo,4,15
+,,,,,,,,sensitive fern,onse,11,28
+,,,,,,,,oregano,orvu,4,29
+,,,,,,,,common cinquafoil,posi,1,24
+,,,,,,,,strawberry,favi,1,8
+,,,,,,,,daikon,rasa,3,3
+,,,,,,,,blunt brooms sedge,catr,5,101
+,,,,,,,,sweet vernal grass,,10,67
+,,,,,,,,carrot,daca,3,6
+7/10/26,EP,,4,15,nfix,8,1,strawberry,favi,8,15
+,,,,,,,,trailing cinquafoil,porep,2,21
+,,,,,,,,sensitive fern,onse,7,35
+,,,,,,,,common cinquafoil,posi,2,24
+,,,,,,,,raspberry,rual,3,23
+,,,,,,,,daikon,rasa,2,8
+,,,,,,,,wood sorrel,oxst,1,6
+,,,,,,,,carrot,daca,2,4
+,CR,,4,14,non,90,2,oregano,orvu,41,55
+,,,,,,,,daikon,rasa,2,6
+,,,,,,,,sensitive fern,onse,5,69
+,,,,,,,,carrot,daca,1,6
+,,,,,,,,bedstraw,gamo,5,34
+,,,,,,,,path rush,jute,1,53
+,,,,,,,,common cinquafoil,posi,1,27
+,,,,,,,,sedge,wsedge,5,18
+,,,,,,,,sulfur cinquafoil,pore ,1,63
+,,,4,13,non,25,20,oregano,orvu,17,53
+,,,,,,,,daikon,rasa,5,7
+,,,,,,,,sedge,wsedge,4,30
+,,,,,,,,sensitive fern,onse,12,44
+,,,,,,,,common buckthorn,,1,42
+,,,,,,,,clammy ground cherry,,3,34
+,,,,,,,,chives,,1,47
+,,,,,,,,raspberry,rual ,1,10
+,,,,,,,,common cinquafoil,posi,1,19
+,,,,,,,,bedstraw,gamo,7,26
+,EP,,4,12,nfix,0,1,sensitive fern,onse,6,57
+,,,,,,,,canada goldenrod,soca,5,77
+,,,,,,,,tall goldenrod,soal,1,67
+,,,,,,,,daikon,rasa,1,3
+,,,,,,,,wood sorrel,oxst,3,5
+,,,,,,,,trailing cinquafoil,porep,1,14
+,CR,p,4,11,non,30,5,oregano,orvu,9,51
+,,,,,,,,strawberry,favi,2,13
+,,,,,,,,daikon,rasa,3,11
+,,,,,,,,sensitive fern,onse,8,54
+,,,,,,,,tall goldenrod,soal,2,168
+,,,,,,,,common cinquafoil,posi,1,18
+,,,,,,,,bedstraw,gamo,4,36
+,,,,,,,,sedge,wsedge,4,16
+,EP,,4,10,nfix,0,1,sensitive fern,onse,2,32
+,,,,,,,,trailing cinquafoil,porep,2,17
+,,,,,,,,wood sorrel,oxst,13,10
+,,,,,,,,daikon,rasa,1,5
+,,,,,,,,carrot,daca,1,6
+,,,,,,,,blunt broom sedge,catr,15,61
+,,,4,9,nfix,0,0,sensitive fern,onse,14,70
+,,,,,,,,trailing cinquafoil,porep,1,13
+,,,,,,,,sulfur cinquafoil,pore ,1,5
+,,,,,,,,american fox sedge,cavu,45,62
+,,,,,,,,blunt broom sedge,catr,15,52
+,,,,,,,,carrot,daca,1,1
+,,,,,,,,wood sorrel,oxst,2,1
+,,,,,,,,bedstraw,gamo,1,2
+,CR,,4,8,non,20,0,oregano,orvu,11,29
+,,,,,,,,sensitive fern,onse,8,70
+,,,,,,,,bedstraw,gamo,12,43
+,,,,,,,,trailing cinquafoil,porep,1,19
+,,,,,,,,oval sedge,caov,6,26
+,,,4,7,non,30,10,daikon,rasa,10,12
+,,,,,,,,chives,,2,17
+,,,,,,,,oregano,orvu,4,18
+,,,,,,,,sensitive fern,onse,12,45
+,,,,,,,,tall goldenrod,soal,3,141
+,,,,,,,,bedstraw,gamo,18,50
+,,,,,,,,golden alexanders,,4,11
+,EP,,4,6,nfix,5,0,sensitive fern,onse,11,38
+,,,,,,,,wood sorrel,oxst,9,5
+,,,,,,,,clover,trre,1,3
+,,,,,,,,bedstraw,gamo,1,4
+,,,,,,,,strawberry,favi,2,6
+,,,,,,,,common cinquafoil,posi,2,10
+,,,,,,,,sulfur cinquafoil,pore,1,4
+,,,,,,,,lupine,lupe,3,18
+,,,4,5,nfix,1,8,daikon,rasa,15,5
+,,,,,,,,sensitive fern,onse,14,38
+,,,,,,,,common cinquafoil,posi,1,9
+,,,,,,,,bedstraw,gamo,3,6
+,,,,,,,,carrot,daca,2,5
+,,,,,,,,strawberry,favi,1,4
+,CR,,4,4,non,10,5,daikon,rasa,6,7
+,,,,,,,,oregano,orvu,3,40
+,,,,,,,,sensitive fern,onse,15,27
+,,,,,,,,bedstraw,gamo,12,33
+,,,,,,,,wood sorrel,oxst,6,4
+,,,,,,,,trailing cinquafoil,porep,2,18
+,,,,,,,,tall goldenrod,soal,2,18
+,,,,,,,,carrot,daca,4,7
+,,,,,,,,sedge,wsedge,10,48
+,EP,,4,3,nfix,1,8,trailing cinquafoil,porep,1,25
+,,,,,,,,tall goldenrod,soal,2,107
+,,,,,,,,purple loostrife,lysa,2,92
+,,,,,,,,blunt broom sedge,catr,45,117
+,,,,,,,,daikon,rasa,1,6
+,,,,,,,,american fox sedge,cavu,15,44
+,,,,,,,,sensitive fern,onse,7,48
+,,,,,,,,carrot,daca,9,17
+,,,,,,,,bedstraw,gamo,2,49
+,,,,,,,,soft rush,,20,63
+,CR,,4,2,non,70,10,oregano,orvu,11,31
+,,,,,,,,daikon,rasa,5,7
+,,,,,,,,tall goldenrod,soal,4,104
+,,,,,,,,sensitive fern,onse,9,31
+,,,,,,,,white clover,trre,1,7
+,,,,,,,,common cinquafoil,posi,1,16
+,,,,,,,,carrot,daca,1,7
+,,,,,,,,bedstraw,gamo,6,68
+,,,,,,,,american fox sedge,cavu,10,48
+,,,4,1,non,10,3,daikon,rasa,3,5
+,,,,,,,,oregano,orvu,5,19
+,,,,,,,,tall goldenrod,soal,3,85
+,,,,,,,,purple loostrife,lysa,4,77
+,,,,,,,,bedstraw,gamo,16,48
+,,,,,,,,sensitive fern,onse,20,22
+,,,,,,,,common cinquafoil,posi,3,16
+,,,,,,,,oval sedge,caov,8,34
+,,,,,,,,carrot,daca,9,8
+,,,,,,,,wood sorrel,oxst,6,4
+7/9/26,OS,,4,0,nfix,0,1,daikon,rasa,1,6
+,,,,,,,,sensitive fern,onse,13,51
+,,,,,,,,purple loostrife,lysa,5,93
+,,,,,,,,carrot,daca,13,16
+,,,,,,,,trailing cinquafoil,porep,2,16
+,,,,,,,,sweet vernal grass,,15,31
+,,,,,,,,bedstraw,gamo,1,11
+,,,,,,,,quackgrass,elre,15,38
+7/10/26,NK,,3,15,nfix,0,2,daikon,rasa,4,7
+,,,,,,,,strawberry,favi,2,22
+,,,,,,,,raspberry,rual,6,68
+,,,,,,,,carrot,daca,3,6
+,,,,,,,,wood sorrel,oxst,5,8
+,,,,,,,,common buckthorn,,4,56
+,,,,,,,,bedstraw,gamop,6,15
+,,,,,,,,trailing cinquafoil,porep,3,30
+,,,,,,,,sensitive fern,onse,13,42
+,,,,,,,,smooth meadow grass,,12,25
+,EP,,3,14,non,50,0,oregano,orvu,22,62
+,,,,,,,,sensitive fern,onse,6,23
+,,,,,,,,common cinquafoil,posi,7,16
+,,,,,,,,blunt broom sedge,catr,20,72
+,,,,,,,,bedstraw,gamo,2,18
+,,,,,,,,river grape,,2,48
+,,,,,,,,raspberry,rual,1,9
+,,,3,13,non,50,3,oregano,orvu,24,62
+,,,,,,,,blunt broom sedge,catr,20,68
+,,,,,,,,sensitive fern,onse,8,29
+,,,,,,,,bedstraw,gamo,10,59
+,,,,,,,,daikon,rasa,4,6
+,,,,,,,,canada goldenrod,soca,2,46
+,NK,,3,12,nfix,0,7,daikon,rasa,13,11
+,,,,,,,,raspberry,rual,1,50
+,,,,,,,,tall goldenrod,soal,4,94
+,,,,,,,,carrot,daca,13,17
+,,,,,,,,wood sorrel,oxst,10,7
+,,,,,,,,sensitive fern,onse,8,49
+,,,,,,,,bedstraw,gamo,10,27
+,,,,,,,,trailing cinquafoil,porep,2,16
+,,,,,,,,common cinquafoil,posi,3,6
+,EP,,3,11,non,3,2,tall goldenrod,soal,4,146
+,,,,,,,,sensitive fern,onse,6,51
+,,,,,,,,daikon,rasa,4,6
+,,,,,,,,wood sorrel,oxst,3,3
+,,,,,,,,bedstraw,gamo,6,50
+,,,,,,,,common cinquafoil,posi,1,5
+,,,,,,,,strawberry,favi,2,8
+,,,,,,,,carrot,daca,1,4
+,NK,,3,10,nfix,0,8,daikon,rasa,15,11
+,,,,,,,,purple loostrife,lysa,3,76
+,,,,,,,,wood sorrel,oxst,7,8
+,,,,,,,,path rush,jute,11,55
+,,,,,,,,sensitive fern,onse,14,49
+,,,,,,,,bedstraw,gamo,10,36
+,,,,,,,,tall goldenrod,soal,1,54
+,,,,,,,,trailing cinquafoil,porep,4,35
+,,,,,,,,carrot,daca,1,4
+,,,,,,,,blunt broom sedge,catr,10,90
+,,,,,,,,soft rush,,9,49
+,,,3,9,nfix,0,1,daikon,rasa,2,8
+,,,,,,,,sensitive fern,onse,6,59
+,,,,,,,,soft rush,,23,70
+,,,,,,,,american fox sedge,cavu,15,55
+,,,,,,,,trailing cinquafoil,porep,5,23
+,,,,,,,,wood sorrel,oxst,9,14
+,,,,,,,,blunt broom sedge,catr,5,24
+,,,,,,,,common buckthorn,,1,11
+,EP,,3,8,non,5,3,tall goldenrod,soal,2,138
+,,,,,,,,sensitive fern,onse,3,37
+,,,,,,,,bedstraw,gamo,2,27
+,,,,,,,,oregano,orvu,4,22
+,,,,,,,,strawberry,favi,2,6
+,,,,,,,,daikon,rasa,3,4
+,,,,,,,,golden alexanders,,2,27
+,,,3,7,non,0,5,tall goldenrod,soal,5,149
+,,,,,,,,sensitive fern,onse,5,55
+,,,,,,,,daikon,rasa,5,5
+,,,,,,,,bedstraw,gamo,6,29
+,NK,,3,6,nfix,0,3,daikon,rasa,5,15
+,,,,,,,,sensitive fern,onse,17,55
+,,,,,,,,wood sorrel,oxst,7,15
+,,,,,,,,bedstraw,gamo,11,41
+,,,,,,,,trailing cinquafoil,porep,3,9
+,,,3,5,nfix,0,5,daikon,rasa,10,14
+,,,,,,,,sensitive fern,onse,29,67
+,,,,,,,,blunt broom sedge,catr,2,7
+,,,,,,,,bedstraw,gamo,12,5
+,,,,,,,,oregano,orvu,1,2
+,,,,,,,,carrot,daca,2,5
+,EP,,3,4,non,10,1,oregano,orvu,16,38
+,,,,,,,,tall goldenrod,soal,4,127
+,,,,,,,,wood sorrel,oxst,2,11
+,,,,,,,,daikon,rasa,3,7
+,,,,,,,,bedstraw,gamo,5,34
+,,,,,,,,sensitive fern,onse,7,70
+,,,,,,,,blunt broom sedge,catr,6,36
+,NK,,3,3,nfix,0,1,daikon,rasa,2,7
+,,,,,,,,trailing cinquafoil,porep,5,30
+,,,,,,,,poke weed,,1,138
+,,,,,,,,tall goldenrod,soal,2,139
+,,,,,,,,wood sorrel,oxst,21,17
+,,,,,,,,sensitive fern,onse,16,50
+,,,,,,,,carrot,daca,17,13
+,,,,,,,,bedstraw,gamo,8,32
+,EP,,3,2,non,0,1,sensitive fern,onse,8,39
+,,,,,,,,tall goldenrod,soal,2,67
+,,,,,,,,bedstraw,gamo,17,20
+,,,,,,,,daikon,rasa,5,5
+,,,,,,,,blunt broom sedge,catr,15,18
+,,,3,1,non,10,1,tall goldenrod,soal,2,88
+,,,,,,,,oregano,orvu,25,42
+,,,,,,,,sensitive fern,onse,16,29
+,,,,,,,,blunt broom sedge,catr,15,88
+,,,,,,,,chives,,3,51
+,,,,,,,,bedstraw,gamo,11,29
+,,,,,,,,strawberry,favi,2,12
+,,,,,,,,daikon,rasa,1,6
+,NK,,3,0,nfix,0,5,daikon,rasa,10,10
+,,,,,,,,sensitive fern,onse,26,56
+,,,,,,,,carrot,daca,34,17
+,,,,,,,,bedstraw,gamo,6,15
+,,,,,,,,blunt broom sedge,catr,9,77
+,OS,,2,0,non,60,4,oregano,orvu,16,59
+,,,,,,,,daikon,rasa,7,9
+,,,,,,,,sensitive fern,onse,23,51
+,,,,,,,,bedstraw,gamo,9,66
+,,,,,,,,wood sorrel,oxst,1,2
+,,,,,,,,common cinquafoil,posi,3,13
+,,,,,,,,blunt broom sedge,catr,7,48
+,NK,,2,1,nfix,0,1,daikon,rasa,3,10
+,,,,,,,,sensitive fern,onse,12,27
+,,,,,,,,strawberry,favi,3,6
+,,,,,,,,wood sorrel,oxst,5,8
+,,,,,,,,bedstraw,gamo,4,20
+,,,,,,,,sweet vernal grass,,23,40
+,,,,,,,,blunt broom sedge,catr,4,33
+,,,,,,,,trailing cinquafoil,porep,2,22
+,OS,,2,2,nfix,0,1,daikon,rasa,3,8
+,,,,,,,,trailing cinquafoil,porep,1,17
+,,,,,,,,strawberry,favi,5,13
+,,,,,,,,tall goldenrod,soal,1,79
+,,,,,,,,bedstraw,gamo,27,46
+,,,,,,,,timothy,phpr,5,23
+,,,,,,,,sensitive fern,onse,14,47
+,,,,,,,,carrot,daca,4,10
+,,,,,,,,sweet vernal grass,,5,74
+,,,2,3,non,80,3,oregano,orvu,32,66
+,,,,,,,,daikon,rasa,5,8
+,,,,,,,,tall goldenrod,soal,2,154
+,,,,,,,,wood sorrel,oxst,3,6
+,,,,,,,,sulfur cinquafoil,pore,1,13
+,,,,,,,,sensitive fern,onse,6,38
+,,,,,,,,greater straw sedge,cano,10,43
+,,,,,,,,blunt broom sedge,catr,20,52
+,,,,,,,,bedstraw,gamo,8,54
+,NK,,2,4,nfix,0,1,daikon,rasa,3,8
+,,,,,,,,tall goldenrod,soal,4,135
+,,,,,,,,carrot,daca,17,12
+,,,,,,,,sensitive fern,onse,12,60
+,,,,,,,,wood sorrel,oxst,23,25
+,,,,,,,,violet,viso,2,10
+,,,,,,,,strawberry,favi,3,13
+,,,,,,,,bedstraw,gamo,6,16
+,,,,,,,,common cinquafoil,posi,3,16
+,OS,,2,5,non,5,5,tall goldenrod,soal,4,153
+,,,,,,,,sensitive fern,onse,7,71
+,,,,,,,,common cinquafoil,posi,1,28
+,,,,,,,,bedstraw,gamo,6,76\
+,,,,,,,,wood sorrel,oxst,5,5
+,,,,,,,,blunt broom sedge,catr,21,34
+,,,,,,,,daikon,rasa,8,9
+,,,,,,,,oregano,orvu,3,16
+,,,,,,,,carrot,daca,3,7
+,OS,,2,6,non,40,1,daikon,rasa,2,5
+,,,,,,,,oregano,orvu,15,48
+,,,,,,,,tall goldenrod,soal,5,177
+,,,,,,,,sensitive fern,onse,7,35
+,,,,,,,,bedstraw,gamo,6,61
+,,,,,,,,blunt broom sedge,catr,10,32
+,,,,,,,,oregano,orvu,13,36
+,NK,,2,7,nfix,0,5,daikon,rasa,9,12
+,,,,,,,,sensitive fern,onse,32,57
+,,,,,,,,violet,viso,2,9
+,,,,,,,,wood sorrel,oxst,13,15
+,,,,,,,,bedstraw,gamo,21,37
+,,,2,8,nfix,0,5,daikon,rasa,9,15
+,,,,,,,,tall goldenrod,soal,4,157
+,,,,,,,,bedstraw,gamo,8,54
+,,,,,,,,wood sorrel,oxst,4,17
+,,,,,,,,sensitive fern,onse,3,7
+,,,,,,,,violet,viso,1,2
+,,,,,,,,trailing cinquafoil,porep,1,14
+,OS,,2,9,non,30,4,oregano,orvu,13,36
+,,,,,,,,sensitive fern,onse,8,30
+,,,,,,,,common cinquafoil,posi,2,21
+,,,,,,,,daikon,rasa,2,9
+,,,,,,,,bedstraw,gamo,4,14
+,,,,,,,,blunt broom sedge,catr,14,49
+,,,,,,,,path rush,jute,2,36
+,,,2,10,non,0,3,daikon,rasa,4,9
+,,,,,,,,wood sorrel,oxst,5,30
+,,,,,,,,tall goldenrod,soal,1,119
+,,,,,,,,sensitive fern,onse,12,57
+,,,,,,,,purple loostrife,lysa,4,95
+,,,,,,,,carrot,daca,6,16
+,,,,,,,,blunt broom sedge,catr,9,50
+,,,,,,,,oval sedge,caov,6,30
+,,,,,,,,path rush,jute,5,48
+,,,,,,,,trailing cinquafoil,porep,2,11
+,,,,,,,,bedstraw,gamo,2,15
+,,,,,,,,common bent,,6,29
+,NK,,2,11,nfix,0,4,daikon,rasa,8,15
+,,,,,,,,tall goldenrod,soal,5,122
+,,,,,,,,sensitive fern,onse,8,48
+,,,,,,,,trailing cinquafoil,porep,7,30
+,,,,,,,,common cinquafoil,posi,2,7
+,,,,,,,,carrot,daca,1,10
+,OS,,2,12,non,25,5,daikon,rasa,8,8
+,,,,,,,,oregano,orvu,9,43
+,,,,,,,,tall goldenrod,soal,1,116
+,,,,,,,,bedstraw,gamo,7,37
+,,,,,,,,sensitive fern,onse,14,73
+,,,,,,,,chives,,4,21
+,NK,,2,13,nfix,0,2,daikon,rasa,5,13
+,,,,,,,,tall goldenrod,soal,1,128
+,,,,,,,,carrot,daca,6,52
+,,,,,,,,trailing cinquafoil,porep,8,30
+,,,,,,,,sensitive fern,onse,3,53
+,,,,,,,,bedstraw,gamo,73,43
+,,,,,,,,wood sorrel,oxst,7,8
+,,,2,14,nfix,0,7,daikon,rasa,14,15
+,,,,,,,,sensitive fern,onse,1,15
+,,,,,,,,bedstraw,gamo,2,7
+,,,,,,,,wood sorrel,oxst,14,6
+,,,,,,,,trailing cinquafoil,porep,7,15
+,,,,,,,,common bent,,10,31
+,,,,,,,,sheep sorrel,,1,12
+,,,,,,,,carrot,daca,1,4
+,,,,,,,,sweet vernal grass,,12,33
+,,,,,,,,purple loostrife,lysa,2,17
+,OS,,2,15,non,20,3,oregano,orvu,6,61
+,,,,,,,,canadian goldenrod,soca,1,71
+,,,,,,,,sensitive fern,onse,10,43
+,,,,,,,,trailing cinquafoil,porep,7,18
+,,,,,,,,wood sorrel,oxst,2,16
+,,,,,,,,carrot,daca,1,5
+,,,,,,,,common bent,,2,26
+,,,,,,,,daikon,rasa,5,8
+,,,,,,,,raspberry,rual,1,11
+,,,,,,,,lance leaved coreopsis,cola,2,13
+,CR,,1,15,non,30,5,oregano,orvu,21,63
+,,,,,,,,tall goldenrod,soal,1,100
+,,,,,,,,sensitive fern,onse,15,34
+,,,,,,,,daikon,rasa,7,6
+,,,,,,,,sweet vernal grass,,2,25
+,,,,,,,,bedstraw,gamo,1,1
+,,,,,,,,trailing cinquafoil,porep,1,12
+,,,,,,,,sedge,wsedge,1,12
+,,,1,14,nfix,0,0,oregano,orvu,2,5
+,,,,,,,,bedstraw,gamo,15,18
+,,,,,,,,sensitive fern,onse,8,26
+,,,,,,,,trailing cinquafoil,porep,1,8
+,,,,,,,,wood sorrel,oxst,20,3
+,,,,,,,,violet,viso,1,2
+,,,1,13,nfix,0,2,daikon,rasa,3,4
+,,,,,,,,wood sorrel,oxst,8,5
+,,,,,,,,sensitive fern,onse,15,75
+,,,,,,,,bedstraw,gamo,4,40
+,,,1,12,non,25,5,daikon,rasa,5,5
+,,,,,,,,oregano,orvu,7,22
+,,,,,,,,sensitive fern,onse,11,61
+,,,,,,,,bedstraw,gamo,7,53
+,,,,,,,,oval sedge,caov,20,39
+,,,,,,,,tall goldenrod,soal,2,153
+,,,1,11,fix,0,5,daikon,rasa,9,6
+,,,,,,,,sensitive fern,onse,12,34
+,,,,,,,,trailing cinquafoil,porep,2,13
+,,,,,,,,bedstraw,gamo,9,36
+,,,,,,,,carrot,daca,1,9
+,,,,,,,,blunt broom sedge,catr,4,63
+,,,1,10,non,0,5,daikon,rasa,7,8
+,,,,,,,,common cinquafoil,posi,3,17
+,,,,,,,,eastern fleabane,,1,76
+,,,,,,,,sensitive fern,onse,19,59
+,,,,,,,,oval sedge,caov,13,45
+,,,1,9,non,3,10,daikon,rasa,11,9
+,,,,,,,,oregano,orvu,3,49
+,,,,,,,,trailing cinquafoil,porep,1,17
+,,,,,,,,sensitive fern,onse,8,69
+,,,,,,,,common cinquafoil,posi,1,18
+,,,,,,,,bedstraw,gamo,11,53
+,,,,,,,,carrot,daca,7,8
+,,,,,,,,oval sedge,caov,3,29
+,,,,,,,,quack grass,elre,1,23
+,,,1,8,nfix,0,15,blunt broom sedge,catr,2,73
+,,,,,,,,daikon,rasa,11,8
+,,,,,,,,common cinquafoil,posi,1,21
+,,,,,,,,wood sorrel,oxst,3,16
+,,,,,,,,sensitive fern,onse,8,69
+,,,,,,,,tall goldenrod,soal,3,127
+,,,,,,,,carrot,daca,4,30
+,,,,,,,,bedstraw,gamo ,2,4
+,DH,,0,1,non,70,12,oregano,,24,61
+,,,,,,,,yarrow,,7,49
+,,,,,,,,common cinquafoil,,4,12
+,,,,,,,,wood sorrel,,10,11
+,,,,,,,,carrot,,6,8
+,,,,,,,,daikon,,10,5
+,,,0,0,nfix,0,8,trailing cinquafoil,,6,9
+,,,,,,,,blunt broom sedge,,9,41
+,,,,,,,,sheep sorrel,,5,27
+,,,,,,,,lesser stitchwort,,2,19
+,,,,,,,,daikon,,8,4
+,,,,,,,,carrot,,4,3
+,,,0,3,nfix,0,4,tall goldenrod,,3,65
+,,,,,,,,carrot,,4,8
+,,,,,,,,common cinquefoil,,3,9
+,,,,,,,,blunt broom sedge,,16,21
+,,,,,,,,daikon,,6,6
+,,,,,,,,sensitive fern,,6,32
+,,,,,,,,timothy,,1,39
+,,,0,2,non,35,4,oregano,,21,52
+,,,,,,,,tall goldenrod,,2,84
+,,,,,,,,sensitive fern,,3,65
+,,,,,,,,wood sorrel,,6,30
+,,,,,,,,daikon,,6,6
+,,,,,,,,common cinquefoil,,3,12
+,,,0,6,nfix,0,4,common cinquefoil,,4,11
+,,,,,,,,sensitive fern,,9,40
+,,,,,,,,wood sorrel,,7,36
+,,,,,,,,daikon,,6,6
+,,,,,,,,blunt broom sedge,,4,21
+,,,,,,,,carrot,,4,9
+,,,0,5,nfix,25,5,oregano,,16,41
+,,,,,,,,sensitive fern,,4,45
+,,,,,,,,bedstraw,,9,22
+,,,,,,,,tall goldenrod,,1,62
+,,,,,,,,wood sorrel,,2,8
+,,,,,,,,daikon,,4,4
+,,,0,4,non,0,3,sensitive fern,,10,64
+,,,,,,,,common cinquefoil,,4,15
+,,,,,,,,daikon,,6,4
+,,,,,,,,carrot,,4,8
+,,,,,,,,bedstraw,,2,16
+,,,,,,,,strawberry,,2,10
+,,,0,9,nfix,0,0,tall goldenrod,,3,148
+,,,,,,,,sensitive fern,,6,45
+,,,,,,,,bedstraw,,4,33
+,,,,,,,,atlantic goldenrod,,3,16
+,,,,,,,,carrot,,2,5
+,,,,,,,,blunt broom sedge,,14,17
+,,,0,8,non,0,9,sensitive fern,,11,25
+,,,,,,,,daikon,,8,6
+,,,,,,,,bedstraw,,4,67
+,,,,,,,,carrot,,1,9
+,,,,,,,,common cinquefoil,,2,16
+,,,0,7,non,0,4,sensitive fern,,8,29
+,,,,,,,,daikon,,4,5
+,,,,,,,,tall goldenrod,,3,134
+,,,,,,,,bedstraw,,12,19
+,,,,,,,,carrot,,7,11
+,,,,,,,,common cinquefoil,,2,12
+,,,,,,,,wood sorrel,,4,7
+,,,0,12,nfix,0,6,purple loostrife,,9,93
+,,,,,,,,bedstraw,,18,47
+,,,,,,,,daikon,,6,4
+,,,,,,,,wood sorrel,,4,3
+,,,,,,,,common cinquefoil,,2,12
+,,,,,,,,quack grass,,8,22
+,,,,,,,,blunt broom sedge,,6,16
+,,,,,,,,sensitive fern,,2,12
+,,,0,11,non,8,7,tall goldenrod,,4,118
+,,,,,,,,sensitive fern,,11,71
+,,,,,,,,strawberry,,5,11
+,,,,,,,,daikon,,8,5
+,,,,,,,,wood sorrel,,4,4
+,,,,,,,,timothy,,1,20
+,,,,,,,,blunt broom sedge,,14,70
+,,,0,10,nfix,0,0,tall goldenrod,,4,80
+,,,,,,,,sensitive fern,,8,39
+,,,,,,,,bedstraw,,12,17
+,,,,,,,,wood sorrel,,7,16
+,,,,,,,,common cinquefoil,,3,21
+,,,,,,,,blunt broom sedge,,4,24
+,,,0,15,nfix,5,6,flattop goldenrod,,3,78
+,,,,,,,,sensitive fern,,5,45
+,,,,,,,,bedstraw,,9,12
+,,,,,,,,black raspberry,,2,22
+,,,,,,,,blunt broom sedge,,16,19
+,,,,,,,,daikon,,8,4
+,,,,,,,,strawberry,,2,3
+,,,0,14,non,14,6,tall goldenrod,,3,76
+,,,,,,,,sensitive fern,,4,34
+,,,,,,,,oregano,,12,45
+,,,,,,,,bedstraw,,18,42
+,,,,,,,,daikon,,11,4
+,,,,,,,,blunt broom sedge,,6,19
+,,,0,13,non,0,1,tall goldenrod,,6,177
+,,,,,,,,bedstraw,,5,13
+,,,,,,,,wood sorrel,,4,4
+,,,,,,,,daikon,,2,3
+,,,,,,,,quack grass,,4,14
