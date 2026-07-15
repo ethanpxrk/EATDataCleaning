@@ -1,3 +1,80 @@
+"""Clean raw EAT 2026 vegetation-survey field data into an analysis-ready table.
+
+Field data sheets generally need much cleaning. Problems include: inconsistent
+species names, mistyped codes, wrong dates, stray punctuation, and data written
+once per block and left blank below. This script normalizes all of that against
+a controlled species-code reference, then returns a tidy dataset plus a QA report
+of every oddity it couldn't neatly handle.
+
+Usage
+-----
+    python clean_field_data.py --field FieldDataSheet.csv \\
+                               --codes SpeciesCodes.xlsx \\
+                               --outdir out/
+
+Defaults = (FieldDataSheet.csv, SpeciesCodes.xlsx, and current dir),
+so `python clean_field_data.py` works when the files sit alongside the script.
+
+Inputs
+------
+1. Field CSV (--field), read as raw strings. Columns are matched by keyword rather
+   than exact label, so header-wording differences are tolerated. All the following
+   must be present or the run aborts with a ValueError naming what's missing:
+       date, observer, land use, x, y, ground treatment,
+       perennial (cover), annual (cover), species, code, stem (count), max height
+   Any extra columns are ignored.
+
+2. Species Codes (--codes), an .xlsx with these sheets:
+       SpeciesCodes    (required)  Code, CommonName, Binomial, Genus, Species
+       NameLookup      (required)  LookupName, Code   -- free-text name -> code
+       FieldStringMap  (optional)  FieldName, ResolvedCode
+                                   -- dataset-specific last-resort fallback
+
+What it does
+------------
+- Renames matched columns to canonical names and drops fully-empty rows.
+- Forward-fills plot metadata (date, observer, land_use, x, y, ground_treatment,
+  perennial/annual cover) down each block, matching the "enter once, leave blank
+  below" convention.
+- Parses M/D or M/D/Y dates to ISO (YYYY-MM-DD). The year is always forced to
+  ASSUMED_YEAR to handle common year typos. Set this before running.
+- Lowercases land_use, normalizes observer spacing ("EP+ DH" -> "EP + DH"), and
+  maps ground-treatment spellings to {nfix, non}. Spellings resolved by assumption
+  (fix / nifix / nifx / nfx -> nfix) are flagged; unrecognized ones are left as-is
+  and flagged.
+- Coerces numeric fields (x, y, cover %, stem_count, max_height), stripping stray
+  characters where it can and blanking truly non-numeric values.
+- Strips trailing punctuation and case-folds the species/code text before lookup,
+  so "Blunt Broom Sedge," matches "blunt broom sedge".
+
+Species resolution
+------------------
+Each row's species is resolved through this fallback chain; code_source records
+which step won:
+    name-is-code   the species text is itself a valid code
+    name-lookup    the species name matches NameLookup
+    entered-code   the entered code is valid as-is
+    typo-fixed     the entered code matches a known typo (see CODE_TYPO_FIX)
+    fieldmap       matched via the optional FieldStringMap sheet
+    unresolved     nothing matched -- left blank and flagged
+When a name resolves but the recorder's own code disagrees, the name wins and the
+conflict is noted in QA.
+
+Outputs (written to --outdir)
+-----------------------------
+    field_data_cleaned.xlsx   sheet "Cleaned" + sheet "QA_Flags"
+    field_data_cleaned.csv    the Cleaned sheet only
+A run summary (row counts, resolution tallies, flag count, duplicate count) prints
+to the console.
+
+Notes
+-----
+- Exact-duplicate rows (identical across every column) are flagged in QA but NOT
+  removed, since a species can legitimately recur within a plot.
+- Nothing is dropped except fully-empty rows; questionable values are preserved
+  and surfaced in QA_Flags for manual review rather than silently discarded.
+- Adjust ASSUMED_YEAR at the top of the file when reusing this for a new season.
+"""
 from __future__ import annotations
 
 import argparse
@@ -7,6 +84,8 @@ from pathlib import Path
 
 import pandas as pd
 
+
+ASSUMED_YEAR = 2025
 
 FFILL_FIELDS = [
     "date", "observer", "land_use", "x", "y",
@@ -18,16 +97,12 @@ NUMERIC_FIELDS = [
     "stem_count", "max_height",
 ]
 
-ASSUMED_YEAR = 2026
-
-# Ground-treatment normalization.
 TREATMENT_MAP = {
     "nfix": "nfix", "n-fix": "nfix", "n fix": "nfix", "fix": "nfix",
     "nifix": "nfix", "nifx": "nfix", "nfx": "nfix",
     "non": "non", "nonfix": "non", "non-fix": "non", "non fix": "non",
 }
 
-# Flagged in QA
 TREATMENT_ASSUMPTIONS = {"fix": "nfix", "nifix": "nfix", "nifx": "nfix", "nfx": "nfix"}
 
 CODE_TYPO_FIX = {
@@ -49,10 +124,7 @@ def norm_key(value) -> str:
 
 
 def to_number(value):
-    """Extract the first numeric value from a cell, else None.
-
-    Returns (number_or_None, was_dirty).
-    """
+    """Extract the first numeric value from a cell, else None."""
     if pd.isna(value):
         return None, False
     raw = str(value).strip()
@@ -219,23 +291,23 @@ def clean(field_path: Path, codes_path: Path, outdir: Path):
     raw = pd.read_csv(field_path, dtype=str)
     colmap = match_columns(raw)
 
-    # Rename to canonical names and keep only the columns we understand.
+    # Rename to canonical names and keep only the columns we understand
     df = raw[[colmap[k] for k in colmap]].copy()
     df.columns = list(colmap.keys())
 
-    # Trim text; treat pure-empty rows as droppable.
+    # Trim text; treat pure-empty rows as droppable
     for c in df.columns:
         df[c] = df[c].map(norm_text)
     df = df[~(df == "").all(axis=1)].reset_index(drop=True)
 
     flags = []  # (row, field, issue) tuples for the QA report
 
-    # Forward-fill plot metadata down each block.
+    # Forward-fill plot metadata down each block
     for c in FFILL_FIELDS:
         df[c] = df[c].replace("", pd.NA).ffill()
     df = df.fillna("")
 
-    # Date -> ISO.
+    # Date -> ISO
     iso_dates = []
     for i, orig in enumerate(df["date"]):
         ts, status = parse_date(orig)
@@ -247,13 +319,13 @@ def clean(field_path: Path, codes_path: Path, outdir: Path):
         iso_dates.append(ts.strftime("%Y-%m-%d") if ts is not None else "")
     df["date"] = iso_dates
 
-    # Land use -> lowercase token.
+    # Land use -> lowercase token
     df["land_use"] = df["land_use"].str.lower()
 
-    # Observer spacing.
+    # Observer spacing
     df["observer"] = df["observer"].map(normalize_observer)
 
-    # Ground treatment.
+    # Ground treatment
     def fix_treatment(i, v):
         key = norm_key(v)
         if key == "":
@@ -268,7 +340,7 @@ def clean(field_path: Path, codes_path: Path, outdir: Path):
         return v  # leave as-is for review
     df["ground_treatment"] = [fix_treatment(i, v) for i, v in enumerate(df["ground_treatment"])]
 
-    # Numeric coercion.
+    # Numeric coercion
     for c in NUMERIC_FIELDS:
         cleaned_vals = []
         for i, v in enumerate(df[c]):
@@ -281,8 +353,7 @@ def clean(field_path: Path, codes_path: Path, outdir: Path):
         df[c] = cleaned_vals
 
     # Raw string columns: strip trailing punctuation, then case-fold in place.
-    # Done before resolution so cleaned names match the lookup (e.g.
-    # 'Blunt Broom Sedge,' -> 'blunt broom sedge').
+    # (e.g. 'Blunt Broom Sedge,' -> 'blunt broom sedge').
     for col in ("species", "code"):
         for i, v in enumerate(df[col]):
             stripped = strip_trailing_punct(v)
@@ -290,7 +361,7 @@ def clean(field_path: Path, codes_path: Path, outdir: Path):
                 flags.append((i, col, f"stripped trailing punctuation: '{v}' -> '{stripped}'"))
             df.at[i, col] = stripped.lower()
 
-    # Species resolution.
+    # Species resolution
     final_code, common, binom, genus, epithet, source = [], [], [], [], [], []
     for i, r in df.iterrows():
         code, src, note = resolve_species(
@@ -316,7 +387,7 @@ def clean(field_path: Path, codes_path: Path, outdir: Path):
     df["genus"] = genus
     df["species_epithet"] = epithet
 
-    # Final column order.
+    # Final column order
     ordered = [
         "date", "observer", "land_use", "x", "y", "ground_treatment",
         "pct_perennial_cover", "pct_annual_cover",
@@ -326,8 +397,7 @@ def clean(field_path: Path, codes_path: Path, outdir: Path):
     ]
     cleaned = df[ordered].rename(columns={"species": "species_raw"})
 
-    # Flag exact-duplicate rows (identical across every column). These are not
-    # removed -- a species can legitimately recur in a plot -- only surfaced.
+    # Flag exact-duplicate rows. Flagged in QA
     from collections import defaultdict as _dd
     row_key = cleaned.fillna("\x00").astype(str).agg("\x1f".join, axis=1)
     groups = _dd(list)
@@ -342,10 +412,10 @@ def clean(field_path: Path, codes_path: Path, outdir: Path):
                               f"exact duplicate: identical to row(s) "
                               f"{[m for m in members if m != pos]}"))
 
-    # Build QA frame.
+    # Build QA frame
     qa = pd.DataFrame(flags, columns=["row_index", "field", "issue"])
     if not qa.empty:
-        # attach a little context to each flagged row
+        # attach context to each flagged row
         qa["date"] = qa["row_index"].map(cleaned["date"])
         qa["plot_xy"] = qa["row_index"].map(
             lambda i: f"{cleaned.at[i, 'x']},{cleaned.at[i, 'y']}"
@@ -353,7 +423,7 @@ def clean(field_path: Path, codes_path: Path, outdir: Path):
         qa["species_raw"] = qa["row_index"].map(cleaned["species_raw"])
         qa = qa[["row_index", "date", "plot_xy", "species_raw", "field", "issue"]]
 
-    # Write outputs.
+    # Write outputs
     outdir.mkdir(parents=True, exist_ok=True)
     xlsx_out = outdir / "field_data_cleaned.xlsx"
     csv_out = outdir / "field_data_cleaned.csv"
@@ -364,7 +434,7 @@ def clean(field_path: Path, codes_path: Path, outdir: Path):
          ).to_excel(writer, sheet_name="QA_Flags", index=False)
     cleaned.to_csv(csv_out, index=False)
 
-    # Console summary.
+    # Console summary
     print(f"Rows in  : {len(raw)}")
     print(f"Rows out : {len(cleaned)}  (empty rows dropped)")
     print(f"Resolved species : {(cleaned['code_final'] != '').sum()} / {len(cleaned)}")
