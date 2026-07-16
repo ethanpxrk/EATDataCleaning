@@ -85,7 +85,7 @@ from pathlib import Path
 import pandas as pd
 
 
-ASSUMED_YEAR = 2025
+ASSUMED_YEAR = 2026
 
 FFILL_FIELDS = [
     "date", "observer", "land_use", "x", "y",
