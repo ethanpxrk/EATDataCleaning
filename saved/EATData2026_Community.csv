@@ -1,0 +1,3502 @@
+Date,Observer,LandUse,Subplot,ID,x,y,Species,Stems,Max Height (cm)
+6/29/2026,AL + UGRAD,C,"0,0","C0,0",0,0,Daikon Radish,120,8
+6/29/2026,AL + UGRAD,C,"0,0","C0,0",0,0,Bedstraw,10,23
+6/29/2026,AL + UGRAD,C,"0,0","C0,0",0,0,Cinnamon Fern,10,23
+6/29/2026,AL + UGRAD,C,"0,0","C0,0",0,0,Wrinkleleaf Goldenrod,1,10
+6/29/2026,AL + UGRAD,C,"0,0","C0,0",0,0,Oregano,1,16
+6/29/2026,AL + UGRAD,C,"0,0","C0,0",0,0,Creeping Bent,10,3
+6/29/2026,AL + UGRAD,C,"0,0","C0,0",0,0,Orange Hawkweed,10,8
+6/29/2026,AL + UGRAD,C,"0,0","C0,0",0,0,Sheep's Sorrel,5,9
+6/29/2026,AL + UGRAD,C,"0,1","C0,1",0,1,Oregano,50,4
+6/29/2026,AL + UGRAD,C,"0,1","C0,1",0,1,Daikon Radish,60,7
+6/29/2026,AL + UGRAD,C,"0,1","C0,1",0,1,Sensitive Fern,8,35
+6/29/2026,AL + UGRAD,C,"0,1","C0,1",0,1,Sheep's Sorrel,5,9
+6/29/2026,AL + UGRAD,C,"0,1","C0,1",0,1,Blunt Broom Sedge,3,62
+6/29/2026,AL + UGRAD,C,"0,1","C0,1",0,1,Bedstraw,10,15
+6/29/2026,AL + UGRAD,C,"0,1","C0,1",0,1,Creeping Bent,7,39
+6/29/2026,EP + DH,C,"0,2","C0,2",0,2,Oregano,3,39
+6/29/2026,EP + DH,C,"0,2","C0,2",0,2,Daikon Radish,80,9
+6/29/2026,EP + DH,C,"0,2","C0,2",0,2,Wrinkleleaf Goldenrod,11,58
+6/29/2026,EP + DH,C,"0,2","C0,2",0,2,Sensitive Fern,4,30
+6/29/2026,EP + DH,C,"0,2","C0,2",0,2,Purple Vetch,1,10
+6/29/2026,EP + DH,C,"0,2","C0,2",0,2,Bedstraw,6,65
+6/29/2026,CR + NH,C,"0,3","C0,3",0,3,Daikon Radish,12,7
+6/29/2026,CR + NH,C,"0,3","C0,3",0,3,Purple Loosestrife,3,72
+6/29/2026,CR + NH,C,"0,3","C0,3",0,3,Wrinkleleaf Goldenrod,5,75
+6/29/2026,CR + NH,C,"0,3","C0,3",0,3,Sensitive Fern,12,58
+6/29/2026,CR + NH,C,"0,3","C0,3",0,3,Bedstraw,14,46
+6/29/2026,CR + NH,C,"0,3","C0,3",0,3,Creeping Bent,4,12
+6/29/2026,CR + NH,C,"0,3","C0,3",0,3,Common Vetch,1,8
+6/29/2026,NH + OS,C,"0,4","C0,4",0,4,Daikon Radish,12,6
+6/29/2026,NH + OS,C,"0,4","C0,4",0,4,Purple Loosestrife,1,70
+6/29/2026,NH + OS,C,"0,4","C0,4",0,4,Bedstraw,4,25
+6/29/2026,NH + OS,C,"0,4","C0,4",0,4,Sensitive Fern,1,8
+6/29/2026,NH + OS,C,"0,4","C0,4",0,4,Blunt Broom Sedge,120,26
+6/29/2026,NH + OS,C,"0,4","C0,4",0,4,Path Rush,6,34
+6/29/2026,NH + OS,C,"0,4","C0,4",0,4,Yellow Wood-sorrel,10,7
+6/29/2026,EP + DH,C,"0,5","C0,5",0,5,Sensitive Fern,4,30
+6/29/2026,EP + DH,C,"0,5","C0,5",0,5,Wrinkleleaf Goldenrod,15,110
+6/29/2026,EP + DH,C,"0,5","C0,5",0,5,Daikon Radish,20,10
+6/29/2026,EP + DH,C,"0,6","C0,6",0,6,Tall Goldenrod,6,80
+6/29/2026,EP + DH,C,"0,6","C0,6",0,6,Daikon Radish,6,15
+6/29/2026,EP + DH,C,"0,6","C0,6",0,6,Bedstraw,2,20
+6/29/2026,EP + DH,C,"0,6","C0,6",0,6,Sensitive Fern,1,25
+6/29/2026,EP + DH,C,"0,7","C0,7",0,7,Tall Goldenrod,6,80
+6/29/2026,EP + DH,C,"0,7","C0,7",0,7,Sensitive Fern,3,8
+6/29/2026,EP + DH,C,"0,7","C0,7",0,7,Daikon Radish,6,9
+6/29/2026,EP + DH,C,"0,7","C0,7",0,7,Bedstraw,2,20
+6/29/2026,EP + DH,C,"0,7","C0,7",0,7,Sedge (wide),1,20
+6/29/2026,EP + DH,C,"0,8","C0,8",0,8,Daikon Radish,30,5
+6/29/2026,EP + DH,C,"0,8","C0,8",0,8,Tall Goldenrod,3,60
+6/29/2026,EP + DH,C,"0,8","C0,8",0,8,Bedstraw,4,28
+6/29/2026,EP + DH,C,"0,8","C0,8",0,8,Sensitive Fern,8,10
+6/29/2026,EP + DH,C,"0,8","C0,8",0,8,Sedge (wide),1,20
+6/29/2026,EP + DH,C,"0,9","C0,9",0,9,Staghorn Sumac,3,45
+6/29/2026,EP + DH,C,"0,9","C0,9",0,9,Bedstraw,20,22
+6/29/2026,EP + DH,C,"0,9","C0,9",0,9,Sensitive Fern,2,13
+6/29/2026,EP + DH,C,"0,9","C0,9",0,9,Daikon Radish,15,5
+6/29/2026,NH + OS,C,"0,10","C0,10",0,10,Daikon Radish,23,7
+6/29/2026,NH + OS,C,"0,10","C0,10",0,10,Purple Vetch,1,3
+6/29/2026,NH + OS,C,"0,10","C0,10",0,10,Bedstraw,19,30
+6/29/2026,NH + OS,C,"0,10","C0,10",0,10,Sensitive Fern,4,26
+6/29/2026,NH + OS,C,"0,10","C0,10",0,10,Tall Goldenrod,1,58
+6/29/2026,NH + OS,C,"0,11","C0,11",0,11,Oregano,1,10
+6/29/2026,NH + OS,C,"0,11","C0,11",0,11,Bedstraw,7,20
+6/29/2026,NH + OS,C,"0,11","C0,11",0,11,Daikon Radish,5,3
+6/29/2026,NH + OS,C,"0,11","C0,11",0,11,Creeping Bent,23,48
+6/29/2026,NH + OS,C,"0,11","C0,11",0,11,Ticklegrass,157,62
+6/29/2026,NH + OS,C,"0,12","C0,12",0,12,Daikon Radish,20,9
+6/29/2026,NH + OS,C,"0,12","C0,12",0,12,Bedstraw,7,28
+6/29/2026,NH + OS,C,"0,12","C0,12",0,12,Sedge (wide),30,20
+6/29/2026,NH + OS,C,"0,12","C0,12",0,12,Quackgrass,1,20
+6/29/2026,NH + OS,C,"0,12","C0,12",0,12,Bedstraw,1,75
+6/29/2026,NH + OS,C,"0,13","C0,13",0,13,Daikon Radish,46,6
+6/29/2026,NH + OS,C,"0,13","C0,13",0,13,Yellow Wood-sorrel,1,7
+6/29/2026,NH + OS,C,"0,13","C0,13",0,13,Bedstraw,3,16
+6/29/2026,NH + OS,C,"0,13","C0,13",0,13,Creeping Bent,50,33
+6/29/2026,NH + OS,C,"0,13","C0,13",0,13,Purple Vetch,3,36
+6/29/2026,NH + OS,C,"0,14","C0,14",0,14,Oregano,5,37
+6/29/2026,NH + OS,C,"0,14","C0,14",0,14,Daikon Radish,24,8
+6/29/2026,NH + OS,C,"0,14","C0,14",0,14,Bedstraw,8,12
+6/29/2026,NH + OS,C,"0,14","C0,14",0,14,Quackgrass,1,30
+6/29/2026,NH + OS,C,"0,14","C0,14",0,14,Sedge (wide),50,22
+6/29/2026,NH + OS,C,"0,14","C0,14",0,14,Marsh Horsetail,25,15
+6/29/2026,NH + OS,C,"0,15","C0,15",0,15,Daikon Radish,32,6
+6/29/2026,NH + OS,C,"0,15","C0,15",0,15,Bedstraw,20,20
+6/29/2026,NH + OS,C,"0,15","C0,15",0,15,Ticklegrass,150,25
+6/29/2026,NH + OS,C,"1,0","C1,0",1,0,Oregano,10,22
+6/29/2026,NH + OS,C,"1,0","C1,0",1,0,Daikon Radish,30,6
+6/29/2026,NH + OS,C,"1,0","C1,0",1,0,Bedstraw,13,20
+6/29/2026,NH + OS,C,"1,0","C1,0",1,0,Sensitive Fern,3,32
+6/29/2026,NH + OS,C,"1,0","C1,0",1,0,Wrinkleleaf Goldenrod,3,40
+6/29/2026,NH + OS,C,"1,0","C1,0",1,0,Creeping Bent,15,20
+6/29/2026,NH + OS,C,"1,0","C1,0",1,0,Blunt Broom Sedge,10,15
+6/29/2026,NH + OS,C,"1,0","C1,0",1,0,Sheep's Sorrel,1,10
+6/29/2026,NH + OS,C,"1,0","C1,0",1,0,Northern Lady Fern,1,24
+6/30/2026,UGRAD,C,"1,1","C1,1",1,1,Daikon Radish,19,5
+6/30/2026,UGRAD,C,"1,1","C1,1",1,1,Tall Goldenrod,2,94
+6/30/2026,UGRAD,C,"1,1","C1,1",1,1,Wrinkleleaf Goldenrod,3,61
+6/30/2026,UGRAD,C,"1,1","C1,1",1,1,Purple Loosestrife,5,52
+6/30/2026,UGRAD,C,"1,1","C1,1",1,1,Sensitive Fern,3,56
+6/30/2026,UGRAD,C,"1,1","C1,1",1,1,Bedstraw,3,31
+6/30/2026,UGRAD,C,"1,2","C1,2",1,2,Daikon Radish,28,12
+6/30/2026,UGRAD,C,"1,2","C1,2",1,2,Tall Goldenrod,7,104
+6/30/2026,UGRAD,C,"1,2","C1,2",1,2,Purple Loosestrife,2,43
+6/30/2026,UGRAD,C,"1,2","C1,2",1,2,Bedstraw,1,7
+6/30/2026,UGRAD,C,"1,2","C1,2",1,2,Sensitive Fern,5,23
+6/30/2026,UGRAD,C,"1,2","C1,2",1,2,Blunt Broom Sedge,8,20
+6/30/2026,UGRAD,C,"1,2","C1,2",1,2,Oval Sedge,1,4
+6/30/2026,UGRAD,C,"1,3","C1,3",1,3,Strawberry,1,6
+6/30/2026,UGRAD,C,"1,3","C1,3",1,3,Daikon Radish,41,11
+6/30/2026,UGRAD,C,"1,3","C1,3",1,3,Tall Goldenrod,3,51
+6/30/2026,UGRAD,C,"1,3","C1,3",1,3,Wrinkleleaf Goldenrod,2,55
+6/30/2026,UGRAD,C,"1,3","C1,3",1,3,Purple Loosestrife,2,51
+6/30/2026,UGRAD,C,"1,3","C1,3",1,3,Sensitive Fern,4,62
+6/30/2026,UGRAD,C,"1,3","C1,3",1,3,Bedstraw,13,35
+6/30/2026,UGRAD,C,"1,3","C1,3",1,3,Purple Vetch,1,40
+6/30/2026,UGRAD,C,"1,3","C1,3",1,3,Sedge (wide),1,32
+6/30/2026,UGRAD,C,"1,4","C1,4",1,4,Daikon Radish,1,1
+6/30/2026,UGRAD,C,"1,4","C1,4",1,4,Tall Goldenrod,13,144
+6/30/2026,UGRAD,C,"1,4","C1,4",1,4,Sensitive Fern,16,43
+6/30/2026,UGRAD,C,"1,4","C1,4",1,4,Strawberry,1,17
+6/30/2026,UGRAD,C,"1,4","C1,4",1,4,Bedstraw,2,16
+6/30/2026,UGRAD,C,"1,5","C1,5",1,5,Daikon Radish,29,10
+6/30/2026,UGRAD,C,"1,5","C1,5",1,5,Sensitive Fern,16,43
+6/30/2026,UGRAD,C,"1,5","C1,5",1,5,Bedstraw,6,20
+6/30/2026,UGRAD,C,"1,5","C1,5",1,5,Wrinkleleaf Goldenrod,19,74
+6/30/2026,UGRAD,C,"1,5","C1,5",1,5,Tall Goldenrod,1,82
+6/30/2026,UGRAD,C,"1,5","C1,5",1,5,Quackgrass,2,21
+6/30/2026,UGRAD,C,"1,6","C1,6",1,6,Daikon Radish,12,9
+6/30/2026,UGRAD,C,"1,6","C1,6",1,6,Tall Goldenrod,2,121
+6/30/2026,UGRAD,C,"1,6","C1,6",1,6,Wrinkleleaf Goldenrod,5,58
+6/30/2026,UGRAD,C,"1,6","C1,6",1,6,Sensitive Fern,6,51
+6/30/2026,UGRAD,C,"1,6","C1,6",1,6,Bedstraw,1,11
+6/30/2026,UGRAD,C,"1,6","C1,6",1,6,Black Raspberry,1,10
+6/30/2026,UGRAD,C,"1,6","C1,6",1,6,Purple Vetch,6,29
+6/30/2026,UGRAD,C,"1,6","C1,6",1,6,Quackgrass,5,15
+6/30/2026,UGRAD,C,"1,7","C1,7",1,7,Daikon Radish,4,9
+6/30/2026,UGRAD,C,"1,7","C1,7",1,7,Path Rush,40,46
+6/30/2026,UGRAD,C,"1,7","C1,7",1,7,Bedstraw,5,28
+6/30/2026,UGRAD,C,"1,7","C1,7",1,7,Purple Vetch,2,91
+6/30/2026,UGRAD,C,"1,7","C1,7",1,7,Tall Goldenrod,11,125
+6/30/2026,UGRAD,C,"1,7","C1,7",1,7,Sensitive Fern,4,23
+6/30/2026,UGRAD,C,"1,7","C1,7",1,7,Quackgrass,9,37
+6/30/2026,NH + DH,C,"1,8","C1,8",1,8,Daikon Radish,20,6
+7/1/2026,DH + NH,C,"1,8","C1,8",1,8,Black Raspberry,2,45
+7/1/2026,DH + NH,C,"1,8","C1,8",1,8,Sensitive Fern,9,64
+7/1/2026,DH + NH,C,"1,8","C1,8",1,8,Horsetail,4,19
+7/1/2026,DH + NH,C,"1,8","C1,8",1,8,Tall Goldenrod,1,109
+7/1/2026,DH + NH,C,"1,8","C1,8",1,8,Quackgrass,1,30
+7/1/2026,DH + NH,C,"1,9","C1,9",1,9,Daikon Radish,18,9
+7/1/2026,DH + NH,C,"1,9","C1,9",1,9,Oregano,2,14
+7/1/2026,DH + NH,C,"1,9","C1,9",1,9,American Pokeweed,1,167
+7/1/2026,DH + NH,C,"1,9","C1,9",1,9,Bedstraw,12,10
+7/1/2026,DH + NH,C,"1,9","C1,9",1,9,Sensitive Fern,8,52
+7/1/2026,DH + NH,C,"1,10","C1,10",1,10,Oregano,12,48
+7/1/2026,DH + NH,C,"1,10","C1,10",1,10,Chive,15,33
+7/1/2026,DH + NH,C,"1,10","C1,10",1,10,Daikon Radish,10,5
+7/1/2026,DH + NH,C,"1,10","C1,10",1,10,Tall Goldenrod,1,91
+7/1/2026,DH + NH,C,"1,10","C1,10",1,10,Sensitive Fern,2,39
+7/1/2026,DH + NH,C,"1,10","C1,10",1,10,Bedstraw,16,41
+7/1/2026,DH + NH,C,"1,10","C1,10",1,10,Quackgrass,2,33
+7/1/2026,DH + NH,C,"1,11","C1,11",1,11,Daikon Radish,7,5
+7/1/2026,DH + NH,C,"1,11","C1,11",1,11,Purple Vetch,2,36
+7/1/2026,DH + NH,C,"1,11","C1,11",1,11,Tower Mustard,1,121
+7/1/2026,DH + NH,C,"1,11","C1,11",1,11,Sensitive Fern,7,56
+7/1/2026,DH + NH,C,"1,11","C1,11",1,11,Quackgrass,30,59
+7/1/2026,DH + NH,C,"1,11","C1,11",1,11,Creeping Bent,10,51
+7/1/2026,DH + NH,C,"1,11","C1,11",1,11,Blunt Broom Sedge,5,25
+7/1/2026,DH + NH,C,"1,11","C1,11",1,11,Horsetail,10,14
+7/1/2026,NH + CR + EP,C,"1,12","C1,12",1,12,Oregano,1,16
+7/1/2026,NH + CR + EP,C,"1,12","C1,12",1,12,Daikon Radish,12,6
+7/1/2026,NH + CR + EP,C,"1,12","C1,12",1,12,Tall Goldenrod,3,85
+7/1/2026,NH + CR + EP,C,"1,12","C1,12",1,12,Bedstraw,20,47
+7/1/2026,NH + CR + EP,C,"1,12","C1,12",1,12,Quackgrass,40,76
+7/1/2026,NH + CR + EP,C,"1,12","C1,12",1,12,Purple Vetch,1,30
+7/1/2026,NH + CR + EP,C,"1,13","C1,13",1,13,Daikon Radish,40,12
+7/1/2026,NH + CR + EP,C,"1,13","C1,13",1,13,Quackgrass,45,87
+7/1/2026,NH + CR + EP,C,"1,13","C1,13",1,13,Bedstraw,1,28
+7/1/2026,NH + CR + EP,C,"1,13","C1,13",1,13,Bedstraw,3,45
+7/1/2026,NH + CR + EP,C,"1,13","C1,13",1,13,Horsetail,1,49
+7/1/2026,NH + CR + EP,C,"1,14","C1,14",1,14,Daikon Radish,12,7
+7/1/2026,NH + CR + EP,C,"1,14","C1,14",1,14,Bedstraw,9,36
+7/1/2026,NH + CR + EP,C,"1,14","C1,14",1,14,Purple Vetch,1,27
+7/1/2026,NH + CR + EP,C,"1,14","C1,14",1,14,Ticklegrass,10,47
+7/1/2026,NH + CR + EP,C,"1,14","C1,14",1,14,Horsetail,1,12
+7/1/2026,NH + CR + EP,C,"1,14","C1,14",1,14,Quackgrass,30,55
+7/1/2026,NH + CR + EP,C,"1,15","C1,15",1,15,Horsetail,1,41
+7/1/2026,NH + CR + EP,C,"1,15","C1,15",1,15,Oregano,15,23
+7/1/2026,NH + CR + EP,C,"1,15","C1,15",1,15,Milkweed,1,31
+7/1/2026,NH + CR + EP,C,"1,15","C1,15",1,15,Bedstraw,15,25
+7/1/2026,NH + CR + EP,C,"1,15","C1,15",1,15,Daikon Radish,25,5
+7/1/2026,NH + CR + EP,C,"1,15","C1,15",1,15,Horsetail,3,17
+7/1/2026,NH + CR + EP,C,"1,15","C1,15",1,15,Ticklegrass,10,27
+7/1/2026,NH + CR + EP,C,"1,15","C1,15",1,15,Quackgrass,5,43
+7/1/2026,UGRAD,C,"2,0","C2,0",2,0,Daikon Radish,28,11
+7/1/2026,UGRAD,C,"2,0","C2,0",2,0,Sensitive Fern,1,17
+7/1/2026,UGRAD,C,"2,0","C2,0",2,0,Quackgrass,1,23
+7/1/2026,UGRAD,C,"2,0","C2,0",2,0,Wrinkleleaf Goldenrod,1,5
+7/1/2026,UGRAD,C,"2,1","C2,1",2,1,Daikon Radish,10,18
+7/1/2026,UGRAD,C,"2,1","C2,1",2,1,Tall Goldenrod,3,37
+7/1/2026,UGRAD,C,"2,1","C2,1",2,1,Sensitive Fern,3,45
+7/1/2026,UGRAD,C,"2,1","C2,1",2,1,Blunt Broom Sedge,4,43
+7/1/2026,UGRAD,C,"2,1","C2,1",2,1,Ticklegrass,20,22
+7/1/2026,UGRAD,C,"2,2","C2,2",2,2,Daikon Radish,15,13
+7/1/2026,UGRAD,C,"2,2","C2,2",2,2,Blunt Broom Sedge,9,55
+7/1/2026,UGRAD,C,"2,2","C2,2",2,2,Sensitive Fern,1,3
+7/1/2026,UGRAD,C,"2,3","C2,3",2,3,Daikon Radish,12,8
+7/1/2026,UGRAD,C,"2,3","C2,3",2,3,Purple Vetch,2,13
+7/1/2026,UGRAD,C,"2,3","C2,3",2,3,Purple Loosestrife,8,110
+7/1/2026,UGRAD,C,"2,3","C2,3",2,3,Tall Goldenrod,4,129
+7/1/2026,UGRAD,C,"2,3","C2,3",2,3,Sensitive Fern,2,13
+7/1/2026,UGRAD,C,"2,3","C2,3",2,3,Wrinkleleaf Goldenrod,5,30
+7/1/2026,UGRAD,C,"2,3","C2,3",2,3,Ticklegrass,14,21
+7/1/2026,UGRAD,C,"2,3","C2,3",2,3,Path Rush,10,57
+7/1/2026,UGRAD,C,"2,4","C2,4",2,4,Daikon Radish,20,9
+7/1/2026,UGRAD,C,"2,4","C2,4",2,4,Purple Loosestrife,6,92
+7/1/2026,UGRAD,C,"2,4","C2,4",2,4,Wrinkleleaf Goldenrod,9,108
+7/1/2026,UGRAD,C,"2,4","C2,4",2,4,Bedstraw,3,8
+7/1/2026,UGRAD,C,"2,5","C2,5",2,5,Daikon Radish,5,6
+7/1/2026,UGRAD,C,"2,5","C2,5",2,5,Wrinkleleaf Goldenrod,4,78
+7/1/2026,UGRAD,C,"2,5","C2,5",2,5,Purple Loosestrife,2,58
+7/1/2026,UGRAD,C,"2,5","C2,5",2,5,Tall Goldenrod,2,118
+7/1/2026,UGRAD,C,"2,5","C2,5",2,5,Quackgrass,6,92
+7/1/2026,UGRAD,C,"2,5","C2,5",2,5,Sensitive Fern,3,7
+7/1/2026,UGRAD,C,"2,5","C2,5",2,5,Bedstraw,10,52
+7/1/2026,UGRAD,C,"2,6","C2,6",2,6,Oregano,,36
+7/1/2026,UGRAD,C,"2,6","C2,6",2,6,Daikon Radish,20,24
+7/1/2026,UGRAD,C,"2,6","C2,6",2,6,Purple Vetch,1,24
+7/1/2026,UGRAD,C,"2,6","C2,6",2,6,Tall Goldenrod,3,136
+7/1/2026,UGRAD,C,"2,6","C2,6",2,6,Sensitive Fern,6,7
+7/1/2026,UGRAD,C,"2,7","C2,7",2,7,Daikon Radish,,5
+7/1/2026,UGRAD,C,"2,7","C2,7",2,7,Tall Goldenrod,4,137
+7/1/2026,UGRAD,C,"2,7","C2,7",2,7,Sensitive Fern,7,87
+7/1/2026,UGRAD,C,"2,7","C2,7",2,7,Blunt Broom Sedge,10,46
+7/1/2026,UGRAD,C,"2,7","C2,7",2,7,Bedstraw,1,4
+7/1/2026,UGRAD,C,"2,7","C2,7",2,7,Wrinkleleaf Goldenrod,1,7
+7/1/2026,NH + CR + EP,C,"2,8","C2,8",2,8,Daikon Radish,14,10
+7/1/2026,UGRAD,C,"2,8","C2,8",2,8,Tall Goldenrod,4,122
+7/1/2026,UGRAD,C,"2,8","C2,8",2,8,Sensitive Fern,7,71
+7/1/2026,UGRAD,C,"2,8","C2,8",2,8,Orange Hawkweed,3,2
+7/1/2026,UGRAD,C,"2,8","C2,8",2,8,Blunt Broom Sedge,7,104
+7/1/2026,NH + CR + EP,C,"2,9","C2,9",2,9,Daikon Radish,3,5
+7/1/2026,NH + CR + EP,C,"2,9","C2,9",2,9,Tall Goldenrod,5,127
+7/1/2026,NH + CR + EP,C,"2,9","C2,9",2,9,Bedstraw,1,6
+7/1/2026,NH + CR + EP,C,"2,9","C2,9",2,9,Oregano,2,9
+7/1/2026,NH + CR + EP,C,"2,10","C2,10",2,10,Daikon Radish,5,9
+7/1/2026,NH + CR + EP,C,"2,10","C2,10",2,10,Tall Goldenrod,3,116
+7/1/2026,NH + CR + EP,C,"2,10","C2,10",2,10,Quackgrass,8,87
+7/1/2026,NH + CR + EP,C,"2,10","C2,10",2,10,Purple Vetch,2,12
+7/1/2026,NH + CR + EP,C,"2,10","C2,10",2,10,Sensitive Fern,1,18
+7/1/2026,NH + CR + EP,C,"2,11","C2,11",2,11,Daikon Radish,14,8
+7/1/2026,NH + CR + EP,C,"2,11","C2,11",2,11,Tall Goldenrod,3,119
+7/1/2026,NH + CR + EP,C,"2,11","C2,11",2,11,Giant Goldenrod,2,101
+7/1/2026,NH + CR + EP,C,"2,11","C2,11",2,11,Bedstraw,5,23
+7/1/2026,NH + CR + EP,C,"2,11","C2,11",2,11,Purple Vetch,1,12
+7/1/2026,NH + CR + EP,C,"2,11","C2,11",2,11,Ticklegrass,20,43
+7/1/2026,NH + CR + EP,C,"2,11","C2,11",2,11,Quackgrass,10,66
+7/1/2026,NH + CR + EP,C,"2,11","C2,11",2,11,Lesser Stitchwort,1,18
+7/1/2026,NH + CR + EP,C,"2,12","C2,12",2,12,Daikon Radish,13,11
+7/1/2026,NH + CR + EP,C,"2,12","C2,12",2,12,Tall Goldenrod,3,123
+7/1/2026,NH + CR + EP,C,"2,12","C2,12",2,12,Lesser Stitchwort,1,33
+7/1/2026,NH + CR + EP,C,"2,12","C2,12",2,12,Quackgrass,6,32
+7/1/2026,NH + CR + EP,C,"2,13","C2,13",2,13,Daikon Radish,22,9
+7/1/2026,NH + CR + EP,C,"2,13","C2,13",2,13,Tall Goldenrod,3,102
+7/1/2026,NH + CR + EP,C,"2,13","C2,13",2,13,Bedstraw,2,6
+7/1/2026,NH + CR + EP,C,"2,13","C2,13",2,13,Quackgrass,15,69
+7/1/2026,NH + CR + EP,C,"2,13","C2,13",2,13,Purple Vetch,1,9
+7/1/2026,NH + CR + EP,C,"2,13","C2,13",2,13,Ticklegrass,37,54
+7/1/2026,NH + CR + EP,C,"2,14","C2,14",2,14,Daikon Radish,20,8
+7/1/2026,NH + CR + EP,C,"2,14","C2,14",2,14,Quackgrass,10,22
+7/1/2026,NH + CR + EP,C,"2,14","C2,14",2,14,Bedstraw,1,32
+7/1/2026,NH + CR + EP,C,"2,14","C2,14",2,14,Ticklegrass,10,30
+7/1/2026,NH + CR + EP,C,"2,14","C2,14",2,14,Staghorn Sumac,1,21
+7/1/2026,NH + CR + EP,C,"2,15","C2,15",2,15,Oregano,33,33
+7/1/2026,NH + CR + EP,C,"2,15","C2,15",2,15,Daikon Radish,10,10
+7/1/2026,NH + CR + EP,C,"2,15","C2,15",2,15,Bedstraw,10,48
+7/1/2026,NH + CR + EP,C,"2,15","C2,15",2,15,Ticklegrass,40,42
+7/1/2026,NH + CR + EP,C,"2,15","C2,15",2,15,Quackgrass,4,49
+7/1/2026,UGRAD,C,"3,0","C3,0",3,0,Daikon Radish,26,13
+7/1/2026,UGRAD,C,"3,0","C3,0",3,0,American Fox Sedge,100,65
+7/1/2026,UGRAD,C,"3,0","C3,0",3,0,Sensitive Fern,1,47
+7/1/2026,UGRAD,C,"3,0","C3,0",3,0,Sheep's Sorrel,1,5
+7/1/2026,UGRAD,C,"3,1","C3,1",3,1,Daikon Radish,30,6
+7/1/2026,UGRAD,C,"3,1","C3,1",3,1,Ticklegrass,50,36
+7/1/2026,UGRAD,C,"3,1","C3,1",3,1,Bedstraw,20,20
+7/1/2026,UGRAD,C,"3,1","C3,1",3,1,Sensitive Fern,1,48
+7/1/2026,UGRAD,C,"3,1","C3,1",3,1,Giant Goldenrod,1,39
+7/1/2026,UGRAD,C,"3,1","C3,1",3,1,Quackgrass,4,44
+7/1/2026,UGRAD,C,"3,2","C3,2",3,2,Daikon Radish,9,6
+7/1/2026,UGRAD,C,"3,2","C3,2",3,2,Sensitive Fern,5,71
+7/1/2026,UGRAD,C,"3,2","C3,2",3,2,Giant Goldenrod,10,82
+7/1/2026,UGRAD,C,"3,2","C3,2",3,2,Quackgrass,9,40
+7/1/2026,UGRAD,C,"3,3","C3,3",3,3,Daikon Radish,12,4
+7/1/2026,UGRAD,C,"3,3","C3,3",3,3,Sensitive Fern,20,62
+7/1/2026,UGRAD,C,"3,3","C3,3",3,3,Giant Goldenrod,4,52
+7/1/2026,UGRAD,C,"3,3","C3,3",3,3,Bedstraw,4,30
+7/1/2026,UGRAD,C,"3,4","C3,4",3,4,Daikon Radish,7,13
+7/1/2026,UGRAD,C,"3,4","C3,4",3,4,Sensitive Fern,3,9
+7/1/2026,UGRAD,C,"3,4","C3,4",3,4,Tall Goldenrod,8,93
+7/1/2026,UGRAD,C,"3,4","C3,4",3,4,Purple Loosestrife,5,2
+7/1/2026,UGRAD,C,"3,5","C3,5",3,5,Daikon Radish,12,8
+7/1/2026,UGRAD,C,"3,5","C3,5",3,5,Sensitive Fern,9,28
+7/1/2026,UGRAD,C,"3,5","C3,5",3,5,Purple Loosestrife,1,16
+7/1/2026,UGRAD,C,"3,5","C3,5",3,5,Tall Goldenrod,9,120
+7/1/2026,UGRAD,C,"3,6","C3,6",3,6,Daikon Radish,12,9
+7/1/2026,UGRAD,C,"3,6","C3,6",3,6,Purple Loosestrife,9,95
+7/1/2026,UGRAD,C,"3,6","C3,6",3,6,Bedstraw,11,23
+7/1/2026,UGRAD,C,"3,6","C3,6",3,6,Quackgrass,20,59
+7/1/2026,UGRAD,C,"3,6","C3,6",3,6,Sensitive Fern,2,46
+7/1/2026,UGRAD,C,"3,7","C3,7",3,7,Oregano,6,21
+7/1/2026,UGRAD,C,"3,7","C3,7",3,7,Tall Goldenrod,8,14
+7/1/2026,UGRAD,C,"3,7","C3,7",3,7,Daikon Radish,16,5
+7/1/2026,UGRAD,C,"3,7","C3,7",3,7,Sensitive Fern,3,51
+7/1/2026,UGRAD,C,"3,7","C3,7",3,7,Quackgrass,20,22
+7/1/2026,UGRAD,C,"3,7","C3,7",3,7,Purple Vetch,4,75
+7/1/2026,UGRAD,C,"3,8","C3,8",3,8,Oregano,2,15
+7/1/2026,UGRAD,C,"3,8","C3,8",3,8,Daikon Radish,11,6
+7/1/2026,UGRAD,C,"3,8","C3,8",3,8,Quackgrass,2,40
+7/1/2026,UGRAD,C,"3,8","C3,8",3,8,Sensitive Fern,1,13
+7/1/2026,UGRAD,C,"3,8","C3,8",3,8,Bedstraw,1,5
+7/1/2026,UGRAD,C,"3,8","C3,8",3,8,Tall Goldenrod,10,104
+7/1/2026,UGRAD,C,"3,9","C3,9",3,9,Daikon Radish,4,6
+7/1/2026,UGRAD,C,"3,9","C3,9",3,9,Sensitive Fern,7,56
+7/1/2026,UGRAD,C,"3,9","C3,9",3,9,Tall Goldenrod,3,111
+7/1/2026,UGRAD,C,"3,10","C3,10",3,10,Daikon Radish,11,8
+7/1/2026,UGRAD,C,"3,10","C3,10",3,10,Orange Hawkweed,1,1
+7/1/2026,UGRAD,C,"3,10","C3,10",3,10,Tall Goldenrod,7,127
+7/1/2026,UGRAD,C,"3,10","C3,10",3,10,Quackgrass,2,89
+7/1/2026,UGRAD,C,"3,11","C3,11",3,11,Daikon Radish,23,6
+7/1/2026,UGRAD,C,"3,11","C3,11",3,11,Purple Vetch,2,15
+7/1/2026,UGRAD,C,"3,11","C3,11",3,11,Quackgrass,15,53
+7/1/2026,UGRAD,C,"3,11","C3,11",3,11,Ticklegrass,30,55
+7/1/2026,UGRAD,C,"3,11","C3,11",3,11,Bedstraw,1,13
+7/1/2026,UGRAD,C,"3,12","C3,12",3,12,Daikon Radish,13,19
+7/1/2026,UGRAD,C,"3,12","C3,12",3,12,Sulphur Cinquefoil,6,67
+7/1/2026,UGRAD,C,"3,12","C3,12",3,12,Tall Goldenrod,4,56
+7/1/2026,UGRAD,C,"3,12","C3,12",3,12,Bedstraw,7,77
+7/1/2026,UGRAD,C,"3,12","C3,12",3,12,Quackgrass,15,44
+7/1/2026,UGRAD,C,"3,12","C3,12",3,12,Sensitive Fern,2,15
+7/1/2026,UGRAD,C,"3,12","C3,12",3,12,Ticklegrass,15,10
+7/1/2026,UGRAD,C,"3,13","C3,13",3,13,Daikon Radish,14,9
+7/1/2026,UGRAD,C,"3,13","C3,13",3,13,Bedstraw,1,29
+7/1/2026,UGRAD,C,"3,13","C3,13",3,13,Quackgrass,6,37
+7/1/2026,UGRAD,C,"3,13","C3,13",3,13,Horsetail,2,15
+7/1/2026,UGRAD,C,"3,13","C3,13",3,13,Tall Goldenrod,2,123
+7/1/2026,UGRAD,C,"3,14","C3,14",3,14,Daikon Radish,9,6
+7/1/2026,UGRAD,C,"3,14","C3,14",3,14,Staghorn Sumac,4,73
+7/1/2026,UGRAD,C,"3,14","C3,14",3,14,Horsetail,20,21
+7/1/2026,UGRAD,C,"3,14","C3,14",3,14,Blunt Broom Sedge,3,83
+7/1/2026,UGRAD,C,"3,14","C3,14",3,14,Bedstraw,3,35
+7/1/2026,UGRAD,C,"3,14","C3,14",3,14,Quackgrass,20,21
+7/1/2026,UGRAD,C,"3,15","C3,15",3,15,Daikon Radish,13,8
+7/1/2026,UGRAD,C,"3,15","C3,15",3,15,Quackgrass,15,53
+7/1/2026,UGRAD,C,"3,15","C3,15",3,15,Ticklegrass,30,55
+7/1/2026,UGRAD,C,"3,15","C3,15",3,15,Bedstraw,1,13
+7/1/2026,UGRAD,C,"4,0","C4,0",4,0,Daikon Radish,10,6
+7/1/2026,UGRAD,C,"4,0","C4,0",4,0,Purple Loosestrife,3,49
+7/1/2026,UGRAD,C,"4,0","C4,0",4,0,Giant Goldenrod,1,64
+7/1/2026,UGRAD,C,"4,0","C4,0",4,0,Yellow Wood-sorrel,10,14
+7/1/2026,UGRAD,C,"4,0","C4,0",4,0,Ticklegrass,120,42
+7/1/2026,UGRAD,C,"4,0","C4,0",4,0,Strawberry,5,0
+7/1/2026,UGRAD,C,"4,1","C4,1",4,1,Daikon Radish,10,9
+7/1/2026,UGRAD,C,"4,1","C4,1",4,1,Tall Goldenrod,5,141
+7/1/2026,UGRAD,C,"4,1","C4,1",4,1,Sensitive Fern,23,80
+7/1/2026,UGRAD,C,"4,1","C4,1",4,1,Quackgrass,1,50
+7/1/2026,UGRAD,C,"4,2","C4,2",4,2,Daikon Radish,16,8
+7/1/2026,UGRAD,C,"4,2","C4,2",4,2,Purple Loosestrife,2,98
+7/1/2026,UGRAD,C,"4,2","C4,2",4,2,Tall Goldenrod,3,140
+7/1/2026,UGRAD,C,"4,2","C4,2",4,2,Sensitive Fern,1,55
+7/1/2026,UGRAD,C,"4,2","C4,2",4,2,Bedstraw,5,20
+7/1/2026,UGRAD,C,"4,3","C4,3",4,3,Daikon Radish,10,9
+7/1/2026,UGRAD,C,"4,3","C4,3",4,3,Sensitive Fern,30,85
+7/1/2026,UGRAD,C,"4,3","C4,3",4,3,Giant Goldenrod,1,74
+7/1/2026,UGRAD,C,"4,3","C4,3",4,3,Horsetail,1,4
+7/1/2026,UGRAD,C,"4,4","C4,4",4,4,Daikon Radish,17,7
+7/1/2026,UGRAD,C,"4,4","C4,4",4,4,Tall Goldenrod,3,140
+7/1/2026,UGRAD,C,"4,4","C4,4",4,4,Sensitive Fern,5,41
+7/1/2026,UGRAD,C,"4,4","C4,4",4,4,White Tinged Sedge,20,22
+7/1/2026,UGRAD,C,"4,4","C4,4",4,4,Bedstraw,2,15
+7/1/2026,UGRAD,C,"4,5","C4,5",4,5,Daikon Radish,20,10
+7/1/2026,UGRAD,C,"4,5","C4,5",4,5,Wrinkleleaf Goldenrod,2,102
+7/1/2026,UGRAD,C,"4,5","C4,5",4,5,Purple Loosestrife,14,66
+7/1/2026,UGRAD,C,"4,5","C4,5",4,5,Sensitive Fern,2,58
+7/1/2026,UGRAD,C,"4,5","C4,5",4,5,Bedstraw,3,17
+7/1/2026,UGRAD,C,"4,5","C4,5",4,5,Horsetail,4,22
+7/1/2026,UGRAD,C,"4,6","C4,6",4,6,Daikon Radish,2,11
+7/1/2026,UGRAD,C,"4,6","C4,6",4,6,Purple Loosestrife,8,107
+7/1/2026,UGRAD,C,"4,6","C4,6",4,6,Tall Goldenrod,3,130
+7/1/2026,UGRAD,C,"4,6","C4,6",4,6,Quackgrass,6,20
+7/1/2026,UGRAD,C,"4,7","C4,7",4,7,Daikon Radish,20,10
+7/1/2026,UGRAD,C,"4,7","C4,7",4,7,Purple Vetch,1,29
+7/1/2026,UGRAD,C,"4,7","C4,7",4,7,Cinnamon Fern,3,40
+7/1/2026,UGRAD,C,"4,7","C4,7",4,7,Tall Goldenrod,9,117
+7/1/2026,UGRAD,C,"4,8","C4,8",4,8,Oregano,10,43
+7/1/2026,UGRAD,C,"4,8","C4,8",4,8,Daikon Radish,17,10
+7/1/2026,UGRAD,C,"4,8","C4,8",4,8,Tall Goldenrod,4,134
+7/1/2026,UGRAD,C,"4,8","C4,8",4,8,Sensitive Fern,7,70
+7/1/2026,UGRAD,C,"4,8","C4,8",4,8,Quackgrass,4,22
+7/1/2026,UGRAD,C,"4,9","C4,9",4,9,Daikon Radish,12,9
+7/1/2026,UGRAD,C,"4,9","C4,9",4,9,Tall Goldenrod,4,98
+7/1/2026,UGRAD,C,"4,9","C4,9",4,9,Sensitive Fern,5,63
+7/1/2026,UGRAD,C,"4,9","C4,9",4,9,Bedstraw,3,20
+7/1/2026,UGRAD,C,"4,10","C4,10",4,10,Daikon Radish,7,9
+7/1/2026,UGRAD,C,"4,10","C4,10",4,10,Bedstraw,8,53
+7/1/2026,UGRAD,C,"4,10","C4,10",4,10,Tall Goldenrod,2,138
+7/1/2026,UGRAD,C,"4,10","C4,10",4,10,Sensitive Fern,8,54
+7/1/2026,UGRAD,C,"4,10","C4,10",4,10,Purple Vetch,2,82
+7/1/2026,UGRAD,C,"4,10","C4,10",4,10,Ticklegrass,17,20
+7/1/2026,UGRAD,C,"4,11","C4,11",4,11,Oregano,20,40
+7/1/2026,UGRAD,C,"4,11","C4,11",4,11,Daikon Radish,10,5
+7/1/2026,UGRAD,C,"4,11","C4,11",4,11,Purple Vetch,2,37
+7/1/2026,UGRAD,C,"4,11","C4,11",4,11,Tall Goldenrod,5,128
+7/1/2026,UGRAD,C,"4,11","C4,11",4,11,Quackgrass,20,75
+7/1/2026,UGRAD,C,"4,12","C4,12",4,12,Daikon Radish,8,9
+7/1/2026,UGRAD,C,"4,12","C4,12",4,12,Tall Goldenrod,7,146
+7/1/2026,UGRAD,C,"4,12","C4,12",4,12,Quackgrass,30,105
+7/1/2026,UGRAD,C,"4,13","C4,13",4,13,Oregano,25,66
+7/1/2026,UGRAD,C,"4,13","C4,13",4,13,Tall Goldenrod,3,152
+7/1/2026,UGRAD,C,"4,13","C4,13",4,13,Daikon Radish,12,9
+7/1/2026,UGRAD,C,"4,13","C4,13",4,13,Sulphur Cinquefoil,1,15
+7/1/2026,UGRAD,C,"4,13","C4,13",4,13,Bedstraw,9,41
+7/1/2026,UGRAD,C,"4,13","C4,13",4,13,Quackgrass,20,39
+7/1/2026,UGRAD,C,"4,14","C4,14",4,14,Oregano,6,36
+7/1/2026,UGRAD,C,"4,14","C4,14",4,14,Daikon Radish,10,5
+7/1/2026,UGRAD,C,"4,14","C4,14",4,14,Purple Vetch,2,37
+7/1/2026,UGRAD,C,"4,14","C4,14",4,14,Tall Goldenrod,5,128
+7/1/2026,UGRAD,C,"4,14","C4,14",4,14,Quackgrass,10,72
+7/1/2026,UGRAD,C,"4,15","C4,15",4,15,Daikon Radish,25,10
+7/1/2026,UGRAD,C,"4,15","C4,15",4,15,Bedstraw,40,38
+7/1/2026,UGRAD,C,"4,15","C4,15",4,15,Quackgrass,20,55
+7/2/2026,EP + NH,C,"5,0","C5,0",5,0,Chive,4,54
+7/2/2026,EP + NH,C,"5,0","C5,0",5,0,Strawberry,3,10
+7/2/2026,EP + NH,C,"5,0","C5,0",5,0,Daikon Radish,12,9
+7/2/2026,EP + NH,C,"5,0","C5,0",5,0,Bedstraw,15,72
+7/2/2026,EP + NH,C,"5,0","C5,0",5,0,Giant Goldenrod,3,92
+7/2/2026,EP + NH,C,"5,0","C5,0",5,0,Purple Loosestrife,9,101
+7/2/2026,EP + NH,C,"5,0","C5,0",5,0,White Tinged Sedge,7,34
+7/2/2026,CR + OS,C,"5,1","C5,1",5,1,Daikon Radish,15,6
+7/2/2026,CR + OS,C,"5,1","C5,1",5,1,Giant Goldenrod,11,107
+7/2/2026,CR + OS,C,"5,1","C5,1",5,1,Purple Loosestrife,2,97
+7/2/2026,CR + OS,C,"5,1","C5,1",5,1,Sensitive Fern,8,67
+7/2/2026,CR + OS,C,"5,1","C5,1",5,1,Quackgrass,15,33
+7/2/2026,CR + OS,C,"5,1","C5,1",5,1,Purple Vetch,1,10
+7/2/2026,CR + OS,C,"5,2","C5,2",5,2,Daikon Radish,27,9
+7/2/2026,CR + OS,C,"5,2","C5,2",5,2,Giant Goldenrod,8,98
+7/2/2026,CR + OS,C,"5,2","C5,2",5,2,Sensitive Fern,3,73
+7/2/2026,CR + OS,C,"5,2","C5,2",5,2,Cinnamon Fern,10,62
+7/2/2026,CR + OS,C,"5,2","C5,2",5,2,Bedstraw,4,18
+7/2/2026,EP + NH,C,"5,3","C5,3",5,3,Daikon Radish,7,7
+7/2/2026,EP + NH,C,"5,3","C5,3",5,3,Sensitive Fern,20,77
+7/2/2026,EP + NH,C,"5,3","C5,3",5,3,Bedstraw,5,23
+7/2/2026,EP + NH,C,"5,3","C5,3",5,3,Tall Goldenrod,2,118
+7/2/2026,EP + NH,C,"5,3","C5,3",5,3,Cinnamon Fern,3,79
+7/2/2026,CR + OS,C,"5,4","C5,4",5,4,Daikon Radish,13,9
+7/2/2026,CR + OS,C,"5,4","C5,4",5,4,Sensitive Fern,11,32
+7/2/2026,CR + OS,C,"5,4","C5,4",5,4,Cleavers,5,26
+7/2/2026,CR + OS,C,"5,4","C5,4",5,4,Blunt Broom Sedge,25,32
+7/2/2026,CR + OS,C,"5,4","C5,4",5,4,Purple Loosestrife,6,70
+7/2/2026,EP + NH,C,"5,5","C5,5",5,5,Daikon Radish,15,7
+7/2/2026,EP + NH,C,"5,5","C5,5",5,5,White Tinged Sedge,47,37
+7/2/2026,EP + NH,C,"5,5","C5,5",5,5,Tall Goldenrod,4,154
+7/2/2026,EP + NH,C,"5,5","C5,5",5,5,Purple Loosestrife,3,82
+7/2/2026,EP + NH,C,"5,6","C5,6",5,6,Daikon Radish,12,8
+7/2/2026,EP + NH,C,"5,6","C5,6",5,6,Purple Loosestrife,5,111
+7/2/2026,EP + NH,C,"5,6","C5,6",5,6,Tall Goldenrod,7,135
+7/2/2026,EP + NH,C,"5,6","C5,6",5,6,White Tinged Sedge,33,27
+7/2/2026,CR + OS,C,"5,7","C5,7",5,7,Daikon Radish,7,10
+7/2/2026,CR + OS,C,"5,7","C5,7",5,7,Tall Goldenrod,9,137
+7/2/2026,CR + OS,C,"5,7","C5,7",5,7,Sedge (wide),8,22
+7/2/2026,CR + OS,C,"5,7","C5,7",5,7,Giant Goldenrod,2,136
+7/2/2026,EP + NH,C,"5,8","C5,8",5,8,Daikon Radish,11,9
+7/2/2026,EP + NH,C,"5,8","C5,8",5,8,Bedstraw,11,25
+7/2/2026,EP + NH,C,"5,8","C5,8",5,8,Sensitive Fern,4,64
+7/2/2026,EP + NH,C,"5,8","C5,8",5,8,Tall Goldenrod,5,15
+7/2/2026,CR + OS,C,"5,9","C5,9",5,9,Daikon Radish,4,5
+7/2/2026,CR + OS,C,"5,9","C5,9",5,9,Tall Goldenrod,6,143
+7/2/2026,CR + OS,C,"5,9","C5,9",5,9,Sensitive Fern,11,92
+7/2/2026,CR + OS,C,"5,9","C5,9",5,9,Bedstraw,10,45
+7/2/2026,CR + OS,C,"5,9","C5,9",5,9,Purple Loosestrife,2,55
+7/2/2026,CR + OS,C,"5,9","C5,9",5,9,Forked Catchfly,1,133
+7/2/2026,EP + NH,C,"5,10","C5,10",5,10,Oregano,12,45
+7/2/2026,EP + NH,C,"5,10","C5,10",5,10,Daikon Radish,15,6
+7/2/2026,EP + NH,C,"5,10","C5,10",5,10,Tall Goldenrod,4,128
+7/2/2026,EP + NH,C,"5,10","C5,10",5,10,Sensitive Fern,9,74
+7/2/2026,EP + NH,C,"5,10","C5,10",5,10,Bedstraw,10,45
+7/2/2026,EP + NH,C,"5,10","C5,10",5,10,Horsetail,1,12
+7/2/2026,EP + NH,C,"5,10","C5,10",5,10,White Tinged Sedge,5,18
+7/2/2026,CR + OS,C,"5,11","C5,11",5,11,Daikon Radish,9,10
+7/2/2026,CR + OS,C,"5,11","C5,11",5,11,Tall Goldenrod,5,160
+7/2/2026,CR + OS,C,"5,11","C5,11",5,11,Sensitive Fern,5,51
+7/2/2026,CR + OS,C,"5,11","C5,11",5,11,Bedstraw,9,55
+7/2/2026,CR + OS,C,"5,11","C5,11",5,11,Sedge (wide),12,28
+7/2/2026,CR + OS,C,"5,12","C5,12",5,12,Oregano,9,22
+7/2/2026,CR + OS,C,"5,12","C5,12",5,12,Daikon Radish,24,11
+7/2/2026,CR + OS,C,"5,12","C5,12",5,12,Tall Goldenrod,3,154
+7/2/2026,CR + OS,C,"5,12","C5,12",5,12,Sulphur Cinquefoil,2,48
+7/2/2026,CR + OS,C,"5,12","C5,12",5,12,Purple Loosestrife,1,57
+7/2/2026,CR + OS,C,"5,12","C5,12",5,12,Smooth Vetch,3,35
+7/2/2026,CR + OS,C,"5,12","C5,12",5,12,Bedstraw,3,18
+7/2/2026,CR + OS,C,"5,12","C5,12",5,12,American Fox Sedge,10,15
+7/2/2026,CR + OS,C,"5,12","C5,12",5,12,Chive,2,17
+7/2/2026,EP + NH,C,"5,13","C5,13",5,13,Daikon Radish,25,10
+7/2/2026,EP + NH,C,"5,13","C5,13",5,13,Purple Vetch,5,74
+7/2/2026,EP + NH,C,"5,13","C5,13",5,13,Tall Goldenrod,5,159
+7/2/2026,EP + NH,C,"5,13","C5,13",5,13,Quackgrass,11,87
+7/2/2026,EP + NH,C,"5,14","C5,14",5,14,Daikon Radish,15,12
+7/2/2026,EP + NH,C,"5,14","C5,14",5,14,Horsetail,19,34
+7/2/2026,EP + NH,C,"5,14","C5,14",5,14,Tall Goldenrod,1,64
+7/2/2026,EP + NH,C,"5,14","C5,14",5,14,Quackgrass,7,85
+7/2/2026,EP + NH,C,"5,14","C5,14",5,14,Bedstraw,14,34
+7/2/2026,EP + NH,C,"5,14","C5,14",5,14,Clammy Groundcherry,1,24
+7/2/2026,CR + OS,C,"5,15","C5,15",5,15,Oregano,10,32
+7/2/2026,CR + OS,C,"5,15","C5,15",5,15,Sulphur Cinquefoil,1,15
+7/2/2026,CR + OS,C,"5,15","C5,15",5,15,Daikon Radish,27,9
+7/2/2026,CR + OS,C,"5,15","C5,15",5,15,Horsetail,6,19
+7/2/2026,CR + OS,C,"5,15","C5,15",5,15,Bedstraw,15,51
+7/2/2026,NH + OS + EP,C,"6,0","C6,0",6,0,Daikon Radish,17,9
+7/2/2026,NH + OS + EP,C,"6,0","C6,0",6,0,Bedstraw,14,33
+7/2/2026,NH + OS + EP,C,"6,0","C6,0",6,0,Wrinkleleaf Goldenrod,3,90
+7/2/2026,NH + OS + EP,C,"6,0","C6,0",6,0,Sensitive Fern,6,84
+7/2/2026,NH + OS + EP,C,"6,0","C6,0",6,0,Rough Meadow Grass,50,40
+7/2/2026,NH + OS + EP,C,"6,1","C6,1",6,1,Daikon Radish,15,11
+7/2/2026,NH + OS + EP,C,"6,1","C6,1",6,1,Sensitive Fern,4,41
+7/2/2026,NH + OS + EP,C,"6,1","C6,1",6,1,Royal Fern,21,96
+7/2/2026,NH + OS + EP,C,"6,2","C6,2",6,2,Daikon Radish,5,5
+7/2/2026,NH + OS + EP,C,"6,2","C6,2",6,2,Giant Goldenrod,5,100
+7/2/2026,NH + OS + EP,C,"6,2","C6,2",6,2,Cinnamon Fern,16,90
+7/2/2026,NH + OS + EP,C,"6,2","C6,2",6,2,Sensitive Fern,2,90
+7/2/2026,NH + OS + EP,C,"6,3","C6,3",6,3,Daikon Radish,22,7
+7/2/2026,NH + OS + EP,C,"6,3","C6,3",6,3,Oregano,3,12
+7/2/2026,NH + OS + EP,C,"6,3","C6,3",6,3,Purple Loosestrife,7,80
+7/2/2026,NH + OS + EP,C,"6,3","C6,3",6,3,Giant Goldenrod,2,109
+7/2/2026,NH + OS + EP,C,"6,3","C6,3",6,3,Sensitive Fern,11,69
+7/2/2026,NH + OS + EP,C,"6,4","C6,4",6,4,Daikon Radish,27,8
+7/2/2026,NH + OS + EP,C,"6,4","C6,4",6,4,Bedstraw,5,20
+7/2/2026,NH + OS + EP,C,"6,4","C6,4",6,4,Sensitive Fern,7,90
+7/2/2026,NH + OS + EP,C,"6,4","C6,4",6,4,Cinnamon Fern,18,71
+7/2/2026,NH + OS + EP,C,"6,5","C6,5",6,5,Daikon Radish,17,8
+7/2/2026,NH + OS + EP,C,"6,5","C6,5",6,5,Purple Loosestrife,7,98
+7/2/2026,NH + OS + EP,C,"6,5","C6,5",6,5,Tall Goldenrod,6,93
+7/2/2026,NH + OS + EP,C,"6,5","C6,5",6,5,Sensitive Fern,4,17
+7/2/2026,NH + OS + EP,C,"6,5","C6,5",6,5,Purple Vetch,2,13
+7/2/2026,NH + OS + EP,C,"6,5","C6,5",6,5,Bedstraw,3,7
+7/2/2026,NH + OS + EP,C,"6,5","C6,5",6,5,Blunt Broom Sedge,11,23
+7/2/2026,NH + OS + EP,C,"6,6","C6,6",6,6,Oregano,2,22
+7/2/2026,NH + OS + EP,C,"6,6","C6,6",6,6,Daikon Radish,21,7
+7/2/2026,NH + OS + EP,C,"6,6","C6,6",6,6,Tall Goldenrod,8,125
+7/2/2026,NH + OS + EP,C,"6,6","C6,6",6,6,Bedstraw,7,24
+7/2/2026,NH + OS + EP,C,"6,6","C6,6",6,6,Purple Loosestrife,1,66
+7/2/2026,NH + OS + EP,C,"6,6","C6,6",6,6,Blunt Broom Sedge,10,18
+7/2/2026,NH + OS + EP,C,"6,7","C6,7",6,7,Royal Fern,6,102
+7/2/2026,NH + OS + EP,C,"6,7","C6,7",6,7,Daikon Radish,6,6
+7/2/2026,NH + OS + EP,C,"6,7","C6,7",6,7,Tall Goldenrod,5,122
+7/2/2026,NH + OS + EP,C,"6,7","C6,7",6,7,Blunt Broom Sedge,7,19
+7/2/2026,NH + OS + EP,C,"6,8","C6,8",6,8,Daikon Radish,2,4
+7/2/2026,NH + OS + EP,C,"6,8","C6,8",6,8,Tall Goldenrod,3,122
+7/2/2026,NH + OS + EP,C,"6,8","C6,8",6,8,Purple Loosestrife,5,99
+7/2/2026,NH + OS + EP,C,"6,8","C6,8",6,8,Sensitive Fern,3,43
+7/2/2026,NH + OS + EP,C,"6,8","C6,8",6,8,Bedstraw,7,48
+7/2/2026,NH + OS + EP,C,"6,9","C6,9",6,9,Daikon Radish,8,8
+7/2/2026,NH + OS + EP,C,"6,9","C6,9",6,9,Tall Goldenrod,8,142
+7/2/2026,NH + OS + EP,C,"6,9","C6,9",6,9,Sensitive Fern,17,45
+7/2/2026,NH + OS + EP,C,"6,9","C6,9",6,9,Bedstraw,16,19
+7/2/2026,NH + OS + EP,C,"6,10","C6,10",6,10,Daikon Radish,9,9
+7/2/2026,NH + OS + EP,C,"6,10","C6,10",6,10,Tall Goldenrod,4,148
+7/2/2026,NH + OS + EP,C,"6,10","C6,10",6,10,Sensitive Fern,6,35
+7/2/2026,NH + OS + EP,C,"6,10","C6,10",6,10,Bedstraw,3,6
+7/2/2026,NH + OS + EP,C,"6,11","C6,11",6,11,Daikon Radish,8,8
+7/2/2026,NH + OS + EP,C,"6,11","C6,11",6,11,Tall Goldenrod,4,147
+7/2/2026,NH + OS + EP,C,"6,11","C6,11",6,11,Smooth Vetch,2,21
+7/2/2026,NH + OS + EP,C,"6,11","C6,11",6,11,Quackgrass,5,49
+7/2/2026,NH + OS + EP,C,"6,11","C6,11",6,11,Blunt Broom Sedge,30,40
+7/2/2026,NH + OS + EP,C,"6,12","C6,12",6,12,Oregano,22,45
+7/2/2026,NH + OS + EP,C,"6,12","C6,12",6,12,Daikon Radish,45,13
+7/2/2026,NH + OS + EP,C,"6,12","C6,12",6,12,Horsetail,2,23
+7/2/2026,NH + OS + EP,C,"6,12","C6,12",6,12,Tall Goldenrod,3,120
+7/2/2026,NH + OS + EP,C,"6,12","C6,12",6,12,Bedstraw,9,15
+7/2/2026,NH + OS + EP,C,"6,12","C6,12",6,12,Lesser Stitchwort,7,20
+7/2/2026,NH + OS + EP,C,"6,12","C6,12",6,12,Smooth Vetch,2,12
+7/2/2026,NH + OS + EP,C,"6,13","C6,13",6,13,Daikon Radish,11,9
+7/2/2026,NH + OS + EP,C,"6,13","C6,13",6,13,Tall Goldenrod,5,112
+7/2/2026,NH + OS + EP,C,"6,13","C6,13",6,13,Purple Vetch,1,38
+7/2/2026,NH + OS + EP,C,"6,13","C6,13",6,13,Smooth Vetch,1,39
+7/2/2026,NH + OS + EP,C,"6,13","C6,13",6,13,Creeping Bent,4,84
+7/2/2026,NH + OS + EP,C,"6,13","C6,13",6,13,Horsetail,2,20
+7/2/2026,NH + OS + EP,C,"6,13","C6,13",6,13,Bedstraw,17,32
+7/2/2026,NH + OS + EP,C,"6,13","C6,13",6,13,Lesser Stitchwort,2,24
+7/2/2026,NH + OS + EP,C,"6,14","C6,14",6,14,Daikon Radish,11,10
+7/2/2026,NH + OS + EP,C,"6,14","C6,14",6,14,Bedstraw,3,19
+7/2/2026,NH + OS + EP,C,"6,14","C6,14",6,14,Purple Vetch,4,9
+7/2/2026,NH + OS + EP,C,"6,14","C6,14",6,14,Clammy Groundcherry,3,13
+7/2/2026,NH + OS + EP,C,"6,14","C6,14",6,14,Blunt Broom Sedge,5,13
+7/2/2026,NH + OS + EP,C,"6,15","C6,15",6,15,Daikon Radish,13,10
+7/2/2026,NH + OS + EP,C,"6,15","C6,15",6,15,Bedstraw,13,17
+7/2/2026,NH + OS + EP,C,"6,15","C6,15",6,15,Milkweed,1,67
+7/2/2026,NH + OS + EP,C,"6,15","C6,15",6,15,Clammy Groundcherry,2,50
+7/2/2026,DH + NH,C,"7,0","C7,0",7,0,Daikon Radish,25,12
+7/2/2026,DH + NH,C,"7,0","C7,0",7,0,Bedstraw,9,84
+7/2/2026,DH + NH,C,"7,0","C7,0",7,0,Cinnamon Fern,7,28
+7/2/2026,DH + NH,C,"7,0","C7,0",7,0,Sensitive Fern,3,76
+7/2/2026,DH + NH,C,"7,0","C7,0",7,0,Purple Loosestrife,16,89
+7/2/2026,DH + NH,C,"7,1","C7,1",7,1,Daikon Radish,10,8
+7/2/2026,DH + NH,C,"7,1","C7,1",7,1,Sensitive Fern,14,71
+7/2/2026,DH + NH,C,"7,1","C7,1",7,1,Northern Lady Fern,4,99
+7/2/2026,DH + NH,C,"7,1","C7,1",7,1,Interrupted Fern,6,78
+7/2/2026,DH + NH,C,"7,2","C7,2",7,2,Daikon Radish,20,10
+7/2/2026,DH + NH,C,"7,2","C7,2",7,2,Sensitive Fern,10,65
+7/2/2026,DH + NH,C,"7,2","C7,2",7,2,Tall Goldenrod,2,96
+7/2/2026,DH + NH,C,"7,2","C7,2",7,2,Cinnamon Fern,7,88
+7/2/2026,DH + NH,C,"7,3","C7,3",7,3,Daikon Radish,5,7
+7/2/2026,DH + NH,C,"7,3","C7,3",7,3,Sensitive Fern,11,81
+7/2/2026,DH + NH,C,"7,3","C7,3",7,3,Soft Rush,23,100
+7/2/2026,DH + NH,C,"7,3","C7,3",7,3,Quackgrass,7,50
+7/2/2026,DH + NH,C,"7,3","C7,3",7,3,Bedstraw,8,23
+7/2/2026,DH + NH,C,"7,4","C7,4",7,4,Daikon Radish,12,7
+7/2/2026,DH + NH,C,"7,4","C7,4",7,4,Purple Loosestrife,8,74
+7/2/2026,DH + NH,C,"7,4","C7,4",7,4,Quackgrass,14,80
+7/2/2026,DH + NH,C,"7,5","C7,5",7,5,Daikon Radish,6,7
+7/2/2026,DH + NH,C,"7,5","C7,5",7,5,Tall Goldenrod,2,103
+7/2/2026,DH + NH,C,"7,5","C7,5",7,5,Purple Loosestrife,12,80
+7/2/2026,DH + NH,C,"7,5","C7,5",7,5,Yellow Wood-sorrel,5,4
+7/2/2026,DH + NH,C,"7,5","C7,5",7,5,Quackgrass,10,90
+7/2/2026,DH + NH,C,"7,5","C7,5",7,5,Blunt Broom Sedge,40,47
+7/2/2026,DH + NH,C,"7,6","C7,6",7,6,Daikon Radish,12,10
+7/2/2026,DH + NH,C,"7,6","C7,6",7,6,Purple Loosestrife,6,85
+7/2/2026,DH + NH,C,"7,6","C7,6",7,6,Sensitive Fern,1,75
+7/2/2026,DH + NH,C,"7,6","C7,6",7,6,American Pokeweed,10,137
+7/2/2026,DH + NH,C,"7,6","C7,6",7,6,Blunt Broom Sedge,4,18
+7/2/2026,DH + NH,C,"7,6","C7,6",7,6,Horsetail,1,12
+7/2/2026,DH + NH,C,"7,6","C7,6",7,6,Quackgrass,6,56
+7/2/2026,DH + NH,C,"7,7","C7,7",7,7,Oregano,6,10
+7/2/2026,DH + NH,C,"7,7","C7,7",7,7,Daikon Radish,12,8
+7/2/2026,DH + NH,C,"7,7","C7,7",7,7,Sensitive Fern,8,98
+7/2/2026,DH + NH,C,"7,7","C7,7",7,7,Purple Loosestrife,2,66
+7/2/2026,DH + NH,C,"7,7","C7,7",7,7,Tall Goldenrod,3,105
+7/2/2026,DH + NH,C,"7,7","C7,7",7,7,Giant Goldenrod,3,105
+7/2/2026,DH + NH,C,"7,8","C7,8",7,8,Daikon Radish,18,10
+7/2/2026,DH + NH,C,"7,8","C7,8",7,8,Giant Goldenrod,1,106
+7/2/2026,DH + NH,C,"7,8","C7,8",7,8,Sensitive Fern,7,83
+7/2/2026,DH + NH,C,"7,8","C7,8",7,8,Tall Goldenrod,1,110
+7/2/2026,DH + NH,C,"7,8","C7,8",7,8,Purple Loosestrife,7,71
+7/2/2026,DH + NH,C,"7,8","C7,8",7,8,Quackgrass,15,106
+7/2/2026,DH + NH,C,"7,9","C7,9",7,9,Daikon Radish,5,7
+7/2/2026,DH + NH,C,"7,9","C7,9",7,9,Sensitive Fern,6,89
+7/2/2026,DH + NH,C,"7,9","C7,9",7,9,Tall Goldenrod,4,140
+7/2/2026,DH + NH,C,"7,9","C7,9",7,9,Quackgrass,9,62
+7/2/2026,DH + NH,C,"7,10","C7,10",7,10,Daikon Radish,6,7
+7/2/2026,DH + NH,C,"7,10","C7,10",7,10,Sensitive Fern,6,70
+7/2/2026,DH + NH,C,"7,10","C7,10",7,10,Tall Goldenrod,5,153
+7/2/2026,DH + NH,C,"7,10","C7,10",7,10,Lupine,1,26
+7/2/2026,DH + NH,C,"7,10","C7,10",7,10,Quackgrass,6,67
+7/2/2026,DH + NH,C,"7,11","C7,11",7,11,Oregano,5,41
+7/2/2026,DH + NH,C,"7,11","C7,11",7,11,Daikon Radish,6,7
+7/2/2026,DH + NH,C,"7,11","C7,11",7,11,Sensitive Fern,4,68
+7/2/2026,DH + NH,C,"7,11","C7,11",7,11,Purple Vetch,2,77
+7/2/2026,DH + NH,C,"7,11","C7,11",7,11,Tall Goldenrod,7,138
+7/2/2026,DH + NH,C,"7,11","C7,11",7,11,Bedstraw,3,20
+7/2/2026,DH + NH,C,"7,11","C7,11",7,11,Chive,5,22
+7/2/2026,DH + NH,C,"7,12","C7,12",7,12,Daikon Radish,10,10
+7/2/2026,DH + NH,C,"7,12","C7,12",7,12,Tall Goldenrod,4,160
+7/2/2026,DH + NH,C,"7,12","C7,12",7,12,Bedstraw,10,27
+7/2/2026,DH + NH,C,"7,12","C7,12",7,12,Horsetail,8,18
+7/2/2026,DH + NH,C,"7,12","C7,12",7,12,Meadow Spikemoss,30,1
+7/2/2026,DH + NH,C,"7,13","C7,13",7,13,Oregano,32,65
+7/2/2026,DH + NH,C,"7,13","C7,13",7,13,Bedstraw,7,37
+7/2/2026,DH + NH,C,"7,13","C7,13",7,13,Daikon Radish,30,11
+7/2/2026,DH + NH,C,"7,13","C7,13",7,13,Tall Goldenrod,2,148
+7/2/2026,DH + NH,C,"7,13","C7,13",7,13,Purple Vetch,1,60
+7/2/2026,DH + NH,C,"7,14","C7,14",7,14,Oregano,4,39
+7/2/2026,DH + NH,C,"7,14","C7,14",7,14,Daikon Radish,27,10
+7/2/2026,DH + NH,C,"7,14","C7,14",7,14,Tall Goldenrod,2,122
+7/2/2026,DH + NH,C,"7,14","C7,14",7,14,Purple Vetch,2,57
+7/2/2026,DH + NH,C,"7,14","C7,14",7,14,Horsetail,7,22
+7/2/2026,DH + NH,C,"7,14","C7,14",7,14,Bedstraw,5,23
+7/2/2026,DH + NH,C,"7,14","C7,14",7,14,Clammy Groundcherry,2,33
+7/2/2026,DH + NH,C,"7,15","C7,15",7,15,Daikon Radish,15,10
+7/2/2026,DH + NH,C,"7,15","C7,15",7,15,Milkweed,1,52
+7/2/2026,DH + NH,C,"7,15","C7,15",7,15,Tall Goldenrod,2,94
+7/2/2026,DH + NH,C,"7,15","C7,15",7,15,Ticklegrass,30,34
+7/2/2026,DH + NH,C,"7,15","C7,15",7,15,Horsetail,2,18
+7/2/2026,DH + NH,C,"7,15","C7,15",7,15,Lesser Stitchwort,10,27
+7/2/2026,DH + NH,C,"7,15","C7,15",7,15,Purple Vetch,1,67
+7/2/2026,DH + NH,C,"7,15","C7,15",7,15,Sulphur Cinquefoil,3,8
+7/2/2026,DH + NH,C,"7,15","C7,15",7,15,Bedstraw,6,23
+7/2/2026,KB + OS,C,"8,0","C8,0",8,0,Daikon Radish,25,12
+7/2/2026,KB + OS,C,"8,0","C8,0",8,0,Royal Fern,18,92
+7/2/2026,KB + OS,C,"8,0","C8,0",8,0,Marginal Fern,2,30
+7/2/2026,KB + OS,C,"8,0","C8,0",8,0,Sensitive Fern,10,22
+7/2/2026,KB + OS,C,"8,0","C8,0",8,0,Blunt Broom Sedge,50,48
+7/2/2026,KB + OS,C,"8,1","C8,1",8,1,Oregano,3,20
+7/2/2026,KB + OS,C,"8,1","C8,1",8,1,Daikon Radish,15,20
+7/2/2026,KB + OS,C,"8,1","C8,1",8,1,Royal Fern,15,113
+7/2/2026,KB + OS,C,"8,1","C8,1",8,1,Tall Goldenrod,7,96
+7/2/2026,KB + OS,C,"8,1","C8,1",8,1,Sensitive Fern,6,28
+7/2/2026,KB + OS,C,"8,1","C8,1",8,1,Bedstraw,2,10
+7/2/2026,KB + OS,C,"8,1","C8,1",8,1,Bristly Clubmoss,8,4
+7/2/2026,KB + OS,C,"8,2","C8,2",8,2,Daikon Radish,23,8
+7/2/2026,KB + OS,C,"8,2","C8,2",8,2,Tall Goldenrod,5,89
+7/2/2026,KB + OS,C,"8,2","C8,2",8,2,Sensitive Fern,12,28
+7/2/2026,KB + OS,C,"8,2","C8,2",8,2,Interrupted Fern,1,75
+7/2/2026,KB + OS,C,"8,3","C8,3",8,3,Daikon Radish,10,7
+7/2/2026,KB + OS,C,"8,3","C8,3",8,3,Cinnamon Fern,10,76
+7/2/2026,KB + OS,C,"8,3","C8,3",8,3,Northern Lady Fern,1,36
+7/2/2026,KB + OS,C,"8,3","C8,3",8,3,Sensitive Fern,3,29
+7/2/2026,KB + OS,C,"8,3","C8,3",8,3,Oval Sedge,25,54
+7/2/2026,KB + OS,C,"8,3","C8,3",8,3,Quackgrass,7,85
+7/2/2026,KB + OS,C,"8,3","C8,3",8,3,Purple Loosestrife,2,63
+7/2/2026,KB + OS,C,"8,3","C8,3",8,3,Wrinkleleaf Goldenrod,3,81
+7/2/2026,KB + OS,C,"8,4","C8,4",8,4,Oregano,17,34
+7/2/2026,KB + OS,C,"8,4","C8,4",8,4,Daikon Radish,16,8
+7/2/2026,KB + OS,C,"8,4","C8,4",8,4,Sensitive Fern,18,68
+7/2/2026,KB + OS,C,"8,4","C8,4",8,4,Purple Loosestrife,4,85
+7/2/2026,KB + OS,C,"8,4","C8,4",8,4,Quackgrass,20,92
+7/2/2026,KB + OS,C,"8,4","C8,4",8,4,Northern Lady Fern,1,56
+7/2/2026,KB + OS,C,"8,4","C8,4",8,4,Common Bent,15,30
+7/2/2026,KB + OS,C,"8,5","C8,5",8,5,Daikon Radish,12,8
+7/2/2026,KB + OS,C,"8,5","C8,5",8,5,Sensitive Fern,4,80
+7/2/2026,KB + OS,C,"8,5","C8,5",8,5,Purple Loosestrife,7,84
+7/2/2026,KB + OS,C,"8,5","C8,5",8,5,Common Bent,110,95
+7/2/2026,KB + OS,C,"8,5","C8,5",8,5,Black Bindweed,2,40
+7/2/2026,KB + OS,C,"8,5","C8,5",8,5,Rough Meadow Grass,12,92
+7/2/2026,KB + OS,C,"8,6","C8,6",8,6,Daikon Radish,25,9
+7/2/2026,KB + OS,C,"8,6","C8,6",8,6,Giant Goldenrod,2,63
+7/2/2026,KB + OS,C,"8,6","C8,6",8,6,Purple Loosestrife,13,86
+7/2/2026,KB + OS,C,"8,6","C8,6",8,6,Sensitive Fern,1,32
+7/2/2026,KB + OS,C,"8,6","C8,6",8,6,Oval Sedge,80,22
+7/2/2026,KB + OS,C,"8,7","C8,7",8,7,Oregano,3,8
+7/2/2026,KB + OS,C,"8,7","C8,7",8,7,Daikon Radish,7,9
+7/2/2026,KB + OS,C,"8,7","C8,7",8,7,Tall Goldenrod,7,94
+7/2/2026,KB + OS,C,"8,7","C8,7",8,7,Purple Loosestrife,2,84
+7/2/2026,KB + OS,C,"8,7","C8,7",8,7,Giant Goldenrod,2,79
+7/2/2026,KB + OS,C,"8,7","C8,7",8,7,Sensitive Fern,3,53
+7/2/2026,KB + OS,C,"8,7","C8,7",8,7,Blunt Broom Sedge,30,25
+7/2/2026,KB + OS,C,"8,8","C8,8",8,8,Oregano,1,15
+7/2/2026,KB + OS,C,"8,8","C8,8",8,8,Daikon Radish,20,10
+7/2/2026,KB + OS,C,"8,8","C8,8",8,8,Wrinkleleaf Goldenrod,8,87
+7/2/2026,KB + OS,C,"8,8","C8,8",8,8,Sensitive Fern,4,84
+7/2/2026,KB + OS,C,"8,9","C8,9",8,9,Daikon Radish,23,12
+7/2/2026,KB + OS,C,"8,9","C8,9",8,9,Sensitive Fern,8,75
+7/2/2026,KB + OS,C,"8,9","C8,9",8,9,Giant Goldenrod,5,82
+7/2/2026,KB + OS,C,"8,9","C8,9",8,9,Tall Goldenrod,1,80
+7/2/2026,KB + OS,C,"8,9","C8,9",8,9,Quackgrass,10,75
+7/2/2026,KB + OS,C,"8,9","C8,9",8,9,Smooth Vetch,1,20
+7/2/2026,KB + OS,C,"8,10","C8,10",8,10,Daikon Radish,46,12
+7/2/2026,KB + OS,C,"8,10","C8,10",8,10,Tall Goldenrod,1,82
+7/2/2026,KB + OS,C,"8,10","C8,10",8,10,Quackgrass,30,85
+7/2/2026,KB + OS,C,"8,10","C8,10",8,10,Sensitive Fern,12,65
+7/2/2026,KB + OS,C,"8,10","C8,10",8,10,Purple Vetch,1,60
+7/2/2026,KB + OS,C,"8,10","C8,10",8,10,Bedstraw,7,11
+7/2/2026,KB + OS,C,"8,11","C8,11",8,11,Oregano,1,10
+7/2/2026,KB + OS,C,"8,11","C8,11",8,11,Daikon Radish,10,11
+7/2/2026,KB + OS,C,"8,11","C8,11",8,11,Tall Goldenrod,9,110
+7/2/2026,KB + OS,C,"8,11","C8,11",8,11,Sensitive Fern,7,55
+7/2/2026,KB + OS,C,"8,11","C8,11",8,11,Purple Vetch,1,50
+7/2/2026,KB + OS,C,"8,11","C8,11",8,11,Common Cinquefoil,1,20
+7/2/2026,KB + OS,C,"8,11","C8,11",8,11,Bedstraw,1,15
+7/2/2026,KB + OS,C,"8,12","C8,12",8,12,Daikon Radish,23,11
+7/2/2026,KB + OS,C,"8,12","C8,12",8,12,Tall Goldenrod,7,102
+7/2/2026,KB + OS,C,"8,12","C8,12",8,12,Horsetail,3,25
+7/2/2026,KB + OS,C,"8,12","C8,12",8,12,Bedstraw,4,18
+7/2/2026,KB + OS,C,"8,13","C8,13",8,13,Oregano,20,38
+7/2/2026,KB + OS,C,"8,13","C8,13",8,13,Chive,26,78
+7/2/2026,KB + OS,C,"8,13","C8,13",8,13,Daikon Radish,15,12
+7/2/2026,KB + OS,C,"8,13","C8,13",8,13,Purple Loosestrife,1,72
+7/2/2026,KB + OS,C,"8,13","C8,13",8,13,Lesser Stitchwort,15,20
+7/2/2026,KB + OS,C,"8,13","C8,13",8,13,Bedstraw,25,35
+7/2/2026,KB + OS,C,"8,14","C8,14",8,14,Oregano,35,45
+7/2/2026,KB + OS,C,"8,14","C8,14",8,14,Daikon Radish,27,12
+7/2/2026,KB + OS,C,"8,14","C8,14",8,14,Tall Goldenrod,4,85
+7/2/2026,KB + OS,C,"8,14","C8,14",8,14,Sulphur Cinquefoil,1,70
+7/2/2026,KB + OS,C,"8,14","C8,14",8,14,Strawberry,2,18
+7/2/2026,KB + OS,C,"8,14","C8,14",8,14,Smooth Vetch,2,30
+7/2/2026,KB + OS,C,"8,14","C8,14",8,14,Greater Straw Sedge,1,40
+7/2/2026,KB + OS,C,"8,14","C8,14",8,14,Horsetail,4,40
+7/2/2026,KB + OS,C,"8,15","C8,15",8,15,Daikon Radish,11,10
+7/2/2026,KB + OS,C,"8,15","C8,15",8,15,Tall Goldenrod,6,105
+7/2/2026,KB + OS,C,"8,15","C8,15",8,15,Sulphur Cinquefoil,3,55
+7/2/2026,KB + OS,C,"8,15","C8,15",8,15,Bedstraw,2,15
+7/2/2026,KB + OS,C,"8,15","C8,15",8,15,Blunt Broom Sedge,45,35
+7/2/2026,KB + OS,C,"8,15","C8,15",8,15,Lesser Stitchwort,5,20
+7/2/2026,KB + OS,C,"8,15","C8,15",8,15,Meadow Spikemoss,3,1
+7/2/2026,EP + CR,C,"9,0","C9,0",9,0,Daikon Radish,15,7
+7/2/2026,EP + CR,C,"9,0","C9,0",9,0,Cinnamon Fern,13,49
+7/2/2026,EP + CR,C,"9,0","C9,0",9,0,Oregano,4,28
+7/2/2026,EP + CR,C,"9,0","C9,0",9,0,Sulphur Cinquefoil,6,41
+7/2/2026,EP + CR,C,"9,0","C9,0",9,0,Tall Goldenrod,4,75
+7/2/2026,EP + CR,C,"9,0","C9,0",9,0,Purple Loosestrife,1,85
+7/2/2026,EP + CR,C,"9,0","C9,0",9,0,Blunt Broom Sedge,13,38
+7/2/2026,EP + CR,C,"9,0","C9,0",9,0,Quackgrass,20,22
+7/2/2026,EP + CR,C,"9,0","C9,0",9,0,Bedstraw,2,32
+7/2/2026,EP + CR,C,"9,1","C9,1",9,1,Daikon Radish,10,6
+7/2/2026,EP + CR,C,"9,1","C9,1",9,1,Sensitive Fern,9,61
+7/2/2026,EP + CR,C,"9,1","C9,1",9,1,Bedstraw,1,9
+7/2/2026,EP + CR,C,"9,1","C9,1",9,1,Tall Goldenrod,4,100
+7/2/2026,EP + CR,C,"9,1","C9,1",9,1,Meadow Spikemoss,2,2
+7/2/2026,EP + CR,C,"9,2","C9,2",9,2,Oregano,4,19
+7/2/2026,EP + CR,C,"9,2","C9,2",9,2,Daikon Radish,3,5
+7/2/2026,EP + CR,C,"9,2","C9,2",9,2,Sensitive Fern,8,35
+7/2/2026,EP + CR,C,"9,2","C9,2",9,2,Tall Goldenrod,3,100
+7/2/2026,EP + CR,C,"9,2","C9,2",9,2,Purple Loosestrife,1,94
+7/2/2026,EP + CR,C,"9,3","C9,3",9,3,Daikon Radish,10,8
+7/2/2026,EP + CR,C,"9,3","C9,3",9,3,Oregano,1,7
+7/2/2026,EP + CR,C,"9,3","C9,3",9,3,Tall Goldenrod,2,85
+7/2/2026,EP + CR,C,"9,3","C9,3",9,3,Purple Loosestrife,2,67
+7/2/2026,EP + CR,C,"9,3","C9,3",9,3,Sensitive Fern,8,10
+7/2/2026,EP + CR,C,"9,4","C9,4",9,4,Daikon Radish,3,4
+7/2/2026,EP + CR,C,"9,4","C9,4",9,4,Purple Loosestrife,8,75
+7/2/2026,EP + CR,C,"9,4","C9,4",9,4,Sensitive Fern,4,57
+7/2/2026,EP + CR,C,"9,4","C9,4",9,4,Quackgrass,20,53
+7/2/2026,EP + CR,C,"9,4","C9,4",9,4,Blunt Broom Sedge,20,56
+7/2/2026,EP + CR,C,"9,5","C9,5",9,5,Oregano,6,34
+7/2/2026,EP + CR,C,"9,5","C9,5",9,5,Daikon Radish,1,7
+7/2/2026,EP + CR,C,"9,5","C9,5",9,5,Purple Loosestrife,2,86
+7/2/2026,EP + CR,C,"9,5","C9,5",9,5,Sensitive Fern,2,42
+7/2/2026,EP + CR,C,"9,5","C9,5",9,5,Black Bindweed,1,43
+7/2/2026,EP + CR,C,"9,5","C9,5",9,5,Path Rush,25,28
+7/2/2026,EP + CR,C,"9,5","C9,5",9,5,Bedstraw,2,34
+7/2/2026,EP + CR,C,"9,5","C9,5",9,5,Common Bent,1,37
+7/2/2026,EP + CR,C,"9,6","C9,6",9,6,Oregano,7,20
+7/2/2026,EP + CR,C,"9,6","C9,6",9,6,Daikon Radish,6,7
+7/2/2026,EP + CR,C,"9,6","C9,6",9,6,Purple Loosestrife,4,95
+7/2/2026,EP + CR,C,"9,6","C9,6",9,6,Tall Goldenrod,3,131
+7/2/2026,EP + CR,C,"9,6","C9,6",9,6,Sensitive Fern,4,22
+7/2/2026,EP + CR,C,"9,6","C9,6",9,6,Common Bent,6,33
+7/2/2026,EP + CR,C,"9,6","C9,6",9,6,Path Rush,5,25
+7/2/2026,EP + CR,C,"9,7","C9,7",9,7,Daikon Radish,9,10
+7/2/2026,EP + CR,C,"9,7","C9,7",9,7,Tall Goldenrod,10,120
+7/2/2026,EP + CR,C,"9,7","C9,7",9,7,Oval Sedge,80,34
+7/2/2026,EP + CR,C,"9,8","C9,8",9,8,Daikon Radish,20,8
+7/2/2026,EP + CR,C,"9,8","C9,8",9,8,Sensitive Fern,4,53
+7/2/2026,EP + CR,C,"9,8","C9,8",9,8,Purple Loosestrife,5,92
+7/2/2026,EP + CR,C,"9,8","C9,8",9,8,Tall Goldenrod,4,110
+7/2/2026,EP + CR,C,"9,9","C9,9",9,9,Daikon Radish,2,7
+7/2/2026,EP + CR,C,"9,9","C9,9",9,9,Tall Goldenrod,6,44
+7/2/2026,EP + CR,C,"9,9","C9,9",9,9,Giant Goldenrod,1,102
+7/2/2026,EP + CR,C,"9,9","C9,9",9,9,Sensitive Fern,4,40
+7/2/2026,EP + CR,C,"9,9","C9,9",9,9,Quackgrass,10,61
+7/2/2026,EP + CR,C,"9,10","C9,10",9,10,Daikon Radish,9,6
+7/2/2026,EP + CR,C,"9,10","C9,10",9,10,Bedstraw,2,10
+7/2/2026,EP + CR,C,"9,10","C9,10",9,10,Sensitive Fern,6,52
+7/2/2026,EP + CR,C,"9,10","C9,10",9,10,Tall Goldenrod,10,70
+7/2/2026,EP + CR,C,"9,10","C9,10",9,10,Quackgrass,15,57
+7/2/2026,EP + CR,C,"9,11","C9,11",9,11,Blunt Broom Sedge,5,13
+7/2/2026,EP + CR,C,"9,11","C9,11",9,11,Daikon Radish,11,8
+7/2/2026,EP + CR,C,"9,11","C9,11",9,11,Sensitive Fern,20,67
+7/2/2026,EP + CR,C,"9,11","C9,11",9,11,Tall Goldenrod,2,97
+7/2/2026,EP + CR,C,"9,11","C9,11",9,11,Bedstraw,5,7
+7/2/2026,EP + CR,C,"9,12","C9,12",9,12,Common Cinquefoil,4,80
+7/2/2026,EP + CR,C,"9,12","C9,12",9,12,Oregano,10,41
+7/2/2026,EP + CR,C,"9,12","C9,12",9,12,Daikon Radish,17,8
+7/2/2026,EP + CR,C,"9,12","C9,12",9,12,Tall Goldenrod,5,120
+7/2/2026,EP + CR,C,"9,12","C9,12",9,12,Bedstraw,2,43
+7/2/2026,EP + CR,C,"9,12","C9,12",9,12,Chive,20,25
+7/2/2026,EP + CR,C,"9,13","C9,13",9,13,Daikon Radish,41,9
+7/2/2026,EP + CR,C,"9,13","C9,13",9,13,Bedstraw,16,27
+7/2/2026,EP + CR,C,"9,13","C9,13",9,13,Common Cinquefoil,2,9
+7/2/2026,EP + CR,C,"9,13","C9,13",9,13,Blunt Broom Sedge,10,20
+7/2/2026,EP + CR,C,"9,13","C9,13",9,13,Lesser Stitchwort,1,14
+7/2/2026,EP + CR,C,"9,13","C9,13",9,13,Oval Sedge,5,28
+7/2/2026,EP + CR,C,"9,13","C9,13",9,13,Horsetail,1,10
+7/2/2026,EP + CR,C,"9,13","C9,13",9,13,Sedge (wide),20,28
+7/2/2026,EP + CR,C,"9,14","C9,14",9,14,Bedstraw,15,35
+7/2/2026,EP + CR,C,"9,14","C9,14",9,14,Grass (narrow),30,42
+7/2/2026,EP + CR,C,"9,14","C9,14",9,14,Tall Goldenrod,1,50
+7/2/2026,EP + CR,C,"9,15","C9,15",9,15,Oregano,10,45
+7/2/2026,EP + CR,C,"9,15","C9,15",9,15,Daikon Radish,10,7
+7/2/2026,EP + CR,C,"9,15","C9,15",9,15,Bedstraw,34,46
+7/2/2026,EP + CR,C,"9,15","C9,15",9,15,Ticklegrass,20,33
+7/2/2026,KB + OS,C,"10,0","C10,0",10,0,Daikon Radish,10,9
+7/2/2026,KB + OS,C,"10,0","C10,0",10,0,Tall Goldenrod,4,82
+7/2/2026,KB + OS,C,"10,0","C10,0",10,0,Northern Lady Fern,11,62
+7/2/2026,KB + OS,C,"10,0","C10,0",10,0,Sensitive Fern,14,35
+7/2/2026,KB + OS,C,"10,0","C10,0",10,0,Trailing Cinquefoil,2,30
+7/2/2026,KB + OS,C,"10,0","C10,0",10,0,Quackgrass,15,82
+7/2/2026,KB + OS,C,"10,0","C10,0",10,0,Purple Loosestrife,2,35
+7/2/2026,KB + OS,C,"10,1","C10,1",10,1,Daikon Radish,6,9
+7/2/2026,KB + OS,C,"10,1","C10,1",10,1,Blunt Broom Sedge,45,50
+7/2/2026,KB + OS,C,"10,1","C10,1",10,1,Cinnamon Fern,7,95
+7/2/2026,KB + OS,C,"10,1","C10,1",10,1,Sensitive Fern,2,80
+7/2/2026,KB + OS,C,"10,1","C10,1",10,1,Tall Goldenrod,4,90
+7/2/2026,KB + OS,C,"10,1","C10,1",10,1,Wrinkleleaf Goldenrod,1,86
+7/2/2026,KB + OS,C,"10,1","C10,1",10,1,Quackgrass,3,72
+7/2/2026,KB + OS,C,"10,2","C10,2",10,2,Daikon Radish,5,6
+7/2/2026,KB + OS,C,"10,2","C10,2",10,2,Sensitive Fern,5,65
+7/2/2026,KB + OS,C,"10,2","C10,2",10,2,Northern Lady Fern,6,45
+7/2/2026,KB + OS,C,"10,2","C10,2",10,2,Purple Loosestrife,2,52
+7/2/2026,KB + OS,C,"10,2","C10,2",10,2,Oval Sedge,25,30
+7/2/2026,KB + OS,C,"10,3","C10,3",10,3,Oregano,5,55
+7/2/2026,KB + OS,C,"10,3","C10,3",10,3,Tall Goldenrod,5,85
+7/2/2026,KB + OS,C,"10,3","C10,3",10,3,Quackgrass,32,85
+7/2/2026,KB + OS,C,"10,3","C10,3",10,3,Purple Loosestrife,6,65
+7/2/2026,KB + OS,C,"10,3","C10,3",10,3,Purple Vetch,2,60
+7/2/2026,KB + OS,C,"10,3","C10,3",10,3,Sensitive Fern,5,45
+7/2/2026,KB + OS,C,"10,3","C10,3",10,3,Orange Hawkweed,2,8
+7/2/2026,KB + OS,C,"10,3","C10,3",10,3,Daikon Radish,7,9
+7/2/2026,KB + OS,C,"10,3","C10,3",10,3,Path Rush,15,45
+7/2/2026,KB + OS,C,"10,4","C10,4",10,4,Daikon Radish,4,8
+7/2/2026,KB + OS,C,"10,4","C10,4",10,4,Tall Goldenrod,6,96
+7/2/2026,KB + OS,C,"10,4","C10,4",10,4,Quackgrass,20,65
+7/2/2026,KB + OS,C,"10,4","C10,4",10,4,Sensitive Fern,4,65
+7/2/2026,KB + OS,C,"10,4","C10,4",10,4,Purple Loosestrife,3,60
+7/2/2026,KB + OS,C,"10,5","C10,5",10,5,Oregano,28,18
+7/2/2026,KB + OS,C,"10,5","C10,5",10,5,Daikon Radish,12,10
+7/2/2026,KB + OS,C,"10,5","C10,5",10,5,Path Rush,10,20
+7/2/2026,KB + OS,C,"10,5","C10,5",10,5,Tall Goldenrod,3,75
+7/2/2026,KB + OS,C,"10,5","C10,5",10,5,Common Bent,25,75
+7/2/2026,KB + OS,C,"10,5","C10,5",10,5,Purple Loosestrife,1,65
+7/2/2026,KB + OS,C,"10,5","C10,5",10,5,Sensitive Fern,3,65
+7/2/2026,KB + OS,C,"10,6","C10,6",10,6,Oregano,23,22
+7/2/2026,KB + OS,C,"10,6","C10,6",10,6,Daikon Radish,22,11
+7/2/2026,KB + OS,C,"10,6","C10,6",10,6,Sensitive Fern,12,68
+7/2/2026,KB + OS,C,"10,6","C10,6",10,6,Bedstraw,10,65
+7/2/2026,KB + OS,C,"10,6","C10,6",10,6,Oval Sedge,12,30
+7/2/2026,KB + OS,C,"10,6","C10,6",10,6,Horsetail,1,18
+7/2/2026,KB + OS,C,"10,6","C10,6",10,6,Purple Loosestrife,15,60
+7/2/2026,KB + OS,C,"10,6","C10,6",10,6,Black Bindweed,1,107
+7/2/2026,KB + OS,C,"10,7","C10,7",10,7,Daikon Radish,15,5
+7/2/2026,KB + OS,C,"10,7","C10,7",10,7,Tall Goldenrod,4,115
+7/2/2026,KB + OS,C,"10,7","C10,7",10,7,Purple Loosestrife,7,99
+7/2/2026,KB + OS,C,"10,8","C10,8",10,8,Sheep's Sorrel,8,9
+7/2/2026,KB + OS,C,"10,8","C10,8",10,8,Daikon Radish,16,9
+7/2/2026,KB + OS,C,"10,8","C10,8",10,8,Bedstraw,9,58
+7/2/2026,KB + OS,C,"10,8","C10,8",10,8,Tall Goldenrod,4,97
+7/2/2026,KB + OS,C,"10,9","C10,9",10,9,Oregano,1,12
+7/2/2026,KB + OS,C,"10,9","C10,9",10,9,Daikon Radish,8,11
+7/2/2026,KB + OS,C,"10,9","C10,9",10,9,Purple Loosestrife,3,107
+7/2/2026,KB + OS,C,"10,9","C10,9",10,9,Tall Goldenrod,3,75
+7/2/2026,KB + OS,C,"10,9","C10,9",10,9,Sensitive Fern,6,15
+7/2/2026,KB + OS,C,"10,9","C10,9",10,9,Bedstraw,2,25
+7/2/2026,NH + DH,C,"10,10","C10,10",10,10,Oregano,13,67
+7/2/2026,NH + DH,C,"10,10","C10,10",10,10,Daikon Radish,8,10
+7/2/2026,NH + DH,C,"10,10","C10,10",10,10,Tall Goldenrod,5,120
+7/2/2026,NH + DH,C,"10,10","C10,10",10,10,Sensitive Fern,4,45
+7/2/2026,NH + DH,C,"10,10","C10,10",10,10,Bedstraw,1,35
+7/2/2026,NH + DH,C,"10,10","C10,10",10,10,Purple Loosestrife,1,30
+7/2/2026,NH + DH,C,"10,11","C10,11",10,11,Daikon Radish,8,7
+7/2/2026,NH + DH,C,"10,11","C10,11",10,11,Purple Loosestrife,4,86
+7/2/2026,NH + DH,C,"10,11","C10,11",10,11,Sensitive Fern,9,17
+7/2/2026,NH + DH,C,"10,12","C10,12",10,12,Oregano,5,29
+7/2/2026,NH + DH,C,"10,12","C10,12",10,12,Daikon Radish,25,11
+7/2/2026,NH + DH,C,"10,12","C10,12",10,12,Tall Goldenrod,2,100
+7/2/2026,NH + DH,C,"10,12","C10,12",10,12,Bedstraw,5,19
+7/2/2026,NH + DH,C,"10,12","C10,12",10,12,Sedge (wide),4,25
+7/2/2026,NH + DH,C,"10,13","C10,13",10,13,Tall Goldenrod,1,100
+7/2/2026,NH + DH,C,"10,13","C10,13",10,13,Purple Vetch,1,26
+7/2/2026,NH + DH,C,"10,13","C10,13",10,13,Ticklegrass,8,32
+7/2/2026,NH + DH,C,"10,13","C10,13",10,13,Bedstraw,5,19
+7/2/2026,NH + DH,C,"10,13","C10,13",10,13,Common Eastern Fleabane,8,15
+7/2/2026,NH + DH,C,"10,13","C10,13",10,13,Milkweed,1,38
+7/2/2026,NH + DH,C,"10,14","C10,14",10,14,Daikon Radish,7,10
+7/2/2026,NH + DH,C,"10,14","C10,14",10,14,Zigzag Clover,3,35
+7/2/2026,NH + DH,C,"10,14","C10,14",10,14,Bedstraw,25,28
+7/2/2026,NH + DH,C,"10,15","C10,15",10,15,Oregano,6,20
+7/2/2026,NH + DH,C,"10,15","C10,15",10,15,Daikon Radish,20,8
+7/2/2026,NH + DH,C,"10,15","C10,15",10,15,Bedstraw,15,29
+7/2/2026,NH + DH,C,"10,15","C10,15",10,15,Common Cinquefoil,1,57
+7/2/2026,NH + DH,C,"10,15","C10,15",10,15,Quackgrass,25,48
+7/3/2026,CR,C,"11,0","C11,0",11,0,Daikon Radish,4,6
+7/3/2026,CR,C,"11,0","C11,0",11,0,Soft Rush,2,84
+7/3/2026,CR,C,"11,0","C11,0",11,0,Sensitive Fern,5,31
+7/3/2026,CR,C,"11,0","C11,0",11,0,Sulphur Cinquefoil,8,16
+7/3/2026,CR,C,"11,0","C11,0",11,0,Purple Loosestrife,3,74
+7/3/2026,CR,C,"11,0","C11,0",11,0,Interrupted Fern,4,56
+7/3/2026,CR,C,"11,0","C11,0",11,0,Giant Goldenrod,3,72
+7/3/2026,CR,C,"11,0","C11,0",11,0,Sedge (wide),6,8
+7/3/2026,CR,C,"11,1","C11,1",11,1,Daikon Radish,2,5
+7/3/2026,CR,C,"11,1","C11,1",11,1,Giant Goldenrod,1,117
+7/3/2026,CR,C,"11,1","C11,1",11,1,Interrupted Fern,6,67
+7/3/2026,CR,C,"11,1","C11,1",11,1,Sensitive Fern,12,70
+7/3/2026,CR,C,"11,1","C11,1",11,1,Quackgrass,15,74
+7/3/2026,CR,C,"11,1","C11,1",11,1,Common Vetch,1,40
+7/3/2026,CR,C,"11,2","C11,2",11,2,Daikon Radish,2,8
+7/3/2026,CR,C,"11,2","C11,2",11,2,Purple Loosestrife,1,117
+7/3/2026,CR,C,"11,2","C11,2",11,2,Sensitive Fern,4,60
+7/3/2026,CR,C,"11,2","C11,2",11,2,Tall Goldenrod,3,128
+7/3/2026,CR,C,"11,2","C11,2",11,2,Interrupted Fern,3,30
+7/3/2026,CR,C,"11,2","C11,2",11,2,Quackgrass,8,50
+7/3/2026,CR,C,"11,3","C11,3",11,3,Daikon Radish,7,6
+7/3/2026,CR,C,"11,3","C11,3",11,3,Quackgrass,8,54
+7/3/2026,CR,C,"11,3","C11,3",11,3,Purple Loosestrife,8,109
+7/3/2026,CR,C,"11,3","C11,3",11,3,Tall Goldenrod,1,106
+7/3/2026,CR,C,"11,3","C11,3",11,3,Sensitive Fern,6,55
+7/3/2026,CR,C,"11,4","C11,4",11,4,Daikon Radish,6,6
+7/3/2026,CR,C,"11,4","C11,4",11,4,Bedstraw,30,64
+7/3/2026,CR,C,"11,4","C11,4",11,4,Sensitive Fern,3,48
+7/3/2026,CR,C,"11,4","C11,4",11,4,Tall Goldenrod,4,158
+7/3/2026,CR,C,"11,4","C11,4",11,4,Quackgrass,10,36
+7/3/2026,CR,C,"11,5","C11,5",11,5,Daikon Radish,8,5
+7/3/2026,CR,C,"11,5","C11,5",11,5,Bedstraw,7,46
+7/3/2026,CR,C,"11,5","C11,5",11,5,Purple Loosestrife,7,68
+7/3/2026,CR,C,"11,5","C11,5",11,5,Common Bent,10,66
+7/3/2026,CR,C,"11,6","C11,6",11,6,Tall Goldenrod,2,142
+7/3/2026,CR,C,"11,6","C11,6",11,6,Sensitive Fern,6,66
+7/3/2026,CR,C,"11,6","C11,6",11,6,Bedstraw,5,51
+7/3/2026,CR,C,"11,6","C11,6",11,6,Quackgrass,10,49
+7/3/2026,CR,C,"11,7","C11,7",11,7,Oregano,8,21
+7/3/2026,CR,C,"11,7","C11,7",11,7,Tall Goldenrod,6,123
+7/3/2026,CR,C,"11,7","C11,7",11,7,Sensitive Fern,6,60
+7/3/2026,CR,C,"11,7","C11,7",11,7,Daikon Radish,7,8
+7/3/2026,CR,C,"11,7","C11,7",11,7,Chive,3,23
+7/3/2026,CR,C,"11,8","C11,8",11,8,Oregano,4,26
+7/3/2026,CR,C,"11,8","C11,8",11,8,Daikon Radish,10,8
+7/3/2026,CR,C,"11,8","C11,8",11,8,Tall Goldenrod,13,96
+7/3/2026,CR,C,"11,8","C11,8",11,8,Bedstraw,3,13
+7/3/2026,CR,C,"11,9","C11,9",11,9,Daikon Radish,7,6
+7/3/2026,CR,C,"11,9","C11,9",11,9,Tall Goldenrod,12,104
+7/3/2026,CR,C,"11,9","C11,9",11,9,Bedstraw,1,47
+7/3/2026,CR,C,"11,9","C11,9",11,9,Sulphur Cinquefoil,1,12
+7/3/2026,CR,C,"11,10","C11,10",11,10,Daikon Radish,15,8
+7/3/2026,CR,C,"11,10","C11,10",11,10,Sulphur Cinquefoil,1,31
+7/3/2026,CR,C,"11,10","C11,10",11,10,Tall Goldenrod,1,112
+7/3/2026,CR,C,"11,10","C11,10",11,10,Sensitive Fern,3,32
+7/3/2026,CR,C,"11,10","C11,10",11,10,Bedstraw,10,28
+7/3/2026,CR,C,"11,11","C11,11",11,11,Daikon Radish,25,10
+7/3/2026,CR,C,"11,11","C11,11",11,11,Sulphur Cinquefoil,1,15
+7/3/2026,CR,C,"11,11","C11,11",11,11,Sensitive Fern,6,27
+7/3/2026,CR,C,"11,11","C11,11",11,11,Bedstraw,15,41
+7/3/2026,CR,C,"11,12","C11,12",11,12,Daikon Radish,2,9
+7/3/2026,CR,C,"11,12","C11,12",11,12,Sensitive Fern,4,37
+7/3/2026,CR,C,"11,12","C11,12",11,12,Staghorn Sumac,1,28
+7/3/2026,CR,C,"11,12","C11,12",11,12,Purple Vetch,1,13
+7/3/2026,CR,C,"11,12","C11,12",11,12,Quackgrass,3,43
+7/3/2026,CR,C,"11,12","C11,12",11,12,Blunt Broom Sedge,20,34
+7/3/2026,CR,C,"11,12","C11,12",11,12,Horsetail,1,15
+7/3/2026,CR,C,"11,13","C11,13",11,13,Oregano,15,56
+7/3/2026,CR,C,"11,13","C11,13",11,13,Chive,30,14
+7/3/2026,CR,C,"11,13","C11,13",11,13,Daikon Radish,15,7
+7/3/2026,CR,C,"11,13","C11,13",11,13,Tall Goldenrod,5,128
+7/3/2026,CR,C,"11,13","C11,13",11,13,Purple Vetch,2,49
+7/3/2026,CR,C,"11,13","C11,13",11,13,Lesser Stitchwort,2,40
+7/3/2026,CR,C,"11,13","C11,13",11,13,Horsetail,1,14
+7/3/2026,CR,C,"11,14","C11,14",11,14,Oregano,8,50
+7/3/2026,CR,C,"11,14","C11,14",11,14,Daikon Radish,20,6
+7/3/2026,CR,C,"11,14","C11,14",11,14,Quackgrass,10,83
+7/3/2026,CR,C,"11,14","C11,14",11,14,Lesser Stitchwort,5,22
+7/3/2026,CR,C,"11,14","C11,14",11,14,Bedstraw,4,58
+7/3/2026,CR,C,"11,15","C11,15",11,15,Daikon Radish,15,9
+7/3/2026,CR,C,"11,15","C11,15",11,15,Bedstraw,33,54
+7/3/2026,CR,C,"11,15","C11,15",11,15,Quackgrass,30,44
+7/3/2026,CR,C,"11,15","C11,15",11,15,Clammy Groundcherry,2,19
+7/3/2026,CR,C,"11,15","C11,15",11,15,Horsetail,1,11
+7/3/2026,OS,C,"12,0","C12,0",12,0,Daikon Radish,7,12
+7/3/2026,OS,C,"12,0","C12,0",12,0,Giant Goldenrod,5,87
+7/3/2026,OS,C,"12,0","C12,0",12,0,Sensitive Fern,6,77
+7/3/2026,OS,C,"12,0","C12,0",12,0,Purple Loosestrife,1,82
+7/3/2026,OS,C,"12,0","C12,0",12,0,Blunt Broom Sedge,1,55
+7/3/2026,OS,C,"12,0","C12,0",12,0,Marsh Fern,36,79
+7/3/2026,OS,C,"12,0","C12,0",12,0,Common Cinquefoil,1,10
+7/3/2026,OS,C,"12,1","C12,1",12,1,Daikon Radish,15,9
+7/3/2026,OS,C,"12,1","C12,1",12,1,Tall Goldenrod,2,81
+7/3/2026,OS,C,"12,1","C12,1",12,1,Purple Loosestrife,2,76
+7/3/2026,OS,C,"12,1","C12,1",12,1,Quackgrass,3,38
+7/3/2026,OS,C,"12,1","C12,1",12,1,Marsh Fern,5,31
+7/3/2026,OS,C,"12,1","C12,1",12,1,Sensitive Fern,5,13
+7/3/2026,OS,C,"12,2","C12,2",12,2,Chive,5,40
+7/3/2026,OS,C,"12,2","C12,2",12,2,Daikon Radish,11,7
+7/3/2026,OS,C,"12,2","C12,2",12,2,Tall Goldenrod,2,102
+7/3/2026,OS,C,"12,2","C12,2",12,2,Purple Loosestrife,1,93
+7/3/2026,OS,C,"12,2","C12,2",12,2,Marsh Fern,9,65
+7/3/2026,OS,C,"12,2","C12,2",12,2,Bedstraw,3,32
+7/3/2026,OS,C,"12,2","C12,2",12,2,Quackgrass,5,61
+7/3/2026,OS,C,"12,2","C12,2",12,2,Sensitive Fern,8,62
+7/3/2026,OS,C,"12,2","C12,2",12,2,Blunt Broom Sedge,2,35
+7/3/2026,OS,C,"12,3","C12,3",12,3,Daikon Radish,11,10
+7/3/2026,OS,C,"12,3","C12,3",12,3,Cinnamon Fern,6,85
+7/3/2026,OS,C,"12,3","C12,3",12,3,Tall Goldenrod,3,126
+7/3/2026,OS,C,"12,3","C12,3",12,3,Bedstraw,8,39
+7/3/2026,OS,C,"12,3","C12,3",12,3,Quackgrass,15,50
+7/3/2026,OS,C,"12,3","C12,3",12,3,Purple Loosestrife,2,81
+7/3/2026,OS,C,"12,4","C12,4",12,4,Daikon Radish,20,14
+7/3/2026,OS,C,"12,4","C12,4",12,4,Purple Loosestrife,5,49
+7/3/2026,OS,C,"12,4","C12,4",12,4,Sensitive Fern,4,68
+7/3/2026,OS,C,"12,4","C12,4",12,4,Quackgrass,25,52
+7/3/2026,OS,C,"12,4","C12,4",12,4,Soft Rush,11,34
+7/3/2026,OS,C,"12,4","C12,4",12,4,Bedstraw,3,19
+7/3/2026,OS,C,"12,5","C12,5",12,5,Daikon Radish,8,9
+7/3/2026,OS,C,"12,5","C12,5",12,5,Tall Goldenrod,2,107
+7/3/2026,OS,C,"12,5","C12,5",12,5,Purple Loosestrife,3,104
+7/3/2026,OS,C,"12,5","C12,5",12,5,Sensitive Fern,2,58
+7/3/2026,OS,C,"12,5","C12,5",12,5,Interrupted Fern,1,61
+7/3/2026,OS,C,"12,5","C12,5",12,5,Quackgrass,10,67
+7/3/2026,OS,C,"12,5","C12,5",12,5,Bedstraw,4,19
+7/3/2026,OS,C,"12,6","C12,6",12,6,Daikon Radish,11,9
+7/3/2026,OS,C,"12,6","C12,6",12,6,Quackgrass,35,85
+7/3/2026,OS,C,"12,6","C12,6",12,6,Sensitive Fern,4,72
+7/3/2026,OS,C,"12,6","C12,6",12,6,Purple Loosestrife,2,81
+7/3/2026,OS,C,"12,6","C12,6",12,6,Tall Goldenrod,3,111
+7/3/2026,OS,C,"12,6","C12,6",12,6,Cinnamon Fern,2,56
+7/3/2026,OS,C,"12,7","C12,7",12,7,Oregano,3,14
+7/3/2026,OS,C,"12,7","C12,7",12,7,Daikon Radish,8,11
+7/3/2026,OS,C,"12,7","C12,7",12,7,Tall Goldenrod,10,94
+7/3/2026,OS,C,"12,7","C12,7",12,7,Bedstraw,11,46
+7/3/2026,OS,C,"12,7","C12,7",12,7,Sensitive Fern,9,70
+7/3/2026,OS,C,"12,7","C12,7",12,7,Purple Loosestrife,2,69
+7/3/2026,OS,C,"12,7","C12,7",12,7,Quackgrass,3,58
+7/3/2026,OS,C,"12,8","C12,8",12,8,Oregano,5,19
+7/3/2026,OS,C,"12,8","C12,8",12,8,Daikon Radish,11,9
+7/3/2026,OS,C,"12,8","C12,8",12,8,Tall Goldenrod,5,109
+7/3/2026,OS,C,"12,8","C12,8",12,8,Sensitive Fern,11,71
+7/3/2026,OS,C,"12,8","C12,8",12,8,Bedstraw,12,43
+7/3/2026,OS,C,"12,8","C12,8",12,8,Horsetail,1,26
+7/3/2026,OS,C,"12,9","C12,9",12,9,Daikon Radish,41,14
+7/3/2026,OS,C,"12,9","C12,9",12,9,Cinnamon Fern,3,78
+7/3/2026,OS,C,"12,9","C12,9",12,9,Sensitive Fern,4,49
+7/3/2026,OS,C,"12,9","C12,9",12,9,Tall Goldenrod,9,127
+7/3/2026,OS,C,"12,9","C12,9",12,9,Bedstraw,4,5
+7/3/2026,OS,C,"12,10","C12,10",12,10,Daikon Radish,2,6
+7/3/2026,OS,C,"12,10","C12,10",12,10,Tall Goldenrod,11,106
+7/3/2026,OS,C,"12,10","C12,10",12,10,Ticklegrass,1,39
+7/3/2026,OS,C,"12,11","C12,11",12,11,Oregano,3,19
+7/3/2026,OS,C,"12,11","C12,11",12,11,Daikon Radish,13,12
+7/3/2026,OS,C,"12,11","C12,11",12,11,Staghorn Sumac,1,91
+7/3/2026,OS,C,"12,11","C12,11",12,11,Tall Goldenrod,5,106
+7/3/2026,OS,C,"12,11","C12,11",12,11,Bedstraw,3,26
+7/3/2026,OS,C,"12,11","C12,11",12,11,Sensitive Fern,9,34
+7/3/2026,OS,C,"12,11","C12,11",12,11,Purple Loosestrife,2,90
+7/3/2026,OS,C,"12,11","C12,11",12,11,Quackgrass,2,63
+7/3/2026,OS,C,"12,12","C12,12",12,12,Daikon Radish,2,4
+7/3/2026,OS,C,"12,12","C12,12",12,12,Tall Goldenrod,3,104
+7/3/2026,OS,C,"12,12","C12,12",12,12,Quackgrass,45,46
+7/3/2026,OS,C,"12,12","C12,12",12,12,Bedstraw,24,40
+7/3/2026,OS,C,"12,12","C12,12",12,12,Sensitive Fern,2,17
+7/3/2026,OS,C,"12,12","C12,12",12,12,Purple Vetch,1,32
+7/3/2026,OS,C,"12,12","C12,12",12,12,Purple Loosestrife,1,24
+7/3/2026,OS,C,"12,12","C12,12",12,12,Horsetail,1,43
+7/3/2026,OS,C,"12,13","C12,13",12,13,Oregano,23,49
+7/3/2026,OS,C,"12,13","C12,13",12,13,Daikon Radish,10,11
+7/3/2026,OS,C,"12,13","C12,13",12,13,Staghorn Sumac,1,81
+7/3/2026,OS,C,"12,13","C12,13",12,13,Clammy Groundcherry,1,36
+7/3/2026,OS,C,"12,13","C12,13",12,13,Bedstraw,5,27
+7/3/2026,OS,C,"12,13","C12,13",12,13,Tall Goldenrod,3,143
+7/3/2026,OS,C,"12,13","C12,13",12,13,Blunt Broom Sedge,10,29
+7/3/2026,OS,C,"12,13","C12,13",12,13,Quackgrass,15,54
+7/3/2026,OS,C,"12,14","C12,14",12,14,Oregano,39,62
+7/3/2026,OS,C,"12,14","C12,14",12,14,Daikon Radish,18,8
+7/3/2026,OS,C,"12,14","C12,14",12,14,Clammy Groundcherry,2,37
+7/3/2026,OS,C,"12,14","C12,14",12,14,Chive,3,46
+7/3/2026,OS,C,"12,14","C12,14",12,14,Quackgrass,26,7
+7/3/2026,OS,C,"12,14","C12,14",12,14,Purple Vetch,1,50
+7/3/2026,OS,C,"12,14","C12,14",12,14,Bedstraw,3,12
+7/3/2026,OS,C,"12,15","C12,15",12,15,Daikon Radish,13,9
+7/3/2026,OS,C,"12,15","C12,15",12,15,Quackgrass,28,66
+7/3/2026,OS,C,"12,15","C12,15",12,15,Bedstraw,27,46
+7/3/2026,OS,C,"12,15","C12,15",12,15,Clammy Groundcherry,2,32
+7/3/2026,EP,C,"13,0","C13,0",13,0,Cinnamon Fern,17,130
+7/3/2026,EP,C,"13,0","C13,0",13,0,Sensitive Fern,9,11
+7/3/2026,EP,C,"13,0","C13,0",13,0,Daikon Radish,2,4
+7/3/2026,EP,C,"13,1","C13,1",13,1,Daikon Radish,3,5
+7/3/2026,EP,C,"13,1","C13,1",13,1,Sensitive Fern,15,15
+7/3/2026,EP,C,"13,1","C13,1",13,1,Cinnamon Fern,7,48
+7/3/2026,EP,C,"13,1","C13,1",13,1,Quackgrass,30,67
+7/3/2026,EP,C,"13,1","C13,1",13,1,Purple Loosestrife,2,85
+7/3/2026,EP,C,"13,2","C13,2",13,2,Sensitive Fern,10,60
+7/3/2026,EP,C,"13,2","C13,2",13,2,Giant Goldenrod,1,92
+7/3/2026,EP,C,"13,2","C13,2",13,2,Sensitive Fern,1,80
+7/3/2026,EP,C,"13,2","C13,2",13,2,Cinnamon Fern,5,65
+7/3/2026,EP,C,"13,3","C13,3",13,3,Daikon Radish,20,5
+7/3/2026,EP,C,"13,3","C13,3",13,3,Cinnamon Fern,20,100
+7/3/2026,EP,C,"13,3","C13,3",13,3,Tall Goldenrod,1,82
+7/3/2026,EP,C,"13,4","C13,4",13,4,Daikon Radish,1,6
+7/3/2026,EP,C,"13,4","C13,4",13,4,Giant Goldenrod,11,129
+7/3/2026,EP,C,"13,4","C13,4",13,4,Sensitive Fern,6,12
+7/3/2026,EP,C,"13,4","C13,4",13,4,Cinnamon Fern,3,53
+7/3/2026,EP,C,"13,5","C13,5",13,5,Daikon Radish,6,3
+7/3/2026,EP,C,"13,5","C13,5",13,5,Sensitive Fern,5,48
+7/3/2026,EP,C,"13,5","C13,5",13,5,Tall Goldenrod,5,128
+7/3/2026,EP,C,"13,5","C13,5",13,5,Quackgrass,20,19
+7/3/2026,EP,C,"13,6","C13,6",13,6,Oregano,6,36
+7/3/2026,EP,C,"13,6","C13,6",13,6,Bedstraw,8,42
+7/3/2026,EP,C,"13,6","C13,6",13,6,Daikon Radish,15,5
+7/3/2026,EP,C,"13,6","C13,6",13,6,Tall Goldenrod,4,103
+7/3/2026,EP,C,"13,6","C13,6",13,6,Quackgrass,25,67
+7/3/2026,EP,C,"13,7","C13,7",13,7,Daikon Radish,12,3
+7/3/2026,EP,C,"13,7","C13,7",13,7,Tall Goldenrod,4,105
+7/3/2026,EP,C,"13,7","C13,7",13,7,Purple Loosestrife,2,108
+7/3/2026,EP,C,"13,7","C13,7",13,7,Bedstraw,3,25
+7/3/2026,EP,C,"13,7","C13,7",13,7,Ticklegrass,50,17
+7/3/2026,EP,C,"13,7","C13,7",13,7,Sensitive Fern,5,59
+7/3/2026,EP,C,"13,7","C13,7",13,7,Quackgrass,15,67
+7/3/2026,EP,C,"13,8","C13,8",13,8,Daikon Radish,17,4
+7/3/2026,EP,C,"13,8","C13,8",13,8,Quackgrass,1,20
+7/3/2026,EP,C,"13,8","C13,8",13,8,Tall Goldenrod,6,84
+7/3/2026,EP,C,"13,8","C13,8",13,8,Purple Loosestrife,5,94
+7/3/2026,EP,C,"13,8","C13,8",13,8,Sensitive Fern,4,78
+7/3/2026,EP,C,"13,9","C13,9",13,9,Tall Goldenrod,7,110
+7/3/2026,EP,C,"13,9","C13,9",13,9,Sensitive Fern,3,87
+7/3/2026,EP,C,"13,9","C13,9",13,9,Daikon Radish,10,2
+7/3/2026,EP,C,"13,9","C13,9",13,9,Oregano,4,15
+7/3/2026,EP,C,"13,9","C13,9",13,9,Bedstraw,5,10
+7/3/2026,EP,C,"13,10","C13,10",13,10,Daikon Radish,8,12
+7/3/2026,EP,C,"13,10","C13,10",13,10,Sensitive Fern,6,31
+7/3/2026,EP,C,"13,10","C13,10",13,10,Marsh Fern,15,33
+7/3/2026,EP,C,"13,11","C13,11",13,11,Daikon Radish,4,5
+7/3/2026,EP,C,"13,11","C13,11",13,11,Sensitive Fern,6,74
+7/3/2026,EP,C,"13,11","C13,11",13,11,Sulphur Cinquefoil,1,22
+7/3/2026,EP,C,"13,11","C13,11",13,11,Tall Goldenrod,4,127
+7/3/2026,EP,C,"13,12","C13,12",13,12,Oregano,30,54
+7/3/2026,EP,C,"13,12","C13,12",13,12,Bedstraw,10,28
+7/3/2026,EP,C,"13,12","C13,12",13,12,Quackgrass,20,32
+7/3/2026,EP,C,"13,12","C13,12",13,12,Daikon Radish,10,3
+7/3/2026,EP,C,"13,12","C13,12",13,12,Purple Vetch,1,42
+7/3/2026,EP,C,"13,12","C13,12",13,12,Horsetail,2,32
+7/3/2026,EP,C,"13,13","C13,13",13,13,Daikon Radish,14,8
+7/3/2026,EP,C,"13,13","C13,13",13,13,Blunt Broom Sedge,15,46
+7/3/2026,EP,C,"13,13","C13,13",13,13,Bedstraw,5,46
+7/3/2026,EP,C,"13,13","C13,13",13,13,Quackgrass,50,75
+7/3/2026,EP,C,"13,13","C13,13",13,13,Lesser Stitchwort,2,33
+7/3/2026,EP,C,"13,13","C13,13",13,13,Staghorn Sumac,1,85
+7/3/2026,EP,C,"13,14","C13,14",13,14,Tall Goldenrod,2,132
+7/3/2026,EP,C,"13,14","C13,14",13,14,Oregano,11,57
+7/3/2026,EP,C,"13,14","C13,14",13,14,Daikon Radish,3,7
+7/3/2026,EP,C,"13,14","C13,14",13,14,Sulphur Cinquefoil,3,5
+7/3/2026,EP,C,"13,14","C13,14",13,14,Lesser Stitchwort,3,33
+7/3/2026,EP,C,"13,14","C13,14",13,14,Ticklegrass,30,32
+7/3/2026,EP,C,"13,14","C13,14",13,14,Quackgrass,10,54
+7/3/2026,EP,C,"13,15","C13,15",13,15,Purple Loosestrife,4,103
+7/3/2026,EP,C,"13,15","C13,15",13,15,Bedstraw,12,38
+7/3/2026,EP,C,"13,15","C13,15",13,15,Ticklegrass,75,31
+7/3/2026,EP,C,"13,15","C13,15",13,15,Daikon Radish,10,6
+7/3/2026,EP,C,"13,15","C13,15",13,15,Oregano,7,30
+7/3/2026,EP,C,"13,15","C13,15",13,15,Clammy Groundcherry,2,44
+7/3/2026,EP,C,"13,15","C13,15",13,15,Quackgrass,10,26
+7/3/2026,EP,C,"14,0","C14,0",14,0,Giant Goldenrod,7,114
+7/3/2026,EP,C,"14,0","C14,0",14,0,Daikon Radish,5,5
+7/3/2026,EP,C,"14,0","C14,0",14,0,Sensitive Fern,2,17
+7/3/2026,EP,C,"14,0","C14,0",14,0,Cinnamon Fern,14,61
+7/3/2026,EP,C,"14,1","C14,1",14,1,Cinnamon Fern,6,77
+7/3/2026,EP,C,"14,1","C14,1",14,1,Tall Goldenrod,9,113
+7/3/2026,EP,C,"14,1","C14,1",14,1,Sensitive Fern,3,60
+7/3/2026,EP,C,"14,1","C14,1",14,1,Daikon Radish,2,5
+7/3/2026,EP,C,"14,1","C14,1",14,1,Purple Loosestrife,3,108
+7/3/2026,EP,C,"14,2","C14,2",14,2,Cinnamon Fern,6,42
+7/3/2026,EP,C,"14,2","C14,2",14,2,Sensitive Fern,7,47
+7/3/2026,EP,C,"14,2","C14,2",14,2,Giant Goldenrod,3,99
+7/3/2026,EP,C,"14,2","C14,2",14,2,Path Rush,20,38
+7/3/2026,EP,C,"14,3","C14,3",14,3,Daikon Radish,15,7
+7/3/2026,EP,C,"14,3","C14,3",14,3,Purple Loosestrife,5,67
+7/3/2026,EP,C,"14,3","C14,3",14,3,Giant Goldenrod,1,69
+7/3/2026,EP,C,"14,3","C14,3",14,3,Sensitive Fern,5,25
+7/3/2026,EP,C,"14,3","C14,3",14,3,Quackgrass,8,59
+7/3/2026,EP,C,"14,4","C14,4",14,4,Oregano,2,8
+7/3/2026,EP,C,"14,4","C14,4",14,4,Daikon Radish,2,6
+7/3/2026,EP,C,"14,4","C14,4",14,4,Cinnamon Fern,1,35
+7/3/2026,EP,C,"14,4","C14,4",14,4,Sensitive Fern,7,59
+7/3/2026,EP,C,"14,4","C14,4",14,4,Tall Goldenrod,1,82
+7/3/2026,EP,C,"14,4","C14,4",14,4,Purple Loosestrife,1,63
+7/3/2026,EP,C,"14,5","C14,5",14,5,Tall Goldenrod,10,107
+7/3/2026,EP,C,"14,5","C14,5",14,5,Daikon Radish,11,8
+7/3/2026,EP,C,"14,5","C14,5",14,5,Sensitive Fern,1,9
+7/3/2026,EP,C,"14,5","C14,5",14,5,Quackgrass,5,31
+7/3/2026,EP,C,"14,6","C14,6",14,6,Purple Loosestrife,6,89
+7/3/2026,EP,C,"14,6","C14,6",14,6,Tall Goldenrod,5,62
+7/3/2026,EP,C,"14,6","C14,6",14,6,Quackgrass,65,81
+7/3/2026,EP,C,"14,6","C14,6",14,6,Oregano,20,36
+7/3/2026,EP,C,"14,6","C14,6",14,6,Daikon Radish,8,3
+7/3/2026,EP,C,"14,6","C14,6",14,6,Sensitive Fern,2,13
+7/3/2026,EP,C,"14,7","C14,7",14,7,Sensitive Fern,7,71
+7/3/2026,EP,C,"14,7","C14,7",14,7,Quackgrass,30,84
+7/3/2026,EP,C,"14,7","C14,7",14,7,Purple Loosestrife,1,37
+7/3/2026,EP,C,"14,7","C14,7",14,7,Daikon Radish,6,3
+7/3/2026,EP,C,"14,8","C14,8",14,8,Daikon Radish,3,5
+7/3/2026,EP,C,"14,8","C14,8",14,8,Tall Goldenrod,4,122
+7/3/2026,EP,C,"14,8","C14,8",14,8,Purple Loosestrife,2,80
+7/3/2026,EP,C,"14,8","C14,8",14,8,Sensitive Fern,6,60
+7/3/2026,EP,C,"14,8","C14,8",14,8,Quackgrass,3,39
+7/3/2026,EP,C,"14,8","C14,8",14,8,Cinnamon Fern,1,24
+7/3/2026,EP + CR,C,"14,9","C14,9",14,9,Oregano,27,34
+7/3/2026,EP + CR,C,"14,9","C14,9",14,9,Daikon Radish,4,6
+7/3/2026,EP + CR,C,"14,9","C14,9",14,9,Sensitive Fern,4,62
+7/3/2026,EP + CR,C,"14,10","C14,10",14,10,Daikon Radish,17,6
+7/3/2026,EP + CR,C,"14,10","C14,10",14,10,Tall Goldenrod,6,123
+7/3/2026,EP + CR,C,"14,11","C14,11",14,11,Daikon Radish,7,5
+7/3/2026,EP + CR,C,"14,11","C14,11",14,11,Sensitive Fern,6,61
+7/3/2026,EP + CR,C,"14,11","C14,11",14,11,Bedstraw,5,30
+7/3/2026,EP + CR,C,"14,11","C14,11",14,11,Tall Goldenrod,2,119
+7/3/2026,EP + CR,C,"14,12","C14,12",14,12,Oregano,23,45
+7/3/2026,EP + CR,C,"14,12","C14,12",14,12,Daikon Radish,15,4
+7/3/2026,EP + CR,C,"14,12","C14,12",14,12,Tall Goldenrod,1,101
+7/3/2026,EP + CR,C,"14,12","C14,12",14,12,Bedstraw,6,43
+7/3/2026,EP + CR,C,"14,12","C14,12",14,12,Sensitive Fern,2,28
+7/3/2026,EP + CR,C,"14,13","C14,13",14,13,Daikon Radish,16,7
+7/3/2026,EP + CR,C,"14,13","C14,13",14,13,Bedstraw,2,13
+7/3/2026,EP + CR,C,"14,13","C14,13",14,13,Sensitive Fern,3,21
+7/3/2026,EP + CR,C,"14,13","C14,13",14,13,Tall Goldenrod,2,88
+7/3/2026,EP + CR,C,"14,13","C14,13",14,13,Blunt Broom Sedge,30,48
+7/3/2026,EP + CR,C,"14,13","C14,13",14,13,Quackgrass,10,54
+7/3/2026,EP + CR,C,"14,14","C14,14",14,14,Daikon Radish,43,9
+7/3/2026,EP + CR,C,"14,14","C14,14",14,14,Tall Goldenrod,4,156
+7/3/2026,EP + CR,C,"14,14","C14,14",14,14,Purple Vetch,3,46
+7/3/2026,EP + CR,C,"14,14","C14,14",14,14,Ticklegrass,35,32
+7/3/2026,EP + CR,C,"14,14","C14,14",14,14,Quackgrass,10,65
+7/3/2026,OS,C,"14,15","C14,15",14,15,Oregano,10,30
+7/3/2026,OS,C,"14,15","C14,15",14,15,Daikon Radish,41,11
+7/3/2026,OS,C,"14,15","C14,15",14,15,Tall Goldenrod,21,159
+7/3/2026,OS,C,"14,15","C14,15",14,15,Sulphur Cinquefoil,2,87
+7/3/2026,OS,C,"14,15","C14,15",14,15,Quackgrass,7,86
+7/3/2026,OS,C,"14,15","C14,15",14,15,Bedstraw,6,41
+7/3/2026,CR,C,"15,0","C15,0",15,0,Daikon Radish,13,9
+7/3/2026,CR,C,"15,0","C15,0",15,0,Interrupted Fern,17,50
+7/3/2026,CR,C,"15,0","C15,0",15,0,Purple Loosestrife,4,76
+7/3/2026,CR,C,"15,0","C15,0",15,0,Quackgrass,10,42
+7/3/2026,CR,C,"15,1","C15,1",15,1,Daikon Radish,3,4
+7/3/2026,CR,C,"15,1","C15,1",15,1,Giant Goldenrod,4,106
+7/3/2026,CR,C,"15,1","C15,1",15,1,Sensitive Fern,3,17
+7/3/2026,CR,C,"15,1","C15,1",15,1,Interrupted Fern,8,33
+7/3/2026,CR,C,"15,1","C15,1",15,1,Purple Loosestrife,2,67
+7/3/2026,CR,C,"15,2","C15,2",15,2,Daikon Radish,4,4
+7/3/2026,CR,C,"15,2","C15,2",15,2,Interrupted Fern,11,56
+7/3/2026,CR,C,"15,2","C15,2",15,2,Sensitive Fern,12,52
+7/3/2026,CR,C,"15,2","C15,2",15,2,Quackgrass,3,52
+7/3/2026,CR,C,"15,3","C15,3",15,3,Daikon Radish,2,3
+7/3/2026,CR,C,"15,3","C15,3",15,3,Sensitive Fern,13,79
+7/3/2026,CR,C,"15,3","C15,3",15,3,Interrupted Fern,4,55
+7/3/2026,CR,C,"15,3","C15,3",15,3,Bedstraw,1,8
+7/3/2026,CR,C,"15,3","C15,3",15,3,Tall Goldenrod,1,116
+7/3/2026,CR,C,"15,4","C15,4",15,4,Daikon Radish,5,4
+7/3/2026,CR,C,"15,4","C15,4",15,4,Northern Lady Fern,12,83
+7/3/2026,CR,C,"15,4","C15,4",15,4,Sensitive Fern,13,39
+7/3/2026,CR,C,"15,4","C15,4",15,4,Purple Loosestrife,1,27
+7/3/2026,CR,C,"15,4","C15,4",15,4,Quackgrass,7,85
+7/3/2026,CR,C,"15,5","C15,5",15,5,Daikon Radish,14,9
+7/3/2026,CR,C,"15,5","C15,5",15,5,Sensitive Fern,7,57
+7/3/2026,CR,C,"15,5","C15,5",15,5,Purple Loosestrife,2,60
+7/3/2026,CR,C,"15,5","C15,5",15,5,Riverbank Grape,1,39
+7/3/2026,CR,C,"15,5","C15,5",15,5,Tall Goldenrod,1,99
+7/3/2026,CR,C,"15,5","C15,5",15,5,Quackgrass,5,39
+7/3/2026,EP,C,"15,6","C15,6",15,6,Sensitive Fern,3,34
+7/3/2026,EP,C,"15,6","C15,6",15,6,Tall Goldenrod,1,116
+7/3/2026,EP,C,"15,6","C15,6",15,6,Quackgrass,9,70
+7/3/2026,EP,C,"15,6","C15,6",15,6,Path Rush,10,12
+7/3/2026,EP,C,"15,6","C15,6",15,6,Blunt Broom Sedge,15,16
+7/3/2026,EP,C,"15,6","C15,6",15,6,Daikon Radish,9,6
+7/3/2026,EP,C,"15,6","C15,6",15,6,Purple Loosestrife,2,29
+7/3/2026,OS,C,"15,7","C15,7",15,7,Oregano,4,25
+7/3/2026,OS,C,"15,7","C15,7",15,7,Daikon Radish,6,5
+7/3/2026,OS,C,"15,7","C15,7",15,7,Purple Loosestrife,7,91
+7/3/2026,OS,C,"15,7","C15,7",15,7,Sensitive Fern,7,75
+7/3/2026,OS,C,"15,7","C15,7",15,7,Oval Sedge,24,17
+7/3/2026,OS,C,"15,7","C15,7",15,7,Quackgrass,6,95
+7/3/2026,OS,C,"15,7","C15,7",15,7,Path Rush,26,42
+7/3/2026,OS,C,"15,7","C15,7",15,7,Bedstraw,4,22
+7/3/2026,OS,C,"15,7","C15,7",15,7,Common Bent,2,96
+7/3/2026,OS,C,"15,7","C15,7",15,7,Wrinkleleaf Goldenrod,1,57
+7/3/2026,OS,C,"15,7","C15,7",15,7,Climbing Nightshade,1,80
+7/3/2026,EP,C,"15,8","C15,8",15,8,Daikon Radish,9,6
+7/3/2026,EP,C,"15,8","C15,8",15,8,Sensitive Fern,9,34
+7/3/2026,EP,C,"15,8","C15,8",15,8,Tall Goldenrod,6,94
+7/3/2026,EP,C,"15,8","C15,8",15,8,Purple Loosestrife,2,43
+7/3/2026,EP,C,"15,8","C15,8",15,8,Blunt Broom Sedge,15,21
+7/3/2026,EP,C,"15,8","C15,8",15,8,Oregano,8,12
+7/3/2026,OS,C,"15,9","C15,9",15,9,Daikon Radish,11,6
+7/3/2026,OS,C,"15,9","C15,9",15,9,Lupine,1,96
+7/3/2026,OS,C,"15,9","C15,9",15,9,Wrinkleleaf Goldenrod,2,72
+7/3/2026,OS,C,"15,9","C15,9",15,9,Purple Loosestrife,2,108
+7/3/2026,OS,C,"15,9","C15,9",15,9,Sensitive Fern,4,34
+7/3/2026,OS,C,"15,9","C15,9",15,9,Bedstraw,3,5
+7/3/2026,EP,C,"15,10","C15,10",15,10,Daikon Radish,2,4
+7/3/2026,EP,C,"15,10","C15,10",15,10,Sensitive Fern,3,6
+7/3/2026,EP,C,"15,10","C15,10",15,10,Bedstraw,2,32
+7/3/2026,EP,C,"15,10","C15,10",15,10,Tall Goldenrod,6,115
+7/3/2026,EP,C,"15,11","C15,11",15,11,Tall Goldenrod,9,111
+7/3/2026,EP,C,"15,11","C15,11",15,11,Sensitive Fern,7,41
+7/3/2026,EP,C,"15,11","C15,11",15,11,Daikon Radish,5,6
+7/3/2026,EP,C,"15,11","C15,11",15,11,Bedstraw,6,31
+7/3/2026,EP,C,"15,11","C15,11",15,11,Purple Loosestrife,1,100
+7/3/2026,OS,C,"15,12","C15,12",15,12,Daikon Radish,3,8
+7/3/2026,OS,C,"15,12","C15,12",15,12,Wrinkleleaf Goldenrod,6,99
+7/3/2026,OS,C,"15,12","C15,12",15,12,Tall Goldenrod,1,119
+7/3/2026,OS,C,"15,12","C15,12",15,12,Sensitive Fern,7,33
+7/3/2026,EP,C,"15,13","C15,13",15,13,Daikon Radish,3,0
+7/3/2026,EP,C,"15,13","C15,13",15,13,Tall Goldenrod,6,110
+7/3/2026,EP,C,"15,13","C15,13",15,13,Bedstraw,4,32
+7/3/2026,EP,C,"15,13","C15,13",15,13,Sensitive Fern,4,72
+7/3/2026,EP,C,"15,13","C15,13",15,13,Sulphur Cinquefoil,1,12
+7/3/2026,OS,C,"15,14","C15,14",15,14,Oregano,36,42
+7/3/2026,OS,C,"15,14","C15,14",15,14,Daikon Radish,8,6
+7/3/2026,OS,C,"15,14","C15,14",15,14,Chive,4,43
+7/3/2026,OS,C,"15,14","C15,14",15,14,Tall Goldenrod,2,106
+7/3/2026,OS,C,"15,14","C15,14",15,14,Purple Loosestrife,2,71
+7/3/2026,OS,C,"15,14","C15,14",15,14,Quackgrass,6,49
+7/3/2026,OS,C,"15,14","C15,14",15,14,Common Cinquefoil,1,21
+7/3/2026,OS,C,"15,14","C15,14",15,14,Bedstraw,1,6
+7/3/2026,OS,C,"15,14","C15,14",15,14,Smooth Vetch,2,22
+7/3/2026,OS,C,"15,15","C15,15",15,15,Daikon Radish,16,9
+7/3/2026,OS,C,"15,15","C15,15",15,15,Oregano,2,44
+7/3/2026,OS,C,"15,15","C15,15",15,15,Milkweed,1,29
+7/3/2026,OS,C,"15,15","C15,15",15,15,Common Cinquefoil,1,26
+7/3/2026,OS,C,"15,15","C15,15",15,15,Oval Sedge,135,42
+7/3/2026,OS,C,"15,15","C15,15",15,15,Tall Goldenrod,1,112
+7/3/2026,OS,C,"15,15","C15,15",15,15,Smooth Vetch,1,27
+7/3/2026,OS,C,"15,15","C15,15",15,15,Purple Vetch,2,69
+7/3/2026,OS,C,"15,15","C15,15",15,15,Quackgrass,17,46
+7/3/2026,OS,C,"15,15","C15,15",15,15,Lesser Stitchwort,1,36
+7/14/2026,DH,P,"0,0","P0,0",0,0,Trailing Cinquefoil,6,9
+7/14/2026,DH,P,"0,0","P0,0",0,0,Blunt Broom Sedge,9,41
+7/14/2026,DH,P,"0,0","P0,0",0,0,Sheep's Sorrel,5,27
+7/14/2026,DH,P,"0,0","P0,0",0,0,Lesser Stitchwort,2,19
+7/14/2026,DH,P,"0,0","P0,0",0,0,Daikon Radish,8,4
+7/14/2026,DH,P,"0,0","P0,0",0,0,Queen Anne's Lace,4,3
+7/14/2026,DH,P,"0,1","P0,1",0,1,Oregano,24,61
+7/14/2026,DH,P,"0,1","P0,1",0,1,Yarrow,7,49
+7/14/2026,DH,P,"0,1","P0,1",0,1,Common Cinquefoil,4,12
+7/14/2026,DH,P,"0,1","P0,1",0,1,Yellow Wood-sorrel,10,11
+7/14/2026,DH,P,"0,1","P0,1",0,1,Queen Anne's Lace,6,8
+7/14/2026,DH,P,"0,1","P0,1",0,1,Daikon Radish,10,5
+7/14/2026,DH,P,"0,2","P0,2",0,2,Oregano,21,52
+7/14/2026,DH,P,"0,2","P0,2",0,2,Tall Goldenrod,2,84
+7/14/2026,DH,P,"0,2","P0,2",0,2,Sensitive Fern,3,65
+7/14/2026,DH,P,"0,2","P0,2",0,2,Yellow Wood-sorrel,6,30
+7/14/2026,DH,P,"0,2","P0,2",0,2,Daikon Radish,6,6
+7/14/2026,DH,P,"0,2","P0,2",0,2,Common Cinquefoil,3,12
+7/14/2026,DH,P,"0,3","P0,3",0,3,Tall Goldenrod,3,65
+7/14/2026,DH,P,"0,3","P0,3",0,3,Queen Anne's Lace,4,8
+7/14/2026,DH,P,"0,3","P0,3",0,3,Common Cinquefoil,3,9
+7/14/2026,DH,P,"0,3","P0,3",0,3,Blunt Broom Sedge,16,21
+7/14/2026,DH,P,"0,3","P0,3",0,3,Daikon Radish,6,6
+7/14/2026,DH,P,"0,3","P0,3",0,3,Sensitive Fern,6,32
+7/14/2026,DH,P,"0,3","P0,3",0,3,Timothy,1,39
+7/14/2026,DH,P,"0,4","P0,4",0,4,Sensitive Fern,10,64
+7/14/2026,DH,P,"0,4","P0,4",0,4,Common Cinquefoil,4,15
+7/14/2026,DH,P,"0,4","P0,4",0,4,Daikon Radish,6,4
+7/14/2026,DH,P,"0,4","P0,4",0,4,Queen Anne's Lace,4,8
+7/14/2026,DH,P,"0,4","P0,4",0,4,Bedstraw,2,16
+7/14/2026,DH,P,"0,4","P0,4",0,4,Strawberry,2,10
+7/14/2026,DH,P,"0,5","P0,5",0,5,Oregano,16,41
+7/14/2026,DH,P,"0,5","P0,5",0,5,Sensitive Fern,4,45
+7/14/2026,DH,P,"0,5","P0,5",0,5,Bedstraw,9,22
+7/14/2026,DH,P,"0,5","P0,5",0,5,Tall Goldenrod,1,62
+7/14/2026,DH,P,"0,5","P0,5",0,5,Yellow Wood-sorrel,2,8
+7/14/2026,DH,P,"0,5","P0,5",0,5,Daikon Radish,4,4
+7/14/2026,DH,P,"0,6","P0,6",0,6,Common Cinquefoil,4,11
+7/14/2026,DH,P,"0,6","P0,6",0,6,Sensitive Fern,9,40
+7/14/2026,DH,P,"0,6","P0,6",0,6,Yellow Wood-sorrel,7,36
+7/14/2026,DH,P,"0,6","P0,6",0,6,Daikon Radish,6,6
+7/14/2026,DH,P,"0,6","P0,6",0,6,Blunt Broom Sedge,4,21
+7/14/2026,DH,P,"0,6","P0,6",0,6,Queen Anne's Lace,4,9
+7/14/2026,DH,P,"0,7","P0,7",0,7,Sensitive Fern,8,29
+7/14/2026,DH,P,"0,7","P0,7",0,7,Daikon Radish,4,5
+7/14/2026,DH,P,"0,7","P0,7",0,7,Tall Goldenrod,3,134
+7/14/2026,DH,P,"0,7","P0,7",0,7,Bedstraw,12,19
+7/14/2026,DH,P,"0,7","P0,7",0,7,Queen Anne's Lace,7,11
+7/14/2026,DH,P,"0,7","P0,7",0,7,Common Cinquefoil,2,12
+7/14/2026,DH,P,"0,7","P0,7",0,7,Yellow Wood-sorrel,4,7
+7/14/2026,DH,P,"0,8","P0,8",0,8,Sensitive Fern,11,25
+7/14/2026,DH,P,"0,8","P0,8",0,8,Daikon Radish,8,6
+7/14/2026,DH,P,"0,8","P0,8",0,8,Bedstraw,4,67
+7/14/2026,DH,P,"0,8","P0,8",0,8,Queen Anne's Lace,1,9
+7/14/2026,DH,P,"0,8","P0,8",0,8,Common Cinquefoil,2,16
+7/14/2026,DH,P,"0,9","P0,9",0,9,Tall Goldenrod,3,148
+7/14/2026,DH,P,"0,9","P0,9",0,9,Sensitive Fern,6,45
+7/14/2026,DH,P,"0,9","P0,9",0,9,Bedstraw,4,33
+7/14/2026,DH,P,"0,9","P0,9",0,9,Atlantic Goldenrod,3,16
+7/14/2026,DH,P,"0,9","P0,9",0,9,Queen Anne's Lace,2,5
+7/14/2026,DH,P,"0,9","P0,9",0,9,Blunt Broom Sedge,14,17
+7/14/2026,DH,P,"0,10","P0,10",0,10,Tall Goldenrod,4,80
+7/14/2026,DH,P,"0,10","P0,10",0,10,Sensitive Fern,8,39
+7/14/2026,DH,P,"0,10","P0,10",0,10,Bedstraw,12,17
+7/14/2026,DH,P,"0,10","P0,10",0,10,Yellow Wood-sorrel,7,16
+7/14/2026,DH,P,"0,10","P0,10",0,10,Common Cinquefoil,3,21
+7/14/2026,DH,P,"0,10","P0,10",0,10,Blunt Broom Sedge,4,24
+7/14/2026,DH,P,"0,11","P0,11",0,11,Tall Goldenrod,4,118
+7/14/2026,DH,P,"0,11","P0,11",0,11,Sensitive Fern,11,71
+7/14/2026,DH,P,"0,11","P0,11",0,11,Strawberry,5,11
+7/14/2026,DH,P,"0,11","P0,11",0,11,Daikon Radish,8,5
+7/14/2026,DH,P,"0,11","P0,11",0,11,Yellow Wood-sorrel,4,4
+7/14/2026,DH,P,"0,11","P0,11",0,11,Timothy,1,20
+7/14/2026,DH,P,"0,11","P0,11",0,11,Blunt Broom Sedge,14,70
+7/14/2026,DH,P,"0,12","P0,12",0,12,Purple Loosestrife,9,93
+7/14/2026,DH,P,"0,12","P0,12",0,12,Bedstraw,18,47
+7/14/2026,DH,P,"0,12","P0,12",0,12,Daikon Radish,6,4
+7/14/2026,DH,P,"0,12","P0,12",0,12,Yellow Wood-sorrel,4,3
+7/14/2026,DH,P,"0,12","P0,12",0,12,Common Cinquefoil,2,12
+7/14/2026,DH,P,"0,12","P0,12",0,12,Quackgrass,8,22
+7/14/2026,DH,P,"0,12","P0,12",0,12,Blunt Broom Sedge,6,16
+7/14/2026,DH,P,"0,12","P0,12",0,12,Sensitive Fern,2,12
+7/14/2026,DH,P,"0,13","P0,13",0,13,Tall Goldenrod,6,177
+7/14/2026,DH,P,"0,13","P0,13",0,13,Bedstraw,5,13
+7/14/2026,DH,P,"0,13","P0,13",0,13,Yellow Wood-sorrel,4,4
+7/14/2026,DH,P,"0,13","P0,13",0,13,Daikon Radish,2,3
+7/14/2026,DH,P,"0,13","P0,13",0,13,Quackgrass,4,14
+7/14/2026,DH,P,"0,14","P0,14",0,14,Tall Goldenrod,3,76
+7/14/2026,DH,P,"0,14","P0,14",0,14,Sensitive Fern,4,34
+7/14/2026,DH,P,"0,14","P0,14",0,14,Oregano,12,45
+7/14/2026,DH,P,"0,14","P0,14",0,14,Bedstraw,18,42
+7/14/2026,DH,P,"0,14","P0,14",0,14,Daikon Radish,11,4
+7/14/2026,DH,P,"0,14","P0,14",0,14,Blunt Broom Sedge,6,19
+7/14/2026,DH,P,"0,15","P0,15",0,15,Flat-top Goldenrod,3,78
+7/14/2026,DH,P,"0,15","P0,15",0,15,Sensitive Fern,5,45
+7/14/2026,DH,P,"0,15","P0,15",0,15,Bedstraw,9,12
+7/14/2026,DH,P,"0,15","P0,15",0,15,Black Raspberry,2,22
+7/14/2026,DH,P,"0,15","P0,15",0,15,Blunt Broom Sedge,16,19
+7/14/2026,DH,P,"0,15","P0,15",0,15,Daikon Radish,8,4
+7/14/2026,DH,P,"0,15","P0,15",0,15,Strawberry,2,3
+7/14/2026,NK + DH,P,"1,0","P1,0",1,0,Oregano,22,74
+7/14/2026,NK + DH,P,"1,0","P1,0",1,0,Strawberry,5,17
+7/14/2026,NK + DH,P,"1,0","P1,0",1,0,Daikon Radish,15,10
+7/14/2026,NK + DH,P,"1,0","P1,0",1,0,Sensitive Fern,11,50
+7/14/2026,NK + DH,P,"1,0","P1,0",1,0,Sulphur Cinquefoil,1,76
+7/14/2026,NK + DH,P,"1,0","P1,0",1,0,Lesser Stitchwort,1,20
+7/14/2026,NK + DH,P,"1,0","P1,0",1,0,Trailing Cinquefoil,1,17
+7/14/2026,NK + DH,P,"1,0","P1,0",1,0,St John's Wort,1,76
+7/14/2026,NK + DH,P,"1,0","P1,0",1,0,Yellow Wood-sorrel,2,9
+7/14/2026,NK + DH,P,"1,1","P1,1",1,1,Red Clover,4,4
+7/14/2026,NK + DH,P,"1,1","P1,1",1,1,Strawberry,8,13
+7/14/2026,NK + DH,P,"1,1","P1,1",1,1,Yellow Wood-sorrel,14,12
+7/14/2026,NK + DH,P,"1,1","P1,1",1,1,Sensitive Fern,6,55
+7/14/2026,NK + DH,P,"1,1","P1,1",1,1,Queen Anne's Lace,5,18
+7/14/2026,NK + DH,P,"1,1","P1,1",1,1,Sulphur Cinquefoil,1,11
+7/14/2026,NK + DH,P,"1,1","P1,1",1,1,Bedstraw,9,20
+7/14/2026,NK + DH,P,"1,1","P1,1",1,1,Lesser Stitchwort,2,20
+7/14/2026,NK + DH,P,"1,1","P1,1",1,1,Sweet Vernal Grass,18,37
+7/14/2026,NK + DH,P,"1,1","P1,1",1,1,Timothy,7,35
+7/14/2026,NK + DH,P,"1,2","P1,2",1,2,Daikon Radish,4,7
+7/14/2026,NK + DH,P,"1,2","P1,2",1,2,Yellow Wood-sorrel,17,3
+7/14/2026,NK + DH,P,"1,2","P1,2",1,2,Tall Goldenrod,2,82
+7/14/2026,NK + DH,P,"1,2","P1,2",1,2,Sensitive Fern,4,22
+7/14/2026,NK + DH,P,"1,2","P1,2",1,2,Bedstraw,7,34
+7/14/2026,NK + DH,P,"1,2","P1,2",1,2,Queen Anne's Lace,13,13
+7/14/2026,NK + DH,P,"1,2","P1,2",1,2,Sheep's Sorrel,6,13
+7/14/2026,NK + DH,P,"1,2","P1,2",1,2,Trailing Cinquefoil,7,16
+7/14/2026,NK + DH,P,"1,2","P1,2",1,2,Common Eastern Fleabane,2,40
+7/14/2026,NK + DH,P,"1,2","P1,2",1,2,Oregano,4,2
+7/14/2026,NK + DH,P,"1,2","P1,2",1,2,Violet,1,3
+7/14/2026,NK + DH,P,"1,2","P1,2",1,2,Blunt Broom Sedge,1,24
+7/14/2026,NK + DH,P,"1,3","P1,3",1,3,Oregano,71,74
+7/14/2026,NK + DH,P,"1,3","P1,3",1,3,Tall Goldenrod,1,120
+7/14/2026,NK + DH,P,"1,3","P1,3",1,3,Sensitive Fern,3,56
+7/14/2026,NK + DH,P,"1,3","P1,3",1,3,Daikon Radish,15,9
+7/14/2026,NK + DH,P,"1,3","P1,3",1,3,Trailing Cinquefoil,2,23
+7/14/2026,NK + DH,P,"1,3","P1,3",1,3,Blunt Broom Sedge,1,118
+7/14/2026,NK + DH,P,"1,3","P1,3",1,3,Violet,1,9
+7/14/2026,NK + DH,P,"1,4","P1,4",1,4,Daikon Radish,6,7
+7/14/2026,NK + DH,P,"1,4","P1,4",1,4,Tall Goldenrod,2,123
+7/14/2026,NK + DH,P,"1,4","P1,4",1,4,Sensitive Fern,10,66
+7/14/2026,NK + DH,P,"1,4","P1,4",1,4,Yellow Wood-sorrel,14,6
+7/14/2026,NK + DH,P,"1,4","P1,4",1,4,Oregano,5,2
+7/14/2026,NK + DH,P,"1,4","P1,4",1,4,Queen Anne's Lace,13,15
+7/14/2026,NK + DH,P,"1,4","P1,4",1,4,Strawberry,5,10
+7/14/2026,NK + DH,P,"1,4","P1,4",1,4,Bedstraw,11,30
+7/14/2026,NK + DH,P,"1,4","P1,4",1,4,Blunt Broom Sedge,1,36
+7/14/2026,NK + DH,P,"1,5","P1,5",1,5,Oregano,21,64
+7/14/2026,NK + DH,P,"1,5","P1,5",1,5,Daikon Radish,15,13
+7/14/2026,NK + DH,P,"1,5","P1,5",1,5,Tall Goldenrod,2,127
+7/14/2026,NK + DH,P,"1,5","P1,5",1,5,Sensitive Fern,15,60
+7/14/2026,NK + DH,P,"1,5","P1,5",1,5,Yellow Wood-sorrel,21,15
+7/14/2026,NK + DH,P,"1,5","P1,5",1,5,Bedstraw,16,80
+7/14/2026,NK + DH,P,"1,5","P1,5",1,5,Blunt Broom Sedge,10,45
+7/14/2026,NK + DH,P,"1,5","P1,5",1,5,Trailing Cinquefoil,2,10
+7/14/2026,NK + DH,P,"1,5","P1,5",1,5,Atlantic Goldenrod,6,26
+7/14/2026,NK + DH,P,"1,6","P1,6",1,6,Oregano,19,84
+7/14/2026,NK + DH,P,"1,6","P1,6",1,6,Bedstraw,34,34
+7/14/2026,NK + DH,P,"1,6","P1,6",1,6,Tall Goldenrod,2,121
+7/14/2026,NK + DH,P,"1,6","P1,6",1,6,Sensitive Fern,5,25
+7/14/2026,NK + DH,P,"1,6","P1,6",1,6,Trailing Cinquefoil,2,25
+7/14/2026,NK + DH,P,"1,6","P1,6",1,6,Blunt Broom Sedge,18,115
+7/14/2026,NK + DH,P,"1,7","P1,7",1,7,Daikon Radish,6,7
+7/14/2026,NK + DH,P,"1,7","P1,7",1,7,Yellow Wood-sorrel,8,12
+7/14/2026,NK + DH,P,"1,7","P1,7",1,7,Bedstraw,5,10
+7/14/2026,NK + DH,P,"1,7","P1,7",1,7,Sensitive Fern,5,38
+7/14/2026,NK + DH,P,"1,7","P1,7",1,7,Tall Goldenrod,3,192
+7/14/2026,NK + DH,P,"1,7","P1,7",1,7,Blunt Broom Sedge,3,18
+7/14/2026,NK + DH,P,"1,7","P1,7",1,7,Queen Anne's Lace,2,8
+7/10/2026,CR,P,"1,8","P1,8",1,8,Blunt Broom Sedge,2,73
+7/10/2026,CR,P,"1,8","P1,8",1,8,Daikon Radish,11,8
+7/10/2026,CR,P,"1,8","P1,8",1,8,Common Cinquefoil,1,21
+7/10/2026,CR,P,"1,8","P1,8",1,8,Yellow Wood-sorrel,3,16
+7/10/2026,CR,P,"1,8","P1,8",1,8,Sensitive Fern,8,69
+7/10/2026,CR,P,"1,8","P1,8",1,8,Tall Goldenrod,3,127
+7/10/2026,CR,P,"1,8","P1,8",1,8,Queen Anne's Lace,4,30
+7/10/2026,CR,P,"1,8","P1,8",1,8,Bedstraw,2,4
+7/10/2026,CR,P,"1,9","P1,9",1,9,Daikon Radish,11,9
+7/10/2026,CR,P,"1,9","P1,9",1,9,Oregano,3,49
+7/10/2026,CR,P,"1,9","P1,9",1,9,Trailing Cinquefoil,1,17
+7/10/2026,CR,P,"1,9","P1,9",1,9,Sensitive Fern,8,69
+7/10/2026,CR,P,"1,9","P1,9",1,9,Common Cinquefoil,1,18
+7/10/2026,CR,P,"1,9","P1,9",1,9,Bedstraw,11,53
+7/10/2026,CR,P,"1,9","P1,9",1,9,Queen Anne's Lace,7,8
+7/10/2026,CR,P,"1,9","P1,9",1,9,Oval Sedge,3,29
+7/10/2026,CR,P,"1,9","P1,9",1,9,Quackgrass,1,23
+7/10/2026,CR,P,"1,10","P1,10",1,10,Daikon Radish,7,8
+7/10/2026,CR,P,"1,10","P1,10",1,10,Common Cinquefoil,3,17
+7/10/2026,CR,P,"1,10","P1,10",1,10,Common Eastern Fleabane,1,76
+7/10/2026,CR,P,"1,10","P1,10",1,10,Sensitive Fern,19,59
+7/10/2026,CR,P,"1,10","P1,10",1,10,Oval Sedge,13,45
+7/10/2026,CR,P,"1,11","P1,11",1,11,Daikon Radish,9,6
+7/10/2026,CR,P,"1,11","P1,11",1,11,Sensitive Fern,12,34
+7/10/2026,CR,P,"1,11","P1,11",1,11,Trailing Cinquefoil,2,13
+7/10/2026,CR,P,"1,11","P1,11",1,11,Bedstraw,9,36
+7/10/2026,CR,P,"1,11","P1,11",1,11,Queen Anne's Lace,1,9
+7/10/2026,CR,P,"1,11","P1,11",1,11,Blunt Broom Sedge,4,63
+7/10/2026,CR,P,"1,12","P1,12",1,12,Daikon Radish,5,5
+7/10/2026,CR,P,"1,12","P1,12",1,12,Oregano,7,22
+7/10/2026,CR,P,"1,12","P1,12",1,12,Sensitive Fern,11,61
+7/10/2026,CR,P,"1,12","P1,12",1,12,Bedstraw,7,53
+7/10/2026,CR,P,"1,12","P1,12",1,12,Oval Sedge,20,39
+7/10/2026,CR,P,"1,12","P1,12",1,12,Tall Goldenrod,2,153
+7/10/2026,CR,P,"1,13","P1,13",1,13,Daikon Radish,3,4
+7/10/2026,CR,P,"1,13","P1,13",1,13,Yellow Wood-sorrel,8,5
+7/10/2026,CR,P,"1,13","P1,13",1,13,Sensitive Fern,15,75
+7/10/2026,CR,P,"1,13","P1,13",1,13,Bedstraw,4,40
+7/10/2026,CR,P,"1,14","P1,14",1,14,Oregano,2,5
+7/10/2026,CR,P,"1,14","P1,14",1,14,Bedstraw,15,18
+7/10/2026,CR,P,"1,14","P1,14",1,14,Sensitive Fern,8,26
+7/10/2026,CR,P,"1,14","P1,14",1,14,Trailing Cinquefoil,1,8
+7/10/2026,CR,P,"1,14","P1,14",1,14,Yellow Wood-sorrel,20,3
+7/10/2026,CR,P,"1,14","P1,14",1,14,Violet,1,2
+7/10/2026,CR,P,"1,15","P1,15",1,15,Oregano,21,63
+7/10/2026,CR,P,"1,15","P1,15",1,15,Tall Goldenrod,1,100
+7/10/2026,CR,P,"1,15","P1,15",1,15,Sensitive Fern,15,34
+7/10/2026,CR,P,"1,15","P1,15",1,15,Daikon Radish,7,6
+7/10/2026,CR,P,"1,15","P1,15",1,15,Sweet Vernal Grass,2,25
+7/10/2026,CR,P,"1,15","P1,15",1,15,Bedstraw,1,1
+7/10/2026,CR,P,"1,15","P1,15",1,15,Trailing Cinquefoil,1,12
+7/10/2026,CR,P,"1,15","P1,15",1,15,Sedge (wide),1,12
+7/10/2026,OS,P,"2,0","P2,0",2,0,Oregano,16,59
+7/10/2026,OS,P,"2,0","P2,0",2,0,Daikon Radish,7,9
+7/10/2026,OS,P,"2,0","P2,0",2,0,Sensitive Fern,23,51
+7/10/2026,OS,P,"2,0","P2,0",2,0,Bedstraw,9,66
+7/10/2026,OS,P,"2,0","P2,0",2,0,Yellow Wood-sorrel,1,2
+7/10/2026,OS,P,"2,0","P2,0",2,0,Common Cinquefoil,3,13
+7/10/2026,OS,P,"2,0","P2,0",2,0,Blunt Broom Sedge,7,48
+7/10/2026,NK,P,"2,1","P2,1",2,1,Daikon Radish,3,10
+7/10/2026,NK,P,"2,1","P2,1",2,1,Sensitive Fern,12,27
+7/10/2026,NK,P,"2,1","P2,1",2,1,Strawberry,3,6
+7/10/2026,NK,P,"2,1","P2,1",2,1,Yellow Wood-sorrel,5,8
+7/10/2026,NK,P,"2,1","P2,1",2,1,Bedstraw,4,20
+7/10/2026,NK,P,"2,1","P2,1",2,1,Sweet Vernal Grass,23,40
+7/10/2026,NK,P,"2,1","P2,1",2,1,Blunt Broom Sedge,4,33
+7/10/2026,NK,P,"2,1","P2,1",2,1,Trailing Cinquefoil,2,22
+7/10/2026,OS,P,"2,2","P2,2",2,2,Daikon Radish,3,8
+7/10/2026,OS,P,"2,2","P2,2",2,2,Trailing Cinquefoil,1,17
+7/10/2026,OS,P,"2,2","P2,2",2,2,Strawberry,5,13
+7/10/2026,OS,P,"2,2","P2,2",2,2,Tall Goldenrod,1,79
+7/10/2026,OS,P,"2,2","P2,2",2,2,Bedstraw,27,46
+7/10/2026,OS,P,"2,2","P2,2",2,2,Timothy,5,23
+7/10/2026,OS,P,"2,2","P2,2",2,2,Sensitive Fern,14,47
+7/10/2026,OS,P,"2,2","P2,2",2,2,Queen Anne's Lace,4,10
+7/10/2026,OS,P,"2,2","P2,2",2,2,Sweet Vernal Grass,5,74
+7/10/2026,OS,P,"2,3","P2,3",2,3,Oregano,32,66
+7/10/2026,OS,P,"2,3","P2,3",2,3,Daikon Radish,5,8
+7/10/2026,OS,P,"2,3","P2,3",2,3,Tall Goldenrod,2,154
+7/10/2026,OS,P,"2,3","P2,3",2,3,Yellow Wood-sorrel,3,6
+7/10/2026,OS,P,"2,3","P2,3",2,3,Sulphur Cinquefoil,1,13
+7/10/2026,OS,P,"2,3","P2,3",2,3,Sensitive Fern,6,38
+7/10/2026,OS,P,"2,3","P2,3",2,3,Greater Straw Sedge,10,43
+7/10/2026,OS,P,"2,3","P2,3",2,3,Blunt Broom Sedge,20,52
+7/10/2026,OS,P,"2,3","P2,3",2,3,Bedstraw,8,54
+7/10/2026,NK,P,"2,4","P2,4",2,4,Daikon Radish,3,8
+7/10/2026,NK,P,"2,4","P2,4",2,4,Tall Goldenrod,4,135
+7/10/2026,NK,P,"2,4","P2,4",2,4,Queen Anne's Lace,17,12
+7/10/2026,NK,P,"2,4","P2,4",2,4,Sensitive Fern,12,60
+7/10/2026,NK,P,"2,4","P2,4",2,4,Yellow Wood-sorrel,23,25
+7/10/2026,NK,P,"2,4","P2,4",2,4,Violet,2,10
+7/10/2026,NK,P,"2,4","P2,4",2,4,Strawberry,3,13
+7/10/2026,NK,P,"2,4","P2,4",2,4,Bedstraw,6,16
+7/10/2026,NK,P,"2,4","P2,4",2,4,Common Cinquefoil,3,16
+7/10/2026,OS,P,"2,5","P2,5",2,5,Tall Goldenrod,4,153
+7/10/2026,OS,P,"2,5","P2,5",2,5,Sensitive Fern,7,71
+7/10/2026,OS,P,"2,5","P2,5",2,5,Common Cinquefoil,1,28
+7/10/2026,OS,P,"2,5","P2,5",2,5,Bedstraw,6,76
+7/10/2026,OS,P,"2,5","P2,5",2,5,Yellow Wood-sorrel,5,5
+7/10/2026,OS,P,"2,5","P2,5",2,5,Blunt Broom Sedge,21,34
+7/10/2026,OS,P,"2,5","P2,5",2,5,Daikon Radish,8,9
+7/10/2026,OS,P,"2,5","P2,5",2,5,Oregano,3,16
+7/10/2026,OS,P,"2,5","P2,5",2,5,Queen Anne's Lace,3,7
+7/10/2026,OS,P,"2,6","P2,6",2,6,Daikon Radish,2,5
+7/10/2026,OS,P,"2,6","P2,6",2,6,Oregano,15,48
+7/10/2026,OS,P,"2,6","P2,6",2,6,Tall Goldenrod,5,177
+7/10/2026,OS,P,"2,6","P2,6",2,6,Sensitive Fern,7,35
+7/10/2026,OS,P,"2,6","P2,6",2,6,Bedstraw,6,61
+7/10/2026,OS,P,"2,6","P2,6",2,6,Blunt Broom Sedge,10,32
+7/10/2026,OS,P,"2,6","P2,6",2,6,Oregano,13,36
+7/10/2026,NK,P,"2,7","P2,7",2,7,Daikon Radish,9,12
+7/10/2026,NK,P,"2,7","P2,7",2,7,Sensitive Fern,32,57
+7/10/2026,NK,P,"2,7","P2,7",2,7,Violet,2,9
+7/10/2026,NK,P,"2,7","P2,7",2,7,Yellow Wood-sorrel,13,15
+7/10/2026,NK,P,"2,7","P2,7",2,7,Bedstraw,21,37
+7/10/2026,NK,P,"2,8","P2,8",2,8,Daikon Radish,9,15
+7/10/2026,NK,P,"2,8","P2,8",2,8,Tall Goldenrod,4,157
+7/10/2026,NK,P,"2,8","P2,8",2,8,Bedstraw,8,54
+7/10/2026,NK,P,"2,8","P2,8",2,8,Yellow Wood-sorrel,4,17
+7/10/2026,NK,P,"2,8","P2,8",2,8,Sensitive Fern,3,7
+7/10/2026,NK,P,"2,8","P2,8",2,8,Violet,1,2
+7/10/2026,NK,P,"2,8","P2,8",2,8,Trailing Cinquefoil,1,14
+7/10/2026,OS,P,"2,9","P2,9",2,9,Oregano,13,36
+7/10/2026,OS,P,"2,9","P2,9",2,9,Sensitive Fern,8,30
+7/10/2026,OS,P,"2,9","P2,9",2,9,Common Cinquefoil,2,21
+7/10/2026,OS,P,"2,9","P2,9",2,9,Daikon Radish,2,9
+7/10/2026,OS,P,"2,9","P2,9",2,9,Bedstraw,4,14
+7/10/2026,OS,P,"2,9","P2,9",2,9,Blunt Broom Sedge,14,49
+7/10/2026,OS,P,"2,9","P2,9",2,9,Path Rush,2,36
+7/10/2026,OS,P,"2,10","P2,10",2,10,Daikon Radish,4,9
+7/10/2026,OS,P,"2,10","P2,10",2,10,Yellow Wood-sorrel,5,30
+7/10/2026,OS,P,"2,10","P2,10",2,10,Tall Goldenrod,1,119
+7/10/2026,OS,P,"2,10","P2,10",2,10,Sensitive Fern,12,57
+7/10/2026,OS,P,"2,10","P2,10",2,10,Purple Loosestrife,4,95
+7/10/2026,OS,P,"2,10","P2,10",2,10,Queen Anne's Lace,6,16
+7/10/2026,OS,P,"2,10","P2,10",2,10,Blunt Broom Sedge,9,50
+7/10/2026,OS,P,"2,10","P2,10",2,10,Oval Sedge,6,30
+7/10/2026,OS,P,"2,10","P2,10",2,10,Path Rush,5,48
+7/10/2026,OS,P,"2,10","P2,10",2,10,Trailing Cinquefoil,2,11
+7/10/2026,OS,P,"2,10","P2,10",2,10,Bedstraw,2,15
+7/10/2026,OS,P,"2,10","P2,10",2,10,Common Bent,6,29
+7/10/2026,NK,P,"2,11","P2,11",2,11,Daikon Radish,8,15
+7/10/2026,NK,P,"2,11","P2,11",2,11,Tall Goldenrod,5,122
+7/10/2026,NK,P,"2,11","P2,11",2,11,Sensitive Fern,8,48
+7/10/2026,NK,P,"2,11","P2,11",2,11,Trailing Cinquefoil,7,30
+7/10/2026,NK,P,"2,11","P2,11",2,11,Common Cinquefoil,2,7
+7/10/2026,NK,P,"2,11","P2,11",2,11,Queen Anne's Lace,1,10
+7/10/2026,OS,P,"2,12","P2,12",2,12,Daikon Radish,8,8
+7/10/2026,OS,P,"2,12","P2,12",2,12,Oregano,9,43
+7/10/2026,OS,P,"2,12","P2,12",2,12,Tall Goldenrod,1,116
+7/10/2026,OS,P,"2,12","P2,12",2,12,Bedstraw,7,37
+7/10/2026,OS,P,"2,12","P2,12",2,12,Sensitive Fern,14,73
+7/10/2026,OS,P,"2,12","P2,12",2,12,Chive,4,21
+7/10/2026,NK,P,"2,13","P2,13",2,13,Daikon Radish,5,13
+7/10/2026,NK,P,"2,13","P2,13",2,13,Tall Goldenrod,1,128
+7/10/2026,NK,P,"2,13","P2,13",2,13,Queen Anne's Lace,6,52
+7/10/2026,NK,P,"2,13","P2,13",2,13,Trailing Cinquefoil,8,30
+7/10/2026,NK,P,"2,13","P2,13",2,13,Sensitive Fern,3,53
+7/10/2026,NK,P,"2,13","P2,13",2,13,Bedstraw,73,43
+7/10/2026,NK,P,"2,13","P2,13",2,13,Yellow Wood-sorrel,7,8
+7/10/2026,NK,P,"2,14","P2,14",2,14,Daikon Radish,14,15
+7/10/2026,NK,P,"2,14","P2,14",2,14,Sensitive Fern,1,15
+7/10/2026,NK,P,"2,14","P2,14",2,14,Bedstraw,2,7
+7/10/2026,NK,P,"2,14","P2,14",2,14,Yellow Wood-sorrel,14,6
+7/10/2026,NK,P,"2,14","P2,14",2,14,Trailing Cinquefoil,7,15
+7/10/2026,NK,P,"2,14","P2,14",2,14,Common Bent,10,31
+7/10/2026,NK,P,"2,14","P2,14",2,14,Sheep's Sorrel,1,12
+7/10/2026,NK,P,"2,14","P2,14",2,14,Queen Anne's Lace,1,4
+7/10/2026,NK,P,"2,14","P2,14",2,14,Sweet Vernal Grass,12,33
+7/10/2026,NK,P,"2,14","P2,14",2,14,Purple Loosestrife,2,17
+7/10/2026,OS,P,"2,15","P2,15",2,15,Oregano,6,61
+7/10/2026,OS,P,"2,15","P2,15",2,15,Canadian Goldenrod,1,71
+7/10/2026,OS,P,"2,15","P2,15",2,15,Sensitive Fern,10,43
+7/10/2026,OS,P,"2,15","P2,15",2,15,Trailing Cinquefoil,7,18
+7/10/2026,OS,P,"2,15","P2,15",2,15,Yellow Wood-sorrel,2,16
+7/10/2026,OS,P,"2,15","P2,15",2,15,Queen Anne's Lace,1,5
+7/10/2026,OS,P,"2,15","P2,15",2,15,Common Bent,2,26
+7/10/2026,OS,P,"2,15","P2,15",2,15,Daikon Radish,5,8
+7/10/2026,OS,P,"2,15","P2,15",2,15,Common Blackberry,1,11
+7/10/2026,OS,P,"2,15","P2,15",2,15,Lance-leaved Coreopsis,2,13
+7/10/2026,NK,P,"3,0","P3,0",3,0,Daikon Radish,10,10
+7/10/2026,NK,P,"3,0","P3,0",3,0,Sensitive Fern,26,56
+7/10/2026,NK,P,"3,0","P3,0",3,0,Queen Anne's Lace,34,17
+7/10/2026,NK,P,"3,0","P3,0",3,0,Bedstraw,6,15
+7/10/2026,NK,P,"3,0","P3,0",3,0,Blunt Broom Sedge,9,77
+7/10/2026,EP,P,"3,1","P3,1",3,1,Tall Goldenrod,2,88
+7/10/2026,EP,P,"3,1","P3,1",3,1,Oregano,25,42
+7/10/2026,EP,P,"3,1","P3,1",3,1,Sensitive Fern,16,29
+7/10/2026,EP,P,"3,1","P3,1",3,1,Blunt Broom Sedge,15,88
+7/10/2026,EP,P,"3,1","P3,1",3,1,Chive,3,51
+7/10/2026,EP,P,"3,1","P3,1",3,1,Bedstraw,11,29
+7/10/2026,EP,P,"3,1","P3,1",3,1,Strawberry,2,12
+7/10/2026,EP,P,"3,1","P3,1",3,1,Daikon Radish,1,6
+7/10/2026,EP,P,"3,2","P3,2",3,2,Sensitive Fern,8,39
+7/10/2026,EP,P,"3,2","P3,2",3,2,Tall Goldenrod,2,67
+7/10/2026,EP,P,"3,2","P3,2",3,2,Bedstraw,17,20
+7/10/2026,EP,P,"3,2","P3,2",3,2,Daikon Radish,5,5
+7/10/2026,EP,P,"3,2","P3,2",3,2,Blunt Broom Sedge,15,18
+7/10/2026,NK,P,"3,3","P3,3",3,3,Daikon Radish,2,7
+7/10/2026,NK,P,"3,3","P3,3",3,3,Trailing Cinquefoil,5,30
+7/10/2026,NK,P,"3,3","P3,3",3,3,American Pokeweed,1,138
+7/10/2026,NK,P,"3,3","P3,3",3,3,Tall Goldenrod,2,139
+7/10/2026,NK,P,"3,3","P3,3",3,3,Yellow Wood-sorrel,21,17
+7/10/2026,NK,P,"3,3","P3,3",3,3,Sensitive Fern,16,50
+7/10/2026,NK,P,"3,3","P3,3",3,3,Queen Anne's Lace,17,13
+7/10/2026,NK,P,"3,3","P3,3",3,3,Bedstraw,8,32
+7/10/2026,EP,P,"3,4","P3,4",3,4,Oregano,16,38
+7/10/2026,EP,P,"3,4","P3,4",3,4,Tall Goldenrod,4,127
+7/10/2026,EP,P,"3,4","P3,4",3,4,Yellow Wood-sorrel,2,11
+7/10/2026,EP,P,"3,4","P3,4",3,4,Daikon Radish,3,7
+7/10/2026,EP,P,"3,4","P3,4",3,4,Bedstraw,5,34
+7/10/2026,EP,P,"3,4","P3,4",3,4,Sensitive Fern,7,70
+7/10/2026,EP,P,"3,4","P3,4",3,4,Blunt Broom Sedge,6,36
+7/10/2026,NK,P,"3,5","P3,5",3,5,Daikon Radish,10,14
+7/10/2026,NK,P,"3,5","P3,5",3,5,Sensitive Fern,29,67
+7/10/2026,NK,P,"3,5","P3,5",3,5,Blunt Broom Sedge,2,7
+7/10/2026,NK,P,"3,5","P3,5",3,5,Bedstraw,12,5
+7/10/2026,NK,P,"3,5","P3,5",3,5,Oregano,1,2
+7/10/2026,NK,P,"3,5","P3,5",3,5,Queen Anne's Lace,2,5
+7/10/2026,NK,P,"3,6","P3,6",3,6,Daikon Radish,5,15
+7/10/2026,NK,P,"3,6","P3,6",3,6,Sensitive Fern,17,55
+7/10/2026,NK,P,"3,6","P3,6",3,6,Yellow Wood-sorrel,7,15
+7/10/2026,NK,P,"3,6","P3,6",3,6,Bedstraw,11,41
+7/10/2026,NK,P,"3,6","P3,6",3,6,Trailing Cinquefoil,3,9
+7/10/2026,EP,P,"3,7","P3,7",3,7,Tall Goldenrod,5,149
+7/10/2026,EP,P,"3,7","P3,7",3,7,Sensitive Fern,5,55
+7/10/2026,EP,P,"3,7","P3,7",3,7,Daikon Radish,5,5
+7/10/2026,EP,P,"3,7","P3,7",3,7,Bedstraw,6,29
+7/10/2026,EP,P,"3,8","P3,8",3,8,Tall Goldenrod,2,138
+7/10/2026,EP,P,"3,8","P3,8",3,8,Sensitive Fern,3,37
+7/10/2026,EP,P,"3,8","P3,8",3,8,Bedstraw,2,27
+7/10/2026,EP,P,"3,8","P3,8",3,8,Oregano,4,22
+7/10/2026,EP,P,"3,8","P3,8",3,8,Strawberry,2,6
+7/10/2026,EP,P,"3,8","P3,8",3,8,Daikon Radish,3,4
+7/10/2026,EP,P,"3,8","P3,8",3,8,Golden Alexanders,2,27
+7/10/2026,NK,P,"3,9","P3,9",3,9,Daikon Radish,2,8
+7/10/2026,NK,P,"3,9","P3,9",3,9,Sensitive Fern,6,59
+7/10/2026,NK,P,"3,9","P3,9",3,9,Soft Rush,23,70
+7/10/2026,NK,P,"3,9","P3,9",3,9,American Fox Sedge,15,55
+7/10/2026,NK,P,"3,9","P3,9",3,9,Trailing Cinquefoil,5,23
+7/10/2026,NK,P,"3,9","P3,9",3,9,Yellow Wood-sorrel,9,14
+7/10/2026,NK,P,"3,9","P3,9",3,9,Blunt Broom Sedge,5,24
+7/10/2026,NK,P,"3,9","P3,9",3,9,Common Buckthorn,1,11
+7/10/2026,NK,P,"3,10","P3,10",3,10,Daikon Radish,15,11
+7/10/2026,NK,P,"3,10","P3,10",3,10,Purple Loosestrife,3,76
+7/10/2026,NK,P,"3,10","P3,10",3,10,Yellow Wood-sorrel,7,8
+7/10/2026,NK,P,"3,10","P3,10",3,10,Path Rush,11,55
+7/10/2026,NK,P,"3,10","P3,10",3,10,Sensitive Fern,14,49
+7/10/2026,NK,P,"3,10","P3,10",3,10,Bedstraw,10,36
+7/10/2026,NK,P,"3,10","P3,10",3,10,Tall Goldenrod,1,54
+7/10/2026,NK,P,"3,10","P3,10",3,10,Trailing Cinquefoil,4,35
+7/10/2026,NK,P,"3,10","P3,10",3,10,Queen Anne's Lace,1,4
+7/10/2026,NK,P,"3,10","P3,10",3,10,Blunt Broom Sedge,10,90
+7/10/2026,NK,P,"3,10","P3,10",3,10,Soft Rush,9,49
+7/10/2026,EP,P,"3,11","P3,11",3,11,Tall Goldenrod,4,146
+7/10/2026,EP,P,"3,11","P3,11",3,11,Sensitive Fern,6,51
+7/10/2026,EP,P,"3,11","P3,11",3,11,Daikon Radish,4,6
+7/10/2026,EP,P,"3,11","P3,11",3,11,Yellow Wood-sorrel,3,3
+7/10/2026,EP,P,"3,11","P3,11",3,11,Bedstraw,6,50
+7/10/2026,EP,P,"3,11","P3,11",3,11,Common Cinquefoil,1,5
+7/10/2026,EP,P,"3,11","P3,11",3,11,Strawberry,2,8
+7/10/2026,EP,P,"3,11","P3,11",3,11,Queen Anne's Lace,1,4
+7/10/2026,NK,P,"3,12","P3,12",3,12,Daikon Radish,13,11
+7/10/2026,NK,P,"3,12","P3,12",3,12,Common Blackberry,1,50
+7/10/2026,NK,P,"3,12","P3,12",3,12,Tall Goldenrod,4,94
+7/10/2026,NK,P,"3,12","P3,12",3,12,Queen Anne's Lace,13,17
+7/10/2026,NK,P,"3,12","P3,12",3,12,Yellow Wood-sorrel,10,7
+7/10/2026,NK,P,"3,12","P3,12",3,12,Sensitive Fern,8,49
+7/10/2026,NK,P,"3,12","P3,12",3,12,Bedstraw,10,27
+7/10/2026,NK,P,"3,12","P3,12",3,12,Trailing Cinquefoil,2,16
+7/10/2026,NK,P,"3,12","P3,12",3,12,Common Cinquefoil,3,6
+7/10/2026,EP,P,"3,13","P3,13",3,13,Oregano,24,62
+7/10/2026,EP,P,"3,13","P3,13",3,13,Blunt Broom Sedge,20,68
+7/10/2026,EP,P,"3,13","P3,13",3,13,Sensitive Fern,8,29
+7/10/2026,EP,P,"3,13","P3,13",3,13,Bedstraw,10,59
+7/10/2026,EP,P,"3,13","P3,13",3,13,Daikon Radish,4,6
+7/10/2026,EP,P,"3,13","P3,13",3,13,Canadian Goldenrod,2,46
+7/10/2026,EP,P,"3,14","P3,14",3,14,Oregano,22,62
+7/10/2026,EP,P,"3,14","P3,14",3,14,Sensitive Fern,6,23
+7/10/2026,EP,P,"3,14","P3,14",3,14,Common Cinquefoil,7,16
+7/10/2026,EP,P,"3,14","P3,14",3,14,Blunt Broom Sedge,20,72
+7/10/2026,EP,P,"3,14","P3,14",3,14,Bedstraw,2,18
+7/10/2026,EP,P,"3,14","P3,14",3,14,Riverbank Grape,2,48
+7/10/2026,EP,P,"3,14","P3,14",3,14,Common Blackberry,1,9
+7/10/2026,NK,P,"3,15","P3,15",3,15,Daikon Radish,4,7
+7/10/2026,NK,P,"3,15","P3,15",3,15,Strawberry,2,22
+7/10/2026,NK,P,"3,15","P3,15",3,15,Common Blackberry,6,68
+7/10/2026,NK,P,"3,15","P3,15",3,15,Queen Anne's Lace,3,6
+7/10/2026,NK,P,"3,15","P3,15",3,15,Yellow Wood-sorrel,5,8
+7/10/2026,NK,P,"3,15","P3,15",3,15,Common Buckthorn,4,56
+7/10/2026,NK,P,"3,15","P3,15",3,15,Bedstraw,6,15
+7/10/2026,NK,P,"3,15","P3,15",3,15,Trailing Cinquefoil,3,30
+7/10/2026,NK,P,"3,15","P3,15",3,15,Sensitive Fern,13,42
+7/10/2026,NK,P,"3,15","P3,15",3,15,Smooth Meadow Grass,12,25
+7/9/2026,OS,P,"4,0","P4,0",4,0,Daikon Radish,1,6
+7/9/2026,OS,P,"4,0","P4,0",4,0,Sensitive Fern,13,51
+7/9/2026,OS,P,"4,0","P4,0",4,0,Purple Loosestrife,5,93
+7/9/2026,OS,P,"4,0","P4,0",4,0,Queen Anne's Lace,13,16
+7/9/2026,OS,P,"4,0","P4,0",4,0,Trailing Cinquefoil,2,16
+7/9/2026,OS,P,"4,0","P4,0",4,0,Sweet Vernal Grass,15,31
+7/9/2026,OS,P,"4,0","P4,0",4,0,Bedstraw,1,11
+7/9/2026,OS,P,"4,0","P4,0",4,0,Quackgrass,15,38
+7/10/2026,CR,P,"4,1","P4,1",4,1,Daikon Radish,3,5
+7/10/2026,CR,P,"4,1","P4,1",4,1,Oregano,5,19
+7/10/2026,CR,P,"4,1","P4,1",4,1,Tall Goldenrod,3,85
+7/10/2026,CR,P,"4,1","P4,1",4,1,Purple Loosestrife,4,77
+7/10/2026,CR,P,"4,1","P4,1",4,1,Bedstraw,16,48
+7/10/2026,CR,P,"4,1","P4,1",4,1,Sensitive Fern,20,22
+7/10/2026,CR,P,"4,1","P4,1",4,1,Common Cinquefoil,3,16
+7/10/2026,CR,P,"4,1","P4,1",4,1,Oval Sedge,8,34
+7/10/2026,CR,P,"4,1","P4,1",4,1,Queen Anne's Lace,9,8
+7/10/2026,CR,P,"4,1","P4,1",4,1,Yellow Wood-sorrel,6,4
+7/10/2026,CR,P,"4,2","P4,2",4,2,Oregano,11,31
+7/10/2026,CR,P,"4,2","P4,2",4,2,Daikon Radish,5,7
+7/10/2026,CR,P,"4,2","P4,2",4,2,Tall Goldenrod,4,104
+7/10/2026,CR,P,"4,2","P4,2",4,2,Sensitive Fern,9,31
+7/10/2026,CR,P,"4,2","P4,2",4,2,White Clover,1,7
+7/10/2026,CR,P,"4,2","P4,2",4,2,Common Cinquefoil,1,16
+7/10/2026,CR,P,"4,2","P4,2",4,2,Queen Anne's Lace,1,7
+7/10/2026,CR,P,"4,2","P4,2",4,2,Bedstraw,6,68
+7/10/2026,CR,P,"4,2","P4,2",4,2,American Fox Sedge,10,48
+7/10/2026,EP,P,"4,3","P4,3",4,3,Trailing Cinquefoil,1,25
+7/10/2026,EP,P,"4,3","P4,3",4,3,Tall Goldenrod,2,107
+7/10/2026,EP,P,"4,3","P4,3",4,3,Purple Loosestrife,2,92
+7/10/2026,EP,P,"4,3","P4,3",4,3,Blunt Broom Sedge,45,117
+7/10/2026,EP,P,"4,3","P4,3",4,3,Daikon Radish,1,6
+7/10/2026,EP,P,"4,3","P4,3",4,3,American Fox Sedge,15,44
+7/10/2026,EP,P,"4,3","P4,3",4,3,Sensitive Fern,7,48
+7/10/2026,EP,P,"4,3","P4,3",4,3,Queen Anne's Lace,9,17
+7/10/2026,EP,P,"4,3","P4,3",4,3,Bedstraw,2,49
+7/10/2026,EP,P,"4,3","P4,3",4,3,Soft Rush,20,63
+7/10/2026,CR,P,"4,4","P4,4",4,4,Daikon Radish,6,7
+7/10/2026,CR,P,"4,4","P4,4",4,4,Oregano,3,40
+7/10/2026,CR,P,"4,4","P4,4",4,4,Sensitive Fern,15,27
+7/10/2026,CR,P,"4,4","P4,4",4,4,Bedstraw,12,33
+7/10/2026,CR,P,"4,4","P4,4",4,4,Yellow Wood-sorrel,6,4
+7/10/2026,CR,P,"4,4","P4,4",4,4,Trailing Cinquefoil,2,18
+7/10/2026,CR,P,"4,4","P4,4",4,4,Tall Goldenrod,2,18
+7/10/2026,CR,P,"4,4","P4,4",4,4,Queen Anne's Lace,4,7
+7/10/2026,CR,P,"4,4","P4,4",4,4,Sedge (wide),10,48
+7/10/2026,EP,P,"4,5","P4,5",4,5,Daikon Radish,15,5
+7/10/2026,EP,P,"4,5","P4,5",4,5,Sensitive Fern,14,38
+7/10/2026,EP,P,"4,5","P4,5",4,5,Common Cinquefoil,1,9
+7/10/2026,EP,P,"4,5","P4,5",4,5,Bedstraw,3,6
+7/10/2026,EP,P,"4,5","P4,5",4,5,Queen Anne's Lace,2,5
+7/10/2026,EP,P,"4,5","P4,5",4,5,Strawberry,1,4
+7/10/2026,EP,P,"4,6","P4,6",4,6,Sensitive Fern,11,38
+7/10/2026,EP,P,"4,6","P4,6",4,6,Yellow Wood-sorrel,9,5
+7/10/2026,EP,P,"4,6","P4,6",4,6,Clover (Unknown),1,3
+7/10/2026,EP,P,"4,6","P4,6",4,6,Bedstraw,1,4
+7/10/2026,EP,P,"4,6","P4,6",4,6,Strawberry,2,6
+7/10/2026,EP,P,"4,6","P4,6",4,6,Common Cinquefoil,2,10
+7/10/2026,EP,P,"4,6","P4,6",4,6,Sulphur Cinquefoil,1,4
+7/10/2026,EP,P,"4,6","P4,6",4,6,Lupine,3,18
+7/10/2026,CR,P,"4,7","P4,7",4,7,Daikon Radish,10,12
+7/10/2026,CR,P,"4,7","P4,7",4,7,Chive,2,17
+7/10/2026,CR,P,"4,7","P4,7",4,7,Oregano,4,18
+7/10/2026,CR,P,"4,7","P4,7",4,7,Sensitive Fern,12,45
+7/10/2026,CR,P,"4,7","P4,7",4,7,Tall Goldenrod,3,141
+7/10/2026,CR,P,"4,7","P4,7",4,7,Bedstraw,18,50
+7/10/2026,CR,P,"4,7","P4,7",4,7,Golden Alexanders,4,11
+7/10/2026,CR,P,"4,8","P4,8",4,8,Oregano,11,29
+7/10/2026,CR,P,"4,8","P4,8",4,8,Sensitive Fern,8,70
+7/10/2026,CR,P,"4,8","P4,8",4,8,Bedstraw,12,43
+7/10/2026,CR,P,"4,8","P4,8",4,8,Trailing Cinquefoil,1,19
+7/10/2026,CR,P,"4,8","P4,8",4,8,Oval Sedge,6,26
+7/10/2026,EP,P,"4,9","P4,9",4,9,Sensitive Fern,14,70
+7/10/2026,EP,P,"4,9","P4,9",4,9,Trailing Cinquefoil,1,13
+7/10/2026,EP,P,"4,9","P4,9",4,9,Sulphur Cinquefoil,1,5
+7/10/2026,EP,P,"4,9","P4,9",4,9,American Fox Sedge,45,62
+7/10/2026,EP,P,"4,9","P4,9",4,9,Blunt Broom Sedge,15,52
+7/10/2026,EP,P,"4,9","P4,9",4,9,Queen Anne's Lace,1,1
+7/10/2026,EP,P,"4,9","P4,9",4,9,Yellow Wood-sorrel,2,1
+7/10/2026,EP,P,"4,9","P4,9",4,9,Bedstraw,1,2
+7/10/2026,EP,P,"4,10","P4,10",4,10,Sensitive Fern,2,32
+7/10/2026,EP,P,"4,10","P4,10",4,10,Trailing Cinquefoil,2,17
+7/10/2026,EP,P,"4,10","P4,10",4,10,Yellow Wood-sorrel,13,10
+7/10/2026,EP,P,"4,10","P4,10",4,10,Daikon Radish,1,5
+7/10/2026,EP,P,"4,10","P4,10",4,10,Queen Anne's Lace,1,6
+7/10/2026,EP,P,"4,10","P4,10",4,10,Blunt Broom Sedge,15,61
+7/10/2026,CR,P,"4,11","P4,11",4,11,Oregano,9,51
+7/10/2026,CR,P,"4,11","P4,11",4,11,Strawberry,2,13
+7/10/2026,CR,P,"4,11","P4,11",4,11,Daikon Radish,3,11
+7/10/2026,CR,P,"4,11","P4,11",4,11,Sensitive Fern,8,54
+7/10/2026,CR,P,"4,11","P4,11",4,11,Tall Goldenrod,2,168
+7/10/2026,CR,P,"4,11","P4,11",4,11,Common Cinquefoil,1,18
+7/10/2026,CR,P,"4,11","P4,11",4,11,Bedstraw,4,36
+7/10/2026,CR,P,"4,11","P4,11",4,11,Sedge (wide),4,16
+7/10/2026,EP,P,"4,12","P4,12",4,12,Sensitive Fern,6,57
+7/10/2026,EP,P,"4,12","P4,12",4,12,Canadian Goldenrod,5,77
+7/10/2026,EP,P,"4,12","P4,12",4,12,Tall Goldenrod,1,67
+7/10/2026,EP,P,"4,12","P4,12",4,12,Daikon Radish,1,3
+7/10/2026,EP,P,"4,12","P4,12",4,12,Yellow Wood-sorrel,3,5
+7/10/2026,EP,P,"4,12","P4,12",4,12,Trailing Cinquefoil,1,14
+7/10/2026,CR,P,"4,13","P4,13",4,13,Oregano,17,53
+7/10/2026,CR,P,"4,13","P4,13",4,13,Daikon Radish,5,7
+7/10/2026,CR,P,"4,13","P4,13",4,13,Sedge (wide),4,30
+7/10/2026,CR,P,"4,13","P4,13",4,13,Sensitive Fern,12,44
+7/10/2026,CR,P,"4,13","P4,13",4,13,Common Buckthorn,1,42
+7/10/2026,CR,P,"4,13","P4,13",4,13,Clammy Groundcherry,3,34
+7/10/2026,CR,P,"4,13","P4,13",4,13,Chive,1,47
+7/10/2026,CR,P,"4,13","P4,13",4,13,Common Blackberry,1,10
+7/10/2026,CR,P,"4,13","P4,13",4,13,Common Cinquefoil,1,19
+7/10/2026,CR,P,"4,13","P4,13",4,13,Bedstraw,7,26
+7/10/2026,CR,P,"4,14","P4,14",4,14,Oregano,41,55
+7/10/2026,CR,P,"4,14","P4,14",4,14,Daikon Radish,2,6
+7/10/2026,CR,P,"4,14","P4,14",4,14,Sensitive Fern,5,69
+7/10/2026,CR,P,"4,14","P4,14",4,14,Queen Anne's Lace,1,6
+7/10/2026,CR,P,"4,14","P4,14",4,14,Bedstraw,5,34
+7/10/2026,CR,P,"4,14","P4,14",4,14,Path Rush,1,53
+7/10/2026,CR,P,"4,14","P4,14",4,14,Common Cinquefoil,1,27
+7/10/2026,CR,P,"4,14","P4,14",4,14,Sedge (wide),5,18
+7/10/2026,CR,P,"4,14","P4,14",4,14,Sulphur Cinquefoil,1,63
+7/10/2026,EP,P,"4,15","P4,15",4,15,Strawberry,8,15
+7/10/2026,EP,P,"4,15","P4,15",4,15,Trailing Cinquefoil,2,21
+7/10/2026,EP,P,"4,15","P4,15",4,15,Sensitive Fern,7,35
+7/10/2026,EP,P,"4,15","P4,15",4,15,Common Cinquefoil,2,24
+7/10/2026,EP,P,"4,15","P4,15",4,15,Common Blackberry,3,23
+7/10/2026,EP,P,"4,15","P4,15",4,15,Daikon Radish,2,8
+7/10/2026,EP,P,"4,15","P4,15",4,15,Yellow Wood-sorrel,1,6
+7/10/2026,EP,P,"4,15","P4,15",4,15,Queen Anne's Lace,2,4
+7/9/2026,EP,P,"5,0","P5,0",5,0,Chive,8,57
+7/9/2026,EP,P,"5,0","P5,0",5,0,Path Rush,10,41
+7/9/2026,EP,P,"5,0","P5,0",5,0,Bedstraw,4,15
+7/9/2026,EP,P,"5,0","P5,0",5,0,Sensitive Fern,11,28
+7/9/2026,EP,P,"5,0","P5,0",5,0,Oregano,4,29
+7/9/2026,EP,P,"5,0","P5,0",5,0,Common Cinquefoil,1,24
+7/9/2026,EP,P,"5,0","P5,0",5,0,Strawberry,1,8
+7/9/2026,EP,P,"5,0","P5,0",5,0,Daikon Radish,3,3
+7/9/2026,EP,P,"5,0","P5,0",5,0,Blunt Broom Sedge,5,101
+7/9/2026,EP,P,"5,0","P5,0",5,0,Sweet Vernal Grass,10,67
+7/9/2026,EP,P,"5,0","P5,0",5,0,Queen Anne's Lace,3,6
+7/9/2026,NK,P,"5,1","P5,1",5,1,Daikon Radish,13,12
+7/9/2026,NK,P,"5,1","P5,1",5,1,Sensitive Fern,5,47
+7/9/2026,NK,P,"5,1","P5,1",5,1,Oats,3,165
+7/9/2026,NK,P,"5,1","P5,1",5,1,Soft Rush,27,87
+7/9/2026,NK,P,"5,1","P5,1",5,1,Blunt Broom Sedge,33,70
+7/9/2026,NK,P,"5,1","P5,1",5,1,Queen Anne's Lace,13,8
+7/9/2026,NK,P,"5,1","P5,1",5,1,Bedstraw,7,11
+7/9/2026,NK,P,"5,1","P5,1",5,1,Sheet Moss,7,1
+7/9/2026,NK,P,"5,1","P5,1",5,1,Timothy,6,60
+7/9/2026,NK,P,"5,1","P5,1",5,1,Purple Loosestrife,1,48
+7/9/2026,NK,P,"5,2","P5,2",5,2,Daikon Radish,6,11
+7/9/2026,NK,P,"5,2","P5,2",5,2,Tall Goldenrod,1,124
+7/9/2026,NK,P,"5,2","P5,2",5,2,Sensitive Fern,17,35
+7/9/2026,NK,P,"5,2","P5,2",5,2,Queen Anne's Lace,10,9
+7/9/2026,NK,P,"5,2","P5,2",5,2,Bedstraw,3,6
+7/9/2026,NK,P,"5,2","P5,2",5,2,Soft Rush,8,90
+7/9/2026,NK,P,"5,2","P5,2",5,2,American Fox Sedge,7,66
+7/9/2026,NK,P,"5,2","P5,2",5,2,Common Bent,17,80
+7/9/2026,NK,P,"5,2","P5,2",5,2,Common Cinquefoil,1,7
+7/9/2026,EP,P,"5,3","P5,3",5,3,Daikon Radish,4,6
+7/9/2026,EP,P,"5,3","P5,3",5,3,Tall Goldenrod,1,102
+7/9/2026,EP,P,"5,3","P5,3",5,3,Trailing Cinquefoil,3,29
+7/9/2026,EP,P,"5,3","P5,3",5,3,Soft Rush,10,50
+7/9/2026,EP,P,"5,3","P5,3",5,3,Sensitive Fern,11,18
+7/9/2026,EP,P,"5,3","P5,3",5,3,Yellow Wood-sorrel,10,13
+7/9/2026,EP,P,"5,3","P5,3",5,3,Oregano,4,38
+7/9/2026,EP,P,"5,3","P5,3",5,3,Bedstraw,6,41
+7/9/2026,EP,P,"5,3","P5,3",5,3,Blunt Broom Sedge,20,53
+7/9/2026,NK,P,"5,4","P5,4",5,4,Daikon Radish,16,13
+7/9/2026,NK,P,"5,4","P5,4",5,4,Sensitive Fern,10,60
+7/9/2026,NK,P,"5,4","P5,4",5,4,Tall Goldenrod,2,134
+7/9/2026,NK,P,"5,4","P5,4",5,4,Timothy,17,76
+7/9/2026,NK,P,"5,4","P5,4",5,4,Blunt Broom Sedge,11,50
+7/9/2026,NK,P,"5,4","P5,4",5,4,Queen Anne's Lace,4,8
+7/9/2026,NK,P,"5,4","P5,4",5,4,Oats,1,49
+7/9/2026,NK,P,"5,4","P5,4",5,4,Lesser Stitchwort,1,23
+7/9/2026,EP,P,"5,5","P5,5",5,5,St John's Wort,2,57
+7/9/2026,EP,P,"5,5","P5,5",5,5,Common Cinquefoil,3,15
+7/9/2026,EP,P,"5,5","P5,5",5,5,Trailing Cinquefoil,1,10
+7/9/2026,EP,P,"5,5","P5,5",5,5,Path Rush,10,74
+7/9/2026,EP,P,"5,5","P5,5",5,5,Blunt Broom Sedge,10,49
+7/9/2026,EP,P,"5,5","P5,5",5,5,Bedstraw,4,38
+7/9/2026,EP,P,"5,5","P5,5",5,5,Queen Anne's Lace,3,8
+7/9/2026,EP,P,"5,5","P5,5",5,5,Daikon Radish,5,6
+7/9/2026,EP,P,"5,6","P5,6",5,6,Purple Loosestrife,5,75
+7/9/2026,EP,P,"5,6","P5,6",5,6,Bedstraw,4,35
+7/9/2026,EP,P,"5,6","P5,6",5,6,Chive,10,44
+7/9/2026,EP,P,"5,6","P5,6",5,6,Strawberry,7,9
+7/9/2026,EP,P,"5,6","P5,6",5,6,Blunt Broom Sedge,20,87
+7/9/2026,EP,P,"5,6","P5,6",5,6,Tall Goldenrod,1,60
+7/9/2026,EP,P,"5,6","P5,6",5,6,Yellow Wood-sorrel,6,11
+7/9/2026,EP,P,"5,6","P5,6",5,6,American Fox Sedge,10,67
+7/9/2026,EP,P,"5,6","P5,6",5,6,Sensitive Fern,1,9
+7/9/2026,EP,P,"5,6","P5,6",5,6,Daikon Radish,2,8
+7/9/2026,NK,P,"5,7","P5,7",5,7,Daikon Radish,7,7
+7/9/2026,NK,P,"5,7","P5,7",5,7,Trailing Cinquefoil,3,9
+7/9/2026,NK,P,"5,7","P5,7",5,7,Sensitive Fern,34,65
+7/9/2026,NK,P,"5,7","P5,7",5,7,Yellow Wood-sorrel,7,5
+7/9/2026,NK,P,"5,7","P5,7",5,7,Bedstraw,10,63
+7/9/2026,EP,P,"5,8","P5,8",5,8,Sensitive Fern,7,52
+7/9/2026,EP,P,"5,8","P5,8",5,8,Daikon Radish,3,6
+7/9/2026,EP,P,"5,8","P5,8",5,8,Yellow Wood-sorrel,3,3
+7/9/2026,EP,P,"5,8","P5,8",5,8,Common Cinquefoil,4,21
+7/9/2026,EP,P,"5,8","P5,8",5,8,Path Rush,12,65
+7/9/2026,EP,P,"5,8","P5,8",5,8,Blunt Broom Sedge,5,39
+7/9/2026,EP,P,"5,8","P5,8",5,8,Strawberry,2,14
+7/9/2026,EP,P,"5,9","P5,9",5,9,Oregano,4,43
+7/9/2026,EP,P,"5,9","P5,9",5,9,Trailing Cinquefoil,3,21
+7/9/2026,EP,P,"5,9","P5,9",5,9,Sensitive Fern,10,24
+7/9/2026,EP,P,"5,9","P5,9",5,9,Queen Anne's Lace,3,6
+7/9/2026,EP,P,"5,9","P5,9",5,9,Daikon Radish,3,7
+7/9/2026,EP,P,"5,9","P5,9",5,9,Blunt Broom Sedge,20,67
+7/9/2026,EP,P,"5,9","P5,9",5,9,Strawberry,1,6
+7/9/2026,EP,P,"5,10","P5,10",5,10,Chive,3,27
+7/9/2026,EP,P,"5,10","P5,10",5,10,Oregano,6,26
+7/9/2026,EP,P,"5,10","P5,10",5,10,Daikon Radish,3,4
+7/9/2026,EP,P,"5,10","P5,10",5,10,Sensitive Fern,6,28
+7/9/2026,EP,P,"5,10","P5,10",5,10,Strawberry,2,3
+7/9/2026,EP,P,"5,10","P5,10",5,10,Yellow Wood-sorrel,4,7
+7/9/2026,EP,P,"5,10","P5,10",5,10,Blunt Broom Sedge,15,75
+7/9/2026,NK,P,"5,11","P5,11",5,11,Daikon Radish,10,12
+7/9/2026,NK,P,"5,11","P5,11",5,11,Sensitive Fern,20,45
+7/9/2026,NK,P,"5,11","P5,11",5,11,Bedstraw,9,30
+7/9/2026,NK,P,"5,11","P5,11",5,11,Blunt Broom Sedge,7,25
+7/9/2026,NK,P,"5,11","P5,11",5,11,Trailing Cinquefoil,2,12
+7/9/2026,NK,P,"5,11","P5,11",5,11,Queen Anne's Lace,4,5
+7/9/2026,NK,P,"5,11","P5,11",5,11,Tall Goldenrod,1,96
+7/9/2026,EP,P,"5,12","P5,12",5,12,Daikon Radish,2,6
+7/9/2026,EP,P,"5,12","P5,12",5,12,Oregano,10,57
+7/9/2026,EP,P,"5,12","P5,12",5,12,Sensitive Fern,9,56
+7/9/2026,EP,P,"5,12","P5,12",5,12,Bedstraw,5,35
+7/9/2026,EP,P,"5,12","P5,12",5,12,Chive,7,28
+7/9/2026,EP,P,"5,12","P5,12",5,12,Queen Anne's Lace,2,8
+7/9/2026,EP,P,"5,12","P5,12",5,12,Blunt Broom Sedge,20,92
+7/9/2026,EP,P,"5,12","P5,12",5,12,Common Bent,5,37
+7/9/2026,EP,P,"5,12","P5,12",5,12,Sulphur Cinquefoil,1,7
+7/9/2026,NK,P,"5,13","P5,13",5,13,Strawberry,1,5
+7/9/2026,NK,P,"5,13","P5,13",5,13,Daikon Radish,10,10
+7/9/2026,NK,P,"5,13","P5,13",5,13,Queen Anne's Lace,6,12
+7/9/2026,NK,P,"5,13","P5,13",5,13,Yellow Wood-sorrel,10,15
+7/9/2026,NK,P,"5,13","P5,13",5,13,Blunt Broom Sedge,20,31
+7/9/2026,NK,P,"5,13","P5,13",5,13,Sweet Vernal Grass,12,34
+7/9/2026,NK,P,"5,13","P5,13",5,13,Clammy Groundcherry,3,10
+7/9/2026,NK,P,"5,13","P5,13",5,13,Trailing Cinquefoil,1,7
+7/9/2026,NK,P,"5,13","P5,13",5,13,Common Dandelion,1,6
+7/9/2026,NK,P,"5,13","P5,13",5,13,Sensitive Fern,17,54
+7/9/2026,NK,P,"5,13","P5,13",5,13,Bedstraw,14,15
+7/9/2026,NK,P,"5,14","P5,14",5,14,Daikon Radish,7,8
+7/9/2026,NK,P,"5,14","P5,14",5,14,Common Cinquefoil,5,7
+7/9/2026,NK,P,"5,14","P5,14",5,14,Trailing Cinquefoil,2,26
+7/9/2026,NK,P,"5,14","P5,14",5,14,Sensitive Fern,18,60
+7/9/2026,NK,P,"5,14","P5,14",5,14,Yellow Wood-sorrel,5,7
+7/9/2026,NK,P,"5,14","P5,14",5,14,Queen Anne's Lace,6,7
+7/9/2026,NK,P,"5,14","P5,14",5,14,Bedstraw,6,5
+7/9/2026,NK,P,"5,14","P5,14",5,14,Common Bent,11,18
+7/9/2026,NK,P,"5,14","P5,14",5,14,Blunt Broom Sedge,5,13
+7/9/2026,EP,P,"5,15","P5,15",5,15,Oregano,60,56
+7/9/2026,EP,P,"5,15","P5,15",5,15,Queen Anne's Lace,4,19
+7/9/2026,EP,P,"5,15","P5,15",5,15,Daikon Radish,8,6
+7/9/2026,EP,P,"5,15","P5,15",5,15,Bedstraw,16,18
+7/9/2026,EP,P,"5,15","P5,15",5,15,Sulphur Cinquefoil,4,61
+7/9/2026,EP,P,"5,15","P5,15",5,15,Yellow Wood-sorrel,9,7
+7/9/2026,EP,P,"5,15","P5,15",5,15,Lesser Stitchwort,2,31
+7/9/2026,EP,P,"5,15","P5,15",5,15,Timothy,10,46
+7/9/2026,EP,P,"5,15","P5,15",5,15,Blunt Broom Sedge,15,39
+7/9/2026,EP,P,"6,0","P6,0",6,0,Strawberry,1,8
+7/9/2026,EP,P,"6,0","P6,0",6,0,Sensitive Fern,13,36
+7/9/2026,EP,P,"6,0","P6,0",6,0,Bedstraw,3,19
+7/9/2026,EP,P,"6,0","P6,0",6,0,Oats,1,128
+7/9/2026,EP,P,"6,0","P6,0",6,0,Blunt Broom Sedge,20,59
+7/9/2026,EP,P,"6,0","P6,0",6,0,Timothy,15,69
+7/9/2026,EP,P,"6,1","P6,1",6,1,Daikon Radish,3,4
+7/9/2026,EP,P,"6,1","P6,1",6,1,Trailing Cinquefoil,4,19
+7/9/2026,EP,P,"6,1","P6,1",6,1,Sensitive Fern,14,34
+7/9/2026,EP,P,"6,1","P6,1",6,1,Daikon Radish,8,6
+7/9/2026,EP,P,"6,1","P6,1",6,1,Bedstraw,5,11
+7/9/2026,EP,P,"6,1","P6,1",6,1,Blunt Broom Sedge,20,46
+7/9/2026,EP,P,"6,2","P6,2",6,2,Strawberry,3,5
+7/9/2026,EP,P,"6,2","P6,2",6,2,Daikon Radish,2,6
+7/9/2026,EP,P,"6,2","P6,2",6,2,Sensitive Fern,6,36
+7/9/2026,EP,P,"6,2","P6,2",6,2,Blunt Broom Sedge,33,66
+7/9/2026,EP,P,"6,2","P6,2",6,2,Common Cinquefoil,1,19
+7/9/2026,EP,P,"6,2","P6,2",6,2,Timothy,7,71
+7/9/2026,EP,P,"6,3","P6,3",6,3,Oats,2,116
+7/9/2026,EP,P,"6,3","P6,3",6,3,Sensitive Fern,12,32
+7/9/2026,EP,P,"6,3","P6,3",6,3,Blunt Broom Sedge,20,48
+7/9/2026,EP,P,"6,3","P6,3",6,3,Tall Goldenrod,1,61
+7/9/2026,EP,P,"6,3","P6,3",6,3,Strawberry,3,7
+7/9/2026,EP,P,"6,3","P6,3",6,3,Daikon Radish,5,4
+7/9/2026,EP,P,"6,3","P6,3",6,3,Bedstraw,3,8
+7/9/2026,EP,P,"6,3","P6,3",6,3,Queen Anne's Lace,3,12
+7/9/2026,EP,P,"6,4","P6,4",6,4,Daikon Radish,3,7
+7/9/2026,EP,P,"6,4","P6,4",6,4,Lupine,3,36
+7/9/2026,EP,P,"6,4","P6,4",6,4,Sensitive Fern,6,40
+7/9/2026,EP,P,"6,4","P6,4",6,4,Tall Goldenrod,2,84
+7/9/2026,EP,P,"6,4","P6,4",6,4,American Fox Sedge,10,67
+7/9/2026,EP,P,"6,4","P6,4",6,4,Timothy,5,83
+7/9/2026,EP,P,"6,4","P6,4",6,4,Trailing Cinquefoil,1,23
+7/9/2026,EP,P,"6,5","P6,5",6,5,Queen Anne's Lace,3,22
+7/9/2026,EP,P,"6,5","P6,5",6,5,Yellow Wood-sorrel,14,30
+7/9/2026,EP,P,"6,5","P6,5",6,5,Strawberry,4,9
+7/9/2026,EP,P,"6,5","P6,5",6,5,Sensitive Fern,4,25
+7/9/2026,EP,P,"6,5","P6,5",6,5,Tall Goldenrod,1,46
+7/9/2026,EP,P,"6,5","P6,5",6,5,Path Rush,15,70
+7/9/2026,EP,P,"6,5","P6,5",6,5,Blunt Broom Sedge,30,61
+7/9/2026,EP,P,"6,5","P6,5",6,5,Bedstraw,4,41
+7/9/2026,EP,P,"6,6","P6,6",6,6,Oregano,4,16
+7/9/2026,EP,P,"6,6","P6,6",6,6,Trailing Cinquefoil,4,21
+7/9/2026,EP,P,"6,6","P6,6",6,6,Strawberry,4,9
+7/9/2026,EP,P,"6,6","P6,6",6,6,Sensitive Fern,1,12
+7/9/2026,EP,P,"6,6","P6,6",6,6,Queen Anne's Lace,7,15
+7/9/2026,EP,P,"6,6","P6,6",6,6,Yellow Wood-sorrel,10,8
+7/9/2026,EP,P,"6,6","P6,6",6,6,Blunt Broom Sedge,8,33
+7/9/2026,EP,P,"6,6","P6,6",6,6,Daikon Radish,1,2
+7/9/2026,EP,P,"6,7","P6,7",6,7,Daikon Radish,5,5
+7/9/2026,EP,P,"6,7","P6,7",6,7,Sensitive Fern,10,38
+7/9/2026,EP,P,"6,7","P6,7",6,7,Bedstraw,6,23
+7/9/2026,EP,P,"6,7","P6,7",6,7,Trailing Cinquefoil,1,15
+7/9/2026,EP,P,"6,7","P6,7",6,7,Strawberry,2,6
+7/9/2026,EP,P,"6,7","P6,7",6,7,Blunt Broom Sedge,15,35
+7/9/2026,EP,P,"6,7","P6,7",6,7,Queen Anne's Lace,1,20
+7/9/2026,DH,P,"6,8","P6,8",6,8,Tall Goldenrod,1,57
+7/9/2026,DH,P,"6,8","P6,8",6,8,Bedstraw,8,14
+7/9/2026,DH,P,"6,8","P6,8",6,8,Common Cinquefoil,5,15
+7/9/2026,DH,P,"6,8","P6,8",6,8,Daikon Radish,9,7
+7/9/2026,DH,P,"6,8","P6,8",6,8,Sensitive Fern,4,23
+7/9/2026,DH,P,"6,9","P6,9",6,9,Oregano,4,33
+7/9/2026,DH,P,"6,9","P6,9",6,9,Common Cinquefoil,6,24
+7/9/2026,DH,P,"6,9","P6,9",6,9,Blunt Broom Sedge,16,21
+7/9/2026,DH,P,"6,9","P6,9",6,9,Sensitive Fern,1,35
+7/9/2026,DH,P,"6,9","P6,9",6,9,Daikon Radish,9,6
+7/9/2026,DH,P,"6,9","P6,9",6,9,Queen Anne's Lace,6,4
+7/9/2026,DH,P,"6,10","P6,10",6,10,Oregano,8,48
+7/9/2026,DH,P,"6,10","P6,10",6,10,Blunt Broom Sedge,21,49
+7/9/2026,DH,P,"6,10","P6,10",6,10,Bedstraw,4,16
+7/9/2026,DH,P,"6,10","P6,10",6,10,Sulphur Cinquefoil,2,17
+7/9/2026,DH,P,"6,10","P6,10",6,10,Sensitive Fern,1,4
+7/9/2026,DH,P,"6,10","P6,10",6,10,Daikon Radish,4,3
+7/9/2026,DH,P,"6,11","P6,11",6,11,Tall Goldenrod,1,140
+7/9/2026,DH,P,"6,11","P6,11",6,11,Sensitive Fern,3,44
+7/9/2026,DH,P,"6,11","P6,11",6,11,Daikon Radish,11,8
+7/9/2026,DH,P,"6,11","P6,11",6,11,Bedstraw,3,24
+7/9/2026,DH,P,"6,11","P6,11",6,11,Queen Anne's Lace,6,14
+7/9/2026,DH,P,"6,11","P6,11",6,11,Yellow Wood-sorrel,10,5
+7/9/2026,DH,P,"6,12","P6,12",6,12,Giant Goldenrod,1,91
+7/9/2026,DH,P,"6,12","P6,12",6,12,Oregano,6,29
+7/9/2026,DH,P,"6,12","P6,12",6,12,Sensitive Fern,2,26
+7/9/2026,DH,P,"6,12","P6,12",6,12,Common Cinquefoil,3,11
+7/9/2026,DH,P,"6,12","P6,12",6,12,Daikon Radish,9,6
+7/9/2026,DH,P,"6,12","P6,12",6,12,Blunt Broom Sedge,11,14
+7/9/2026,DH,P,"6,13","P6,13",6,13,Sensitive Fern,5,31
+7/9/2026,DH,P,"6,13","P6,13",6,13,Yellow Wood-sorrel,16,16
+7/9/2026,DH,P,"6,13","P6,13",6,13,Bedstraw,4,11
+7/9/2026,DH,P,"6,13","P6,13",6,13,Queen Anne's Lace,11,21
+7/9/2026,DH,P,"6,13","P6,13",6,13,Daikon Radish,8,12
+7/9/2026,DH,P,"6,14","P6,14",6,14,Blunt Broom Sedge,14,76
+7/9/2026,DH,P,"6,14","P6,14",6,14,Sensitive Fern,6,44
+7/9/2026,DH,P,"6,14","P6,14",6,14,Queen Anne's Lace,8,18
+7/9/2026,DH,P,"6,14","P6,14",6,14,Bedstraw,5,16
+7/9/2026,DH,P,"6,14","P6,14",6,14,Daikon Radish,12,7
+7/9/2026,DH,P,"6,14","P6,14",6,14,Yellow Wood-sorrel,7,4
+7/9/2026,DH,P,"6,14","P6,14",6,14,Common Cinquefoil,2,20
+7/9/2026,DH,P,"6,15","P6,15",6,15,Oregano,12,34
+7/9/2026,DH,P,"6,15","P6,15",6,15,Common Blackberry,2,17
+7/9/2026,DH,P,"6,15","P6,15",6,15,Bedstraw,8,29
+7/9/2026,DH,P,"6,15","P6,15",6,15,Daikon Radish,6,4
+7/9/2026,CR,P,"7,0","P7,0",7,0,Daikon Radish,7,12
+7/9/2026,CR,P,"7,0","P7,0",7,0,Sensitive Fern,18,78
+7/9/2026,CR,P,"7,0","P7,0",7,0,Soft Rush,15,104
+7/9/2026,CR,P,"7,0","P7,0",7,0,Blunt Broom Sedge,22,70
+7/9/2026,CR,P,"7,0","P7,0",7,0,Path Rush,8,52
+7/9/2026,CR,P,"7,0","P7,0",7,0,Bedstraw,16,61
+7/9/2026,CR,P,"7,0","P7,0",7,0,Smooth Meadow Grass,4,29
+7/9/2026,NK,P,"7,1","P7,1",7,1,Oregano,25,28
+7/9/2026,NK,P,"7,1","P7,1",7,1,Daikon Radish,7,13
+7/9/2026,NK,P,"7,1","P7,1",7,1,Sensitive Fern,9,47
+7/9/2026,NK,P,"7,1","P7,1",7,1,Strawberry,1,6
+7/9/2026,NK,P,"7,1","P7,1",7,1,Violet,2,4
+7/9/2026,NK,P,"7,1","P7,1",7,1,Yellow Wood-sorrel,19,5
+7/9/2026,NK,P,"7,1","P7,1",7,1,Bedstraw,19,6
+7/9/2026,NK,P,"7,1","P7,1",7,1,American Fox Sedge,23,54
+7/9/2026,NK,P,"7,1","P7,1",7,1,Blunt Broom Sedge,8,42
+7/9/2026,NK,P,"7,1","P7,1",7,1,Path Rush,11,37
+7/9/2026,CR,P,"7,2","P7,2",7,2,Oregano,4,23
+7/9/2026,CR,P,"7,2","P7,2",7,2,Oats,2,125
+7/9/2026,CR,P,"7,2","P7,2",7,2,Tall Goldenrod,3,36
+7/9/2026,CR,P,"7,2","P7,2",7,2,Path Rush,50,47
+7/9/2026,CR,P,"7,2","P7,2",7,2,Strawberry,5,15
+7/9/2026,CR,P,"7,2","P7,2",7,2,Yellow Wood-sorrel,6,19
+7/9/2026,CR,P,"7,2","P7,2",7,2,Queen Anne's Lace,7,31
+7/9/2026,CR,P,"7,2","P7,2",7,2,Sedge (wide),5,39
+7/9/2026,CR,P,"7,2","P7,2",7,2,Orange Hawkweed,12,12
+7/9/2026,CR,P,"7,2","P7,2",7,2,Bedstraw,3,40
+7/9/2026,CR,P,"7,2","P7,2",7,2,Violet,2,4
+7/9/2026,CR,P,"7,3","P7,3",7,3,Daikon Radish,11,12
+7/9/2026,CR,P,"7,3","P7,3",7,3,White Clover,2,9
+7/9/2026,CR,P,"7,3","P7,3",7,3,Tall Goldenrod,4,121
+7/9/2026,CR,P,"7,3","P7,3",7,3,Purple Loosestrife,2,109
+7/9/2026,CR,P,"7,3","P7,3",7,3,Sensitive Fern,10,52
+7/9/2026,CR,P,"7,3","P7,3",7,3,Queen Anne's Lace,17,15
+7/9/2026,CR,P,"7,3","P7,3",7,3,Common Cinquefoil,1,13
+7/9/2026,CR,P,"7,3","P7,3",7,3,American Fox Sedge,8,50
+7/9/2026,CR,P,"7,3","P7,3",7,3,Path Rush,5,28
+7/9/2026,CR,P,"7,3","P7,3",7,3,Bedstraw,9,4
+7/9/2026,CR,P,"7,3","P7,3",7,3,Sedge (wide),25,27
+7/9/2026,CR,P,"7,3","P7,3",7,3,Sheet Moss,,
+7/9/2026,CR,P,"7,4","P7,4",7,4,Oregano,8,43
+7/9/2026,CR,P,"7,4","P7,4",7,4,Daikon Radish,3,7
+7/9/2026,CR,P,"7,4","P7,4",7,4,Sensitive Fern,11,41
+7/9/2026,CR,P,"7,4","P7,4",7,4,Flat-top Goldenrod,6,86
+7/9/2026,CR,P,"7,4","P7,4",7,4,American Fox Sedge,5,33
+7/9/2026,CR,P,"7,4","P7,4",7,4,Queen Anne's Lace,8,24
+7/9/2026,CR,P,"7,4","P7,4",7,4,Yellow Wood-sorrel,4,18
+7/9/2026,CR,P,"7,4","P7,4",7,4,Blunt Broom Sedge,10,43
+7/9/2026,CR,P,"7,4","P7,4",7,4,Common Bent,5,55
+7/9/2026,CR,P,"7,4","P7,4",7,4,Path Rush,5,38
+7/9/2026,CR,P,"7,4","P7,4",7,4,Purple Loosestrife,1,56
+7/9/2026,CR,P,"7,4","P7,4",7,4,Trailing Cinquefoil,1,20
+7/9/2026,CR,P,"7,4","P7,4",7,4,Orange Hawkweed,1,1
+7/9/2026,OS,P,"7,5","P7,5",7,5,Daikon Radish,6,8
+7/9/2026,OS,P,"7,5","P7,5",7,5,Common Cinquefoil,1,21
+7/9/2026,OS,P,"7,5","P7,5",7,5,Lupine,2,98
+7/9/2026,OS,P,"7,5","P7,5",7,5,American Fox Sedge,5,48
+7/9/2026,OS,P,"7,5","P7,5",7,5,Queen Anne's Lace,1,3
+7/9/2026,OS,P,"7,5","P7,5",7,5,Sensitive Fern,2,5
+7/9/2026,OS,P,"7,5","P7,5",7,5,Yellow Wood-sorrel,1,4
+7/9/2026,OS,P,"7,5","P7,5",7,5,Path Rush,3,15
+7/9/2026,OS,P,"7,5","P7,5",7,5,Flat-top Goldenrod,3,69
+7/9/2026,OS,P,"7,6","P7,6",7,6,White Clover,1,5
+7/9/2026,OS,P,"7,6","P7,6",7,6,Oval Sedge,3,22
+7/9/2026,OS,P,"7,6","P7,6",7,6,Greater Straw Sedge,4,71
+7/9/2026,OS,P,"7,6","P7,6",7,6,Tall Goldenrod,3,135
+7/9/2026,OS,P,"7,6","P7,6",7,6,Bedstraw,4,79
+7/9/2026,OS,P,"7,6","P7,6",7,6,Queen Anne's Lace,11,18
+7/9/2026,OS,P,"7,6","P7,6",7,6,Common Blackberry,1,17
+7/9/2026,OS,P,"7,6","P7,6",7,6,Smooth Meadow Grass,10,63
+7/9/2026,OS,P,"7,6","P7,6",7,6,Sensitive Fern,9,61
+7/9/2026,OS,P,"7,6","P7,6",7,6,Common Cinquefoil,1,21
+7/9/2026,OS,P,"7,6","P7,6",7,6,Daikon Radish,9,7
+7/9/2026,OS,P,"7,6","P7,6",7,6,Lesser Stitchwort,1,8
+7/9/2026,CR,P,"7,7","P7,7",7,7,Daikon Radish,3,6
+7/9/2026,CR,P,"7,7","P7,7",7,7,Common Blackberry,5,15
+7/9/2026,CR,P,"7,7","P7,7",7,7,Common Cinquefoil,2,20
+7/9/2026,CR,P,"7,7","P7,7",7,7,Sensitive Fern,2,25
+7/9/2026,CR,P,"7,7","P7,7",7,7,Bedstraw,9,38
+7/9/2026,CR,P,"7,7","P7,7",7,7,Sedge (wide),10,34
+7/9/2026,CR,P,"7,7","P7,7",7,7,Common Bent,5,42
+7/9/2026,CR,P,"7,7","P7,7",7,7,Sheet Moss,,
+7/9/2026,CR,P,"7,8","P7,8",7,8,Oregano,7,
+7/9/2026,CR,P,"7,8","P7,8",7,8,Daikon Radish,5,10
+7/9/2026,CR,P,"7,8","P7,8",7,8,Bedstraw,10,72
+7/9/2026,CR,P,"7,8","P7,8",7,8,Common Blackberry,2,14
+7/9/2026,CR,P,"7,8","P7,8",7,8,Sulphur Cinquefoil,2,17
+7/9/2026,CR,P,"7,8","P7,8",7,8,Blunt Broom Sedge,20,38
+7/9/2026,CR,P,"7,8","P7,8",7,8,Flat-top Goldenrod,5,68
+7/9/2026,CR,P,"7,8","P7,8",7,8,Queen Anne's Lace,10,6
+7/9/2026,CR,P,"7,8","P7,8",7,8,Yellow Wood-sorrel,6,19
+7/9/2026,CR,P,"7,8","P7,8",7,8,Chive,3,25
+7/9/2026,OS,P,"7,9","P7,9",7,9,Sensitive Fern,5,34
+7/9/2026,OS,P,"7,9","P7,9",7,9,Bedstraw,8,36
+7/9/2026,OS,P,"7,9","P7,9",7,9,Daikon Radish,9,10
+7/9/2026,OS,P,"7,9","P7,9",7,9,Queen Anne's Lace,12,14
+7/9/2026,OS,P,"7,9","P7,9",7,9,Common Cinquefoil,2,6
+7/9/2026,OS,P,"7,9","P7,9",7,9,Yellow Wood-sorrel,6,11
+7/9/2026,OS,P,"7,9","P7,9",7,9,Blunt Broom Sedge,5,32
+7/9/2026,OS,P,"7,9","P7,9",7,9,Clammy Groundcherry,2,8
+7/9/2026,OS,P,"7,9","P7,9",7,9,Greater Straw Sedge,2,59
+7/9/2026,OS,P,"7,10","P7,10",7,10,Sensitive Fern,5,9
+7/9/2026,OS,P,"7,10","P7,10",7,10,Bedstraw,10,29
+7/9/2026,OS,P,"7,10","P7,10",7,10,Daikon Radish,7,7
+7/9/2026,OS,P,"7,10","P7,10",7,10,White Clover,1,6
+7/9/2026,OS,P,"7,10","P7,10",7,10,Queen Anne's Lace,4,4
+7/9/2026,OS,P,"7,10","P7,10",7,10,Yellow Wood-sorrel,6,11
+7/9/2026,OS,P,"7,10","P7,10",7,10,Sulphur Cinquefoil,1,6
+7/9/2026,OS,P,"7,10","P7,10",7,10,American Fox Sedge,6,37
+7/9/2026,OS,P,"7,10","P7,10",7,10,Blunt Broom Sedge,4,34
+7/9/2026,OS,P,"7,10","P7,10",7,10,Common Cinquefoil,1,14
+7/9/2026,OS,P,"7,10","P7,10",7,10,Clammy Groundcherry,1,5
+7/9/2026,OS,P,"7,10","P7,10",7,10,Lesser Stitchwort,1,9
+7/9/2026,CR,P,"7,11","P7,11",7,11,Oregano,22,64
+7/9/2026,CR,P,"7,11","P7,11",7,11,Daikon Radish,2,3
+7/9/2026,CR,P,"7,11","P7,11",7,11,Tall Goldenrod,2,114
+7/9/2026,CR,P,"7,11","P7,11",7,11,Sensitive Fern,5,31
+7/9/2026,CR,P,"7,11","P7,11",7,11,Bedstraw,5,31
+7/9/2026,CR,P,"7,11","P7,11",7,11,Blunt Broom Sedge,10,76
+7/9/2026,CR,P,"7,11","P7,11",7,11,Chive,5,21
+7/9/2026,OS,P,"7,12","P7,12",7,12,Smooth Meadow Grass,3,25
+7/9/2026,OS,P,"7,12","P7,12",7,12,Queen Anne's Lace,42,59
+7/9/2026,OS,P,"7,12","P7,12",7,12,Common Eastern Fleabane,1,78
+7/9/2026,OS,P,"7,12","P7,12",7,12,Common Mullein,1,91
+7/9/2026,OS,P,"7,12","P7,12",7,12,White Clover,2,13
+7/9/2026,OS,P,"7,12","P7,12",7,12,Tall Goldenrod,1,39
+7/9/2026,OS,P,"7,12","P7,12",7,12,Yellow Wood-sorrel,13,5
+7/9/2026,OS,P,"7,12","P7,12",7,12,Common Cinquefoil,1,18
+7/9/2026,OS,P,"7,12","P7,12",7,12,Sulphur Cinquefoil,1,12
+7/9/2026,OS,P,"7,12","P7,12",7,12,Daikon Radish,4,8
+7/9/2026,CR,P,"7,13","P7,13",7,13,Oregano,8,23
+7/9/2026,CR,P,"7,13","P7,13",7,13,Daikon Radish,3,9
+7/9/2026,CR,P,"7,13","P7,13",7,13,Sensitive Fern,10,26
+7/9/2026,CR,P,"7,13","P7,13",7,13,Yellow Wood-sorrel,10,7
+7/9/2026,CR,P,"7,13","P7,13",7,13,Bedstraw,14,36
+7/9/2026,CR,P,"7,13","P7,13",7,13,Path Rush,5,27
+7/9/2026,CR,P,"7,13","P7,13",7,13,Sedge (wide),3,36
+7/9/2026,CR,P,"7,13","P7,13",7,13,Blunt Broom Sedge,3,36
+7/9/2026,CR,P,"7,13","P7,13",7,13,Sulphur Cinquefoil,5,75
+7/9/2026,CR,P,"7,14","P7,14",7,14,Oregano,40,44
+7/9/2026,CR,P,"7,14","P7,14",7,14,Sensitive Fern,3,60
+7/9/2026,CR,P,"7,14","P7,14",7,14,Trailing Cinquefoil,2,28
+7/9/2026,CR,P,"7,14","P7,14",7,14,Common Blackberry,1,45
+7/9/2026,CR,P,"7,14","P7,14",7,14,Daikon Radish,8,10
+7/9/2026,CR,P,"7,14","P7,14",7,14,Yellow Wood-sorrel,6,9
+7/9/2026,CR,P,"7,14","P7,14",7,14,Ticklegrass,5,61
+7/9/2026,CR,P,"7,14","P7,14",7,14,Blunt Broom Sedge,5,58
+7/9/2026,CR,P,"7,14","P7,14",7,14,Path Rush,5,45
+7/9/2026,CR,P,"7,14","P7,14",7,14,Bedstraw,2,20
+7/9/2026,OS,P,"7,15","P7,15",7,15,Daikon Radish,8,8
+7/9/2026,OS,P,"7,15","P7,15",7,15,Queen Anne's Lace,29,46
+7/9/2026,OS,P,"7,15","P7,15",7,15,Flat-top Goldenrod,1,40
+7/9/2026,OS,P,"7,15","P7,15",7,15,Bedstraw,10,35
+7/9/2026,OS,P,"7,15","P7,15",7,15,Yellow Wood-sorrel,7,7
+7/9/2026,OS,P,"7,15","P7,15",7,15,Strawberry,1,7
+7/9/2026,OS,P,"7,15","P7,15",7,15,Orange Hawkweed,1,4
+7/9/2026,OS,P,"7,15","P7,15",7,15,Common Cinquefoil,1,19
+7/9/2026,OS,P,"7,15","P7,15",7,15,White Clover,3,5
+7/9/2026,OS,P,"7,15","P7,15",7,15,Sweet Vernal Grass,2,26
+7/9/2026,OS,P,"7,15","P7,15",7,15,Blunt Broom Sedge,3,25
+7/9/2026,EP,P,"8,0","P8,0",8,0,Tall Goldenrod,5,122
+7/9/2026,EP,P,"8,0","P8,0",8,0,Bedstraw,4,51
+7/9/2026,EP,P,"8,0","P8,0",8,0,Daikon Radish,4,6
+7/9/2026,EP,P,"8,0","P8,0",8,0,Yellow Wood-sorrel,11,19
+7/9/2026,EP,P,"8,0","P8,0",8,0,Blunt Broom Sedge,40,102
+7/9/2026,NK,P,"8,1","P8,1",8,1,Daikon Radish,4,5
+7/9/2026,NK,P,"8,1","P8,1",8,1,Strawberry,2,4
+7/9/2026,NK,P,"8,1","P8,1",8,1,Yellow Wood-sorrel,7,5
+7/9/2026,NK,P,"8,1","P8,1",8,1,Oats,1,110
+7/9/2026,NK,P,"8,1","P8,1",8,1,Path Rush,11,92
+7/9/2026,NK,P,"8,1","P8,1",8,1,Common Cinquefoil,7,12
+7/9/2026,NK,P,"8,1","P8,1",8,1,Blunt Broom Sedge,17,72
+7/9/2026,NK,P,"8,1","P8,1",8,1,Tall Goldenrod,7,118
+7/9/2026,NK,P,"8,1","P8,1",8,1,Bedstraw,5,15
+7/9/2026,NK,P,"8,1","P8,1",8,1,Queen Anne's Lace,2,7
+7/9/2026,NK,P,"8,2","P8,2",8,2,Daikon Radish,7,11
+7/9/2026,NK,P,"8,2","P8,2",8,2,Trailing Cinquefoil,1,17
+7/9/2026,NK,P,"8,2","P8,2",8,2,Tall Goldenrod,2,121
+7/9/2026,NK,P,"8,2","P8,2",8,2,Wrinkleleaf Goldenrod,1,24
+7/9/2026,NK,P,"8,2","P8,2",8,2,Bedstraw,4,40
+7/9/2026,NK,P,"8,2","P8,2",8,2,Yellow Wood-sorrel,13,10
+7/9/2026,NK,P,"8,2","P8,2",8,2,Queen Anne's Lace,1,2
+7/9/2026,NK,P,"8,2","P8,2",8,2,American Fox Sedge,23,102
+7/9/2026,NK,P,"8,2","P8,2",8,2,Blunt Broom Sedge,21,50
+7/9/2026,NK,P,"8,2","P8,2",8,2,Path Rush,14,48
+7/9/2026,EP,P,"8,3","P8,3",8,3,Lupine,3,58
+7/9/2026,EP,P,"8,3","P8,3",8,3,Sensitive Fern,5,36
+7/9/2026,EP,P,"8,3","P8,3",8,3,Tall Goldenrod,3,120
+7/9/2026,EP,P,"8,3","P8,3",8,3,Bedstraw,3,5
+7/9/2026,EP,P,"8,3","P8,3",8,3,Daikon Radish,2,4
+7/9/2026,EP,P,"8,3","P8,3",8,3,American Fox Sedge,9,29
+7/9/2026,NK,P,"8,4","P8,4",8,4,Daikon Radish,5,7
+7/9/2026,NK,P,"8,4","P8,4",8,4,Sensitive Fern,13,40
+7/9/2026,NK,P,"8,4","P8,4",8,4,Purple Loosestrife,5,88
+7/9/2026,NK,P,"8,4","P8,4",8,4,Yellow Wood-sorrel,17,13
+7/9/2026,NK,P,"8,4","P8,4",8,4,Strawberry,2,10
+7/9/2026,NK,P,"8,4","P8,4",8,4,Trailing Cinquefoil,2,30
+7/9/2026,NK,P,"8,4","P8,4",8,4,Queen Anne's Lace,5,7
+7/9/2026,NK,P,"8,4","P8,4",8,4,American Fox Sedge,21,79
+7/9/2026,NK,P,"8,4","P8,4",8,4,Blunt Broom Sedge,13,62
+7/9/2026,NK,P,"8,4","P8,4",8,4,Path Rush,17,45
+7/9/2026,NK,P,"8,4","P8,4",8,4,Lesser Stitchwort,1,23
+7/9/2026,EP,P,"8,5","P8,5",8,5,Purple Loosestrife,7,107
+7/9/2026,EP,P,"8,5","P8,5",8,5,Lupine,5,89
+7/9/2026,EP,P,"8,5","P8,5",8,5,Timothy,25,72
+7/9/2026,EP,P,"8,5","P8,5",8,5,American Fox Sedge,30,51
+7/9/2026,EP,P,"8,5","P8,5",8,5,Yellow Wood-sorrel,16,27
+7/9/2026,EP,P,"8,5","P8,5",8,5,Daikon Radish,3,6
+7/9/2026,EP,P,"8,6","P8,6",8,6,Trailing Cinquefoil,3,11
+7/9/2026,EP,P,"8,6","P8,6",8,6,Bedstraw,2,8
+7/9/2026,EP,P,"8,6","P8,6",8,6,Tall Goldenrod,3,120
+7/9/2026,EP,P,"8,6","P8,6",8,6,Sensitive Fern,3,51
+7/9/2026,EP,P,"8,6","P8,6",8,6,Clover (Unknown),16,6
+7/9/2026,EP,P,"8,6","P8,6",8,6,Sweet Vernal Grass,10,62
+7/9/2026,EP,P,"8,6","P8,6",8,6,American Fox Sedge,25,74
+7/9/2026,EP,P,"8,6","P8,6",8,6,Blunt Broom Sedge,25,70
+7/9/2026,EP,P,"8,6","P8,6",8,6,Daikon Radish,12,7
+7/9/2026,EP,P,"8,6","P8,6",8,6,Smooth Meadow Grass,10,58
+7/9/2026,EP,P,"8,6","P8,6",8,6,Queen Anne's Lace,6,28
+7/9/2026,NK,P,"8,7","P8,7",8,7,Daikon Radish,10,8
+7/9/2026,NK,P,"8,7","P8,7",8,7,Strawberry,4,7
+7/9/2026,NK,P,"8,7","P8,7",8,7,Giant Goldenrod,3,74
+7/9/2026,NK,P,"8,7","P8,7",8,7,Bedstraw,20,43
+7/9/2026,NK,P,"8,7","P8,7",8,7,Queen Anne's Lace,15,7
+7/9/2026,NK,P,"8,7","P8,7",8,7,Common Buckthorn,7,54
+7/9/2026,NK,P,"8,7","P8,7",8,7,Yellow Wood-sorrel,7,3
+7/9/2026,NK,P,"8,7","P8,7",8,7,Meadow Spikemoss,14,1
+7/9/2026,NK,P,"8,7","P8,7",8,7,Red Clover,3,5
+7/9/2026,NK,P,"8,7","P8,7",8,7,Ticklegrass,23,69
+7/9/2026,NK,P,"8,7","P8,7",8,7,Common Bent,11,34
+7/9/2026,NK,P,"8,7","P8,7",8,7,Path Rush,4,31
+7/9/2026,NK,P,"8,8","P8,8",8,8,Oregano,23,35
+7/9/2026,NK,P,"8,8","P8,8",8,8,Strawberry,3,13
+7/9/2026,NK,P,"8,8","P8,8",8,8,Daikon Radish,7,10
+7/9/2026,NK,P,"8,8","P8,8",8,8,Bedstraw,31,55
+7/9/2026,NK,P,"8,8","P8,8",8,8,Common Cinquefoil,2,13
+7/9/2026,NK,P,"8,8","P8,8",8,8,Trailing Cinquefoil,3,30
+7/9/2026,NK,P,"8,8","P8,8",8,8,Sweet Vernal Grass,10,21
+7/9/2026,NK,P,"8,8","P8,8",8,8,Soft Rush,13,40
+7/9/2026,NK,P,"8,8","P8,8",8,8,Queen Anne's Lace,25,14
+7/9/2026,NK,P,"8,8","P8,8",8,8,Red Clover,23,13
+7/9/2026,NK,P,"8,8","P8,8",8,8,Yellow Wood-sorrel,9,5
+7/9/2026,NK,P,"8,8","P8,8",8,8,Orange Hawkweed,3,15
+7/9/2026,EP,P,"8,9","P8,9",8,9,Black Raspberry,7,10
+7/9/2026,EP,P,"8,9","P8,9",8,9,Trailing Cinquefoil,2,20
+7/9/2026,EP,P,"8,9","P8,9",8,9,Queen Anne's Lace,9,21
+7/9/2026,EP,P,"8,9","P8,9",8,9,Timothy,6,61
+7/9/2026,EP,P,"8,9","P8,9",8,9,Blunt Broom Sedge,10,29
+7/9/2026,EP,P,"8,9","P8,9",8,9,Daikon Radish,8,9
+7/9/2026,EP,P,"8,9","P8,9",8,9,Bedstraw,3,16
+7/9/2026,EP,P,"8,10","P8,10",8,10,Blunt Broom Sedge,12,53
+7/9/2026,EP,P,"8,10","P8,10",8,10,Lupine,6,51
+7/9/2026,EP,P,"8,10","P8,10",8,10,Queen Anne's Lace,17,67
+7/9/2026,EP,P,"8,10","P8,10",8,10,Smooth Meadow Grass,8,41
+7/9/2026,EP,P,"8,10","P8,10",8,10,Bedstraw,10,13
+7/9/2026,EP,P,"8,10","P8,10",8,10,Yellow Wood-sorrel,12,4
+7/9/2026,EP,P,"8,10","P8,10",8,10,St John's Wort,1,81
+7/9/2026,EP,P,"8,10","P8,10",8,10,Trailing Cinquefoil,1,11
+7/9/2026,EP,P,"8,10","P8,10",8,10,Daikon Radish,7,11
+7/9/2026,NK,P,"8,11","P8,11",8,11,Daikon Radish,3,7
+7/9/2026,NK,P,"8,11","P8,11",8,11,Oregano,31,88
+7/9/2026,NK,P,"8,11","P8,11",8,11,Blunt Broom Sedge,37,95
+7/9/2026,NK,P,"8,11","P8,11",8,11,Path Rush,6,26
+7/9/2026,NK,P,"8,11","P8,11",8,11,Queen Anne's Lace,2,4
+7/9/2026,NK,P,"8,11","P8,11",8,11,Red Clover,5,3
+7/9/2026,NK,P,"8,11","P8,11",8,11,Bedstraw,13,55
+7/9/2026,EP,P,"8,12","P8,12",8,12,Queen Anne's Lace,23,77
+7/9/2026,EP,P,"8,12","P8,12",8,12,Bedstraw,2,17
+7/9/2026,EP,P,"8,12","P8,12",8,12,Strawberry,7,10
+7/9/2026,EP,P,"8,12","P8,12",8,12,Daikon Radish,15,10
+7/9/2026,EP,P,"8,12","P8,12",8,12,Trailing Cinquefoil,4,21
+7/9/2026,EP,P,"8,12","P8,12",8,12,Yellow Wood-sorrel,15,5
+7/9/2026,EP,P,"8,12","P8,12",8,12,Blunt Broom Sedge,4,26
+7/9/2026,NK,P,"8,13","P8,13",8,13,Oregano,23,40
+7/9/2026,NK,P,"8,13","P8,13",8,13,Daikon Radish,3,8
+7/9/2026,NK,P,"8,13","P8,13",8,13,Strawberry,1,5
+7/9/2026,NK,P,"8,13","P8,13",8,13,Tall Goldenrod,3,73
+7/9/2026,NK,P,"8,13","P8,13",8,13,Sulphur Cinquefoil,2,57
+7/9/2026,NK,P,"8,13","P8,13",8,13,Blunt Broom Sedge,7,83
+7/9/2026,NK,P,"8,13","P8,13",8,13,Lesser Stitchwort,1,20
+7/9/2026,NK,P,"8,13","P8,13",8,13,Bedstraw,8,29
+7/9/2026,NK,P,"8,13","P8,13",8,13,Queen Anne's Lace,7,7
+7/9/2026,NK,P,"8,13","P8,13",8,13,Trailing Cinquefoil,3,11
+7/9/2026,NK,P,"8,13","P8,13",8,13,Red Clover,5,4
+7/9/2026,NK,P,"8,13","P8,13",8,13,Path Rush,17,28
+7/9/2026,NK,P,"8,13","P8,13",8,13,American Fox Sedge,13,47
+7/9/2026,NK,P,"8,13","P8,13",8,13,Yellow Wood-sorrel,1,4
+7/9/2026,NK,P,"8,14","P8,14",8,14,Daikon Radish,9,8
+7/9/2026,NK,P,"8,14","P8,14",8,14,Oregano,15,32
+7/9/2026,NK,P,"8,14","P8,14",8,14,Bedstraw,18,30
+7/9/2026,NK,P,"8,14","P8,14",8,14,Sensitive Fern,2,23
+7/9/2026,NK,P,"8,14","P8,14",8,14,Common Cinquefoil,2,8
+7/9/2026,NK,P,"8,14","P8,14",8,14,Yellow Wood-sorrel,5,7
+7/9/2026,NK,P,"8,14","P8,14",8,14,Queen Anne's Lace,15,6
+7/9/2026,NK,P,"8,14","P8,14",8,14,Sulphur Cinquefoil,3,7
+7/9/2026,NK,P,"8,14","P8,14",8,14,Path Rush,13,30
+7/9/2026,NK,P,"8,14","P8,14",8,14,Blunt Broom Sedge,7,26
+7/9/2026,NK,P,"8,14","P8,14",8,14,Common Bent,3,21
+7/9/2026,NK,P,"8,14","P8,14",8,14,Flat-top Goldenrod,1,45
+7/9/2026,EP,P,"8,15","P8,15",8,15,Sensitive Fern,11,25
+7/9/2026,EP,P,"8,15","P8,15",8,15,Daikon Radish,5,9
+7/9/2026,EP,P,"8,15","P8,15",8,15,Black Raspberry,2,10
+7/9/2026,EP,P,"8,15","P8,15",8,15,Bedstraw,3,13
+7/8/2026,OS,P,"9,0","P9,0",9,0,Daikon Radish,5,9
+7/8/2026,OS,P,"9,0","P9,0",9,0,Orange Hawkweed,5,14
+7/8/2026,OS,P,"9,0","P9,0",9,0,Sallow Sedge,13,41
+7/8/2026,OS,P,"9,0","P9,0",9,0,Bedstraw,10,22
+7/8/2026,OS,P,"9,0","P9,0",9,0,Sensitive Fern,7,34
+7/8/2026,OS,P,"9,0","P9,0",9,0,Oval Sedge,17,33
+7/8/2026,OS,P,"9,0","P9,0",9,0,Greater Straw Sedge,3,39
+7/8/2026,OS,P,"9,0","P9,0",9,0,Yellow Wood-sorrel,1,12
+7/8/2026,OS,P,"9,1","P9,1",9,1,Daikon Radish,21,10
+7/8/2026,OS,P,"9,1","P9,1",9,1,Tall Goldenrod,1,122
+7/8/2026,OS,P,"9,1","P9,1",9,1,Giant Goldenrod,4,88
+7/8/2026,OS,P,"9,1","P9,1",9,1,Wrinkleleaf Goldenrod,1,109
+7/8/2026,OS,P,"9,1","P9,1",9,1,Strawberry,3,19
+7/8/2026,OS,P,"9,1","P9,1",9,1,Blunt Broom Sedge,10,35
+7/8/2026,OS,P,"9,1","P9,1",9,1,Bedstraw,9,92
+7/8/2026,OS,P,"9,2","P9,2",9,2,Daikon Radish,9,8
+7/8/2026,OS,P,"9,2","P9,2",9,2,Tall Goldenrod,2,149
+7/8/2026,OS,P,"9,2","P9,2",9,2,Oval Sedge,13,27
+7/8/2026,OS,P,"9,2","P9,2",9,2,Oats,1,51
+7/8/2026,OS,P,"9,2","P9,2",9,2,Trailing Cinquefoil,1,12
+7/8/2026,OS,P,"9,2","P9,2",9,2,Blunt Broom Sedge,39,37
+7/8/2026,OS,P,"9,2","P9,2",9,2,White Tinged Sedge,10,26
+7/8/2026,OS,P,"9,2","P9,2",9,2,Yellow Wood-sorrel,6,7
+7/8/2026,OS,P,"9,2","P9,2",9,2,Bedstraw,3,4
+7/8/2026,OS,P,"9,2","P9,2",9,2,Common Speedwell,2,2
+7/8/2026,OS,P,"9,3","P9,3",9,3,Daikon Radish,3,4
+7/8/2026,OS,P,"9,3","P9,3",9,3,Flat-top Goldenrod,8,126
+7/8/2026,OS,P,"9,3","P9,3",9,3,American Fox Sedge,8,68
+7/8/2026,OS,P,"9,3","P9,3",9,3,Blunt Broom Sedge,35,65
+7/8/2026,OS,P,"9,3","P9,3",9,3,Yellow Wood-sorrel,1,11
+7/8/2026,OS,P,"9,3","P9,3",9,3,Trailing St John's Wort,4,89
+7/8/2026,OS,P,"9,3","P9,3",9,3,Bedstraw,7,57
+7/8/2026,OS,P,"9,3","P9,3",9,3,Common Bent,2,54
+7/8/2026,OS,P,"9,3","P9,3",9,3,Orange Hawkweed,1,2
+7/8/2026,OS,P,"9,3","P9,3",9,3,Soft Rush,5,42
+7/8/2026,OS,P,"9,3","P9,3",9,3,Queen Anne's Lace,1,5
+7/8/2026,OS,P,"9,4","P9,4",9,4,Lupine,2,55
+7/8/2026,OS,P,"9,4","P9,4",9,4,Trailing St John's Wort,3,82
+7/8/2026,OS,P,"9,4","P9,4",9,4,Oats,2,109
+7/8/2026,OS,P,"9,4","P9,4",9,4,Path Rush,25,38
+7/8/2026,OS,P,"9,4","P9,4",9,4,American Fox Sedge,7,62
+7/8/2026,OS,P,"9,4","P9,4",9,4,Flat-top Goldenrod,4,86
+7/8/2026,OS,P,"9,4","P9,4",9,4,Yellow Wood-sorrel,4,18
+7/8/2026,OS,P,"9,4","P9,4",9,4,Bedstraw,5,30
+7/8/2026,OS,P,"9,4","P9,4",9,4,Common Cinquefoil,1,27
+7/8/2026,OS,P,"9,4","P9,4",9,4,Oval Sedge,5,34
+7/8/2026,OS,P,"9,4","P9,4",9,4,Queen Anne's Lace,4,32
+7/8/2026,OS,P,"9,4","P9,4",9,4,Blunt Broom Sedge,10,31
+7/8/2026,OS,P,"9,4","P9,4",9,4,Sensitive Fern,6,11
+7/8/2026,OS,P,"9,4","P9,4",9,4,Common Bent,10,36
+7/8/2026,OS,P,"9,4","P9,4",9,4,Trailing St John's Wort,6,42
+7/8/2026,OS,P,"9,4","P9,4",9,4,Lesser Stitchwort,1,56
+7/8/2026,OS,P,"9,4","P9,4",9,4,Meadow Spikemoss,1,2
+7/8/2026,OS,P,"9,4","P9,4",9,4,Common Speedwell,2,3
+7/8/2026,OS,P,"9,5","P9,5",9,5,Oregano,18,41
+7/8/2026,OS,P,"9,5","P9,5",9,5,Daikon Radish,17,12
+7/8/2026,OS,P,"9,5","P9,5",9,5,Greater Straw Sedge,16,69
+7/8/2026,OS,P,"9,5","P9,5",9,5,Queen Anne's Lace,6,15
+7/8/2026,OS,P,"9,5","P9,5",9,5,Trailing Cinquefoil,1,35
+7/8/2026,OS,P,"9,5","P9,5",9,5,Bedstraw,10,44
+7/8/2026,OS,P,"9,5","P9,5",9,5,Flat-top Goldenrod,1,101
+7/8/2026,OS,P,"9,5","P9,5",9,5,Strawberry,1,16
+7/8/2026,OS,P,"9,5","P9,5",9,5,Path Rush,20,27
+7/8/2026,OS,P,"9,5","P9,5",9,5,American Fox Sedge,3,50
+7/8/2026,NK,P,"9,6","P9,6",9,6,Tall Goldenrod,1,85
+7/8/2026,NK,P,"9,6","P9,6",9,6,Flat-top Goldenrod,9,66
+7/8/2026,NK,P,"9,6","P9,6",9,6,Blunt Broom Sedge,27,41
+7/8/2026,NK,P,"9,6","P9,6",9,6,Daikon Radish,13,14
+7/8/2026,NK,P,"9,6","P9,6",9,6,Queen Anne's Lace,7,6
+7/8/2026,NK,P,"9,6","P9,6",9,6,Purple Loosestrife,1,88
+7/8/2026,NK,P,"9,6","P9,6",9,6,Path Rush,9,51
+7/8/2026,NK,P,"9,6","P9,6",9,6,Bedstraw,10,33
+7/8/2026,NK,P,"9,6","P9,6",9,6,Common Cinquefoil,2,7
+7/8/2026,NK,P,"9,6","P9,6",9,6,Timothy,3,56
+7/8/2026,EP,P,"9,7","P9,7",9,7,Daikon Radish,8,12
+7/8/2026,EP,P,"9,7","P9,7",9,7,Bedstraw,17,49
+7/8/2026,EP,P,"9,7","P9,7",9,7,Trailing Cinquefoil,1,29
+7/8/2026,EP,P,"9,7","P9,7",9,7,Red Clover,4,4
+7/8/2026,EP,P,"9,7","P9,7",9,7,Tall Goldenrod,3,116
+7/8/2026,EP,P,"9,7","P9,7",9,7,Timothy,20,62
+7/8/2026,EP,P,"9,7","P9,7",9,7,Blunt Broom Sedge,7,18
+7/8/2026,EP,P,"9,8","P9,8",9,8,Daikon Radish,11,8
+7/8/2026,EP,P,"9,8","P9,8",9,8,Yellow Wood-sorrel,10,25
+7/8/2026,EP,P,"9,8","P9,8",9,8,Trailing Cinquefoil,2,20
+7/8/2026,EP,P,"9,8","P9,8",9,8,Queen Anne's Lace,13,17
+7/8/2026,EP,P,"9,8","P9,8",9,8,Common Eastern Fleabane,2,7
+7/8/2026,EP,P,"9,8","P9,8",9,8,Bedstraw,3,26
+7/8/2026,EP,P,"9,8","P9,8",9,8,Timothy,15,22
+7/8/2026,EP,P,"9,8","P9,8",9,8,Blunt Broom Sedge,12,57
+7/8/2026,EP,P,"9,8","P9,8",9,8,Clover (Unknown),3,6
+7/8/2026,NK,P,"9,9","P9,9",9,9,Oregano,35,46
+7/8/2026,NK,P,"9,9","P9,9",9,9,Bedstraw,23,40
+7/8/2026,NK,P,"9,9","P9,9",9,9,Common Bent,4,40
+7/8/2026,NK,P,"9,9","P9,9",9,9,Lesser Stitchwort,2,57
+7/8/2026,NK,P,"9,9","P9,9",9,9,Daikon Radish,18,13
+7/8/2026,NK,P,"9,9","P9,9",9,9,Blunt Broom Sedge,43,79
+7/8/2026,NK,P,"9,9","P9,9",9,9,Queen Anne's Lace,17,8
+7/8/2026,NK,P,"9,9","P9,9",9,9,Timothy,7,52
+7/8/2026,NK,P,"9,9","P9,9",9,9,Trailing Cinquefoil,1,22
+7/8/2026,NK,P,"9,9","P9,9",9,9,Common Cinquefoil,4,7
+7/8/2026,NK,P,"9,9","P9,9",9,9,Yellow Wood-sorrel,6,6
+7/8/2026,NK,P,"9,9","P9,9",9,9,Violet,1,5
+7/8/2026,NK,P,"9,10","P9,10",9,10,Oregano,67,52
+7/8/2026,NK,P,"9,10","P9,10",9,10,Daikon Radish,33,12
+7/8/2026,NK,P,"9,10","P9,10",9,10,Bedstraw,8,60
+7/8/2026,NK,P,"9,10","P9,10",9,10,Blunt Broom Sedge,20,52
+7/8/2026,NK,P,"9,10","P9,10",9,10,Timothy,7,45
+7/8/2026,NK,P,"9,10","P9,10",9,10,Yellow Wood-sorrel,13,7
+7/8/2026,NK,P,"9,10","P9,10",9,10,Queen Anne's Lace,3,7
+7/8/2026,EP,P,"9,11","P9,11",9,11,Trailing Cinquefoil,2,14
+7/8/2026,EP,P,"9,11","P9,11",9,11,Bedstraw,4,15
+7/8/2026,EP,P,"9,11","P9,11",9,11,Yellow Wood-sorrel,13,12
+7/8/2026,EP,P,"9,11","P9,11",9,11,Daikon Radish,1,2
+7/8/2026,EP,P,"9,11","P9,11",9,11,Tall Goldenrod,1,89
+7/8/2026,EP,P,"9,11","P9,11",9,11,Queen Anne's Lace,8,12
+7/8/2026,NK,P,"9,12","P9,12",9,12,Oregano,16,35
+7/8/2026,NK,P,"9,12","P9,12",9,12,Path Rush,11,39
+7/8/2026,NK,P,"9,12","P9,12",9,12,Daikon Radish,26,11
+7/8/2026,NK,P,"9,12","P9,12",9,12,Yellow Wood-sorrel,21,11
+7/8/2026,NK,P,"9,12","P9,12",9,12,Blunt Broom Sedge,33,64
+7/8/2026,NK,P,"9,12","P9,12",9,12,Common Cinquefoil,1,7
+7/8/2026,NK,P,"9,12","P9,12",9,12,Timothy,4,20
+7/8/2026,NK,P,"9,12","P9,12",9,12,Queen Anne's Lace,10,5
+7/8/2026,NK,P,"9,12","P9,12",9,12,Bedstraw,10,26
+7/8/2026,NK,P,"9,12","P9,12",9,12,Common Bent,4,38
+7/8/2026,NK,P,"9,13","P9,13",9,13,Tall Goldenrod,3,48
+7/8/2026,NK,P,"9,13","P9,13",9,13,Trailing Cinquefoil,3,26
+7/8/2026,NK,P,"9,13","P9,13",9,13,Blunt Broom Sedge,26,52
+7/8/2026,NK,P,"9,13","P9,13",9,13,Yellow Wood-sorrel,12,5
+7/8/2026,NK,P,"9,13","P9,13",9,13,Bedstraw,37,46
+7/8/2026,NK,P,"9,13","P9,13",9,13,Queen Anne's Lace,23,55
+7/8/2026,NK,P,"9,13","P9,13",9,13,Daikon Radish,12,14
+7/8/2026,EP,P,"9,14","P9,14",9,14,Strawberry,7,31
+7/8/2026,EP,P,"9,14","P9,14",9,14,Blunt Broom Sedge,8,67
+7/8/2026,EP,P,"9,14","P9,14",9,14,Red Clover,2,16
+7/8/2026,EP,P,"9,14","P9,14",9,14,Timothy,7,28
+7/8/2026,EP,P,"9,14","P9,14",9,14,Daikon Radish,12,8
+7/8/2026,EP,P,"9,14","P9,14",9,14,Yellow Wood-sorrel,16,10
+7/8/2026,EP,P,"9,14","P9,14",9,14,Bedstraw,3,49
+7/8/2026,EP,P,"9,14","P9,14",9,14,Queen Anne's Lace,12,14
+7/8/2026,NK,P,"9,15","P9,15",9,15,Oregano,83,62
+7/8/2026,NK,P,"9,15","P9,15",9,15,Bedstraw,20,74
+7/8/2026,NK,P,"9,15","P9,15",9,15,Daikon Radish,7,9
+7/8/2026,NK,P,"9,15","P9,15",9,15,Yellow Wood-sorrel,5,16
+7/8/2026,NK,P,"9,15","P9,15",9,15,Common Eastern Fleabane,4,22
+7/8/2026,NK,P,"9,15","P9,15",9,15,Blunt Broom Sedge,21,70
+7/8/2026,NK,P,"9,15","P9,15",9,15,Common Cinquefoil,4,14
+7/8/2026,NK,P,"9,15","P9,15",9,15,Trailing Cinquefoil,1,20
+7/9/2026,DH,P,"10,0","P10,0",10,0,Tall Goldenrod,1,78
+7/9/2026,DH,P,"10,0","P10,0",10,0,Blunt Broom Sedge,14,26
+7/9/2026,DH,P,"10,0","P10,0",10,0,Sensitive Fern,7,63
+7/9/2026,DH,P,"10,0","P10,0",10,0,Oregano,3,26
+7/9/2026,DH,P,"10,0","P10,0",10,0,Daikon Radish,8,4
+7/9/2026,DH,P,"10,0","P10,0",10,0,Bedstraw,4,4
+7/9/2026,DH,P,"10,0","P10,0",10,0,Common Blackberry,1,11
+7/9/2026,DH,P,"10,1","P10,1",10,1,Tall Goldenrod,2,141
+7/9/2026,DH,P,"10,1","P10,1",10,1,Sensitive Fern,6,73
+7/9/2026,DH,P,"10,1","P10,1",10,1,Bedstraw,6,19
+7/9/2026,DH,P,"10,1","P10,1",10,1,Common Blackberry,1,21
+7/9/2026,DH,P,"10,1","P10,1",10,1,Yellow Wood-sorrel,9,4
+7/9/2026,DH,P,"10,1","P10,1",10,1,Blunt Broom Sedge,11,26
+7/9/2026,DH,P,"10,2","P10,2",10,2,Tall Goldenrod,1,169
+7/9/2026,DH,P,"10,2","P10,2",10,2,Blunt Broom Sedge,17,67
+7/9/2026,DH,P,"10,2","P10,2",10,2,Sensitive Fern,1,58
+7/9/2026,DH,P,"10,2","P10,2",10,2,Bedstraw,3,18
+7/9/2026,DH,P,"10,3","P10,3",10,3,Tall Goldenrod,2,120
+7/9/2026,DH,P,"10,3","P10,3",10,3,Common Cinquefoil,6,30
+7/9/2026,DH,P,"10,3","P10,3",10,3,Sensitive Fern,6,83
+7/9/2026,DH,P,"10,3","P10,3",10,3,Blunt Broom Sedge,17,67
+7/9/2026,DH,P,"10,3","P10,3",10,3,Yellow Wood-sorrel,4,3
+7/9/2026,DH,P,"10,4","P10,4",10,4,Sensitive Fern,6,25
+7/9/2026,DH,P,"10,4","P10,4",10,4,Queen Anne's Lace,2,5
+7/9/2026,DH,P,"10,4","P10,4",10,4,Blunt Broom Sedge,29,32
+7/9/2026,DH,P,"10,4","P10,4",10,4,Common Cinquefoil,4,26
+7/9/2026,DH,P,"10,4","P10,4",10,4,Daikon Radish,3,4
+7/9/2026,DH,P,"10,5","P10,5",10,5,Oregano,4,37
+7/9/2026,DH,P,"10,5","P10,5",10,5,Blunt Broom Sedge,30,70
+7/9/2026,DH,P,"10,5","P10,5",10,5,Sensitive Fern,3,32
+7/9/2026,DH,P,"10,5","P10,5",10,5,Daikon Radish,3,32
+7/9/2026,DH,P,"10,5","P10,5",10,5,Strawberry,4,14
+7/9/2026,DH,P,"10,5","P10,5",10,5,Queen Anne's Lace,3,10
+7/9/2026,DH,P,"10,5","P10,5",10,5,Yellow Wood-sorrel,14,6
+7/9/2026,DH,P,"10,5","P10,5",10,5,Bedstraw,3,9
+7/9/2026,DH,P,"10,5","P10,5",10,5,Tall Goldenrod,1,38
+7/9/2026,DH,P,"10,6","P10,6",10,6,Tall Goldenrod,6,114
+7/9/2026,DH,P,"10,6","P10,6",10,6,Oregano,9,32
+7/9/2026,DH,P,"10,6","P10,6",10,6,Queen Anne's Lace,10,25
+7/9/2026,DH,P,"10,6","P10,6",10,6,Yarrow,5,22
+7/9/2026,DH,P,"10,6","P10,6",10,6,Blunt Broom Sedge,14,51
+7/9/2026,DH,P,"10,6","P10,6",10,6,Daikon Radish,13,7
+7/9/2026,DH,P,"10,7","P10,7",10,7,Daikon Radish,12,10
+7/9/2026,DH,P,"10,7","P10,7",10,7,Queen Anne's Lace,16,27
+7/9/2026,DH,P,"10,7","P10,7",10,7,Bedstraw,8,66
+7/9/2026,DH,P,"10,7","P10,7",10,7,Blunt Broom Sedge,18,91
+7/9/2026,DH,P,"10,7","P10,7",10,7,Giant Goldenrod,4,39
+7/9/2026,DH,P,"10,7","P10,7",10,7,Yellow Wood-sorrel,3,5
+7/9/2026,DH,P,"10,8","P10,8",10,8,Bedstraw,6,75
+7/9/2026,DH,P,"10,8","P10,8",10,8,Queen Anne's Lace,12,20
+7/9/2026,DH,P,"10,8","P10,8",10,8,Common Eastern Fleabane,3,46
+7/9/2026,DH,P,"10,8","P10,8",10,8,Common Cinquefoil,4,5
+7/9/2026,DH,P,"10,8","P10,8",10,8,Daikon Radish,8,6
+7/9/2026,DH,P,"10,8","P10,8",10,8,Blunt Broom Sedge,16,52
+7/9/2026,DH,P,"10,8","P10,8",10,8,Yellow Wood-sorrel,2,3
+7/9/2026,DH,P,"10,9","P10,9",10,9,Oregano,9,35
+7/9/2026,DH,P,"10,9","P10,9",10,9,Blunt Broom Sedge,16,58
+7/9/2026,DH,P,"10,9","P10,9",10,9,Bedstraw,7,15
+7/9/2026,DH,P,"10,9","P10,9",10,9,Daikon Radish,8,6
+7/9/2026,DH,P,"10,9","P10,9",10,9,Queen Anne's Lace,6,3
+7/8/2026,DH,P,"10,10","P10,10",10,10,Oregano,20,49
+7/8/2026,DH,P,"10,10","P10,10",10,10,Bedstraw,9,26
+7/8/2026,DH,P,"10,10","P10,10",10,10,Daikon Radish,4,3
+7/8/2026,DH,P,"10,10","P10,10",10,10,Queen Anne's Lace,5,7
+7/8/2026,DH,P,"10,10","P10,10",10,10,Blunt Broom Sedge,9,52
+7/8/2026,DH,P,"10,11","P10,11",10,11,Daikon Radish,9,6
+7/8/2026,DH,P,"10,11","P10,11",10,11,Tall Goldenrod,1,74
+7/8/2026,DH,P,"10,11","P10,11",10,11,Queen Anne's Lace,8,12
+7/8/2026,DH,P,"10,11","P10,11",10,11,Yellow Wood-sorrel,3,3
+7/8/2026,DH,P,"10,11","P10,11",10,11,Bedstraw,8,9
+7/8/2026,DH,P,"10,12","P10,12",10,12,Oregano,12,48
+7/8/2026,DH,P,"10,12","P10,12",10,12,Tall Goldenrod,3,62
+7/8/2026,DH,P,"10,12","P10,12",10,12,Bedstraw,3,53
+7/8/2026,DH,P,"10,12","P10,12",10,12,Yellow Wood-sorrel,3,4
+7/8/2026,DH,P,"10,12","P10,12",10,12,Queen Anne's Lace,1,2
+7/8/2026,DH,P,"10,12","P10,12",10,12,Blunt Broom Sedge,11,18
+7/8/2026,DH,P,"10,12","P10,12",10,12,Lesser Stitchwort,3,11
+7/8/2026,DH,P,"10,13","P10,13",10,13,Daikon Radish,13,7
+7/8/2026,DH,P,"10,13","P10,13",10,13,Sensitive Fern,3,16
+7/8/2026,DH,P,"10,13","P10,13",10,13,Common Cinquefoil,2,22
+7/8/2026,DH,P,"10,13","P10,13",10,13,Queen Anne's Lace,1,10
+7/8/2026,DH,P,"10,13","P10,13",10,13,Bedstraw,4,52
+7/8/2026,DH,P,"10,13","P10,13",10,13,Common Eastern Fleabane,4,20
+7/8/2026,DH,P,"10,13","P10,13",10,13,Trailing Cinquefoil,1,12
+7/8/2026,DH,P,"10,13","P10,13",10,13,Blunt Broom Sedge,9,26
+7/8/2026,DH,P,"10,13","P10,13",10,13,Timothy,1,12
+7/8/2026,DH,P,"10,14","P10,14",10,14,Daikon Radish,18,8
+7/8/2026,DH,P,"10,14","P10,14",10,14,Queen Anne's Lace,8,40
+7/8/2026,DH,P,"10,14","P10,14",10,14,Common Cinquefoil,3,17
+7/8/2026,DH,P,"10,14","P10,14",10,14,Clover (Unknown),4,4
+7/8/2026,DH,P,"10,14","P10,14",10,14,Yellow Wood-sorrel,6,3
+7/8/2026,DH,P,"10,14","P10,14",10,14,Tall Goldenrod,1,87
+7/8/2026,DH,P,"10,15","P10,15",10,15,Oregano,16,57
+7/8/2026,DH,P,"10,15","P10,15",10,15,Daikon Radish,10,6
+7/8/2026,DH,P,"10,15","P10,15",10,15,Bedstraw,9,36
+7/8/2026,OS,P,"11,0","P11,0",11,0,Strawberry,2,29
+7/8/2026,OS,P,"11,0","P11,0",11,0,Daikon Radish,9,9
+7/8/2026,OS,P,"11,0","P11,0",11,0,Sensitive Fern,12,29
+7/8/2026,OS,P,"11,0","P11,0",11,0,Bedstraw,17,15
+7/8/2026,OS,P,"11,0","P11,0",11,0,Yellow Wood-sorrel,2,10
+7/8/2026,OS,P,"11,0","P11,0",11,0,Blunt Broom Sedge,20,44
+7/8/2026,OS,P,"11,0","P11,0",11,0,Common Cinquefoil,2,16
+7/8/2026,OS,P,"11,0","P11,0",11,0,Common Bent,15,42
+7/8/2026,CR,P,"11,1","P11,1",11,1,Daikon Radish,8,7
+7/8/2026,CR,P,"11,1","P11,1",11,1,Strawberry,1,12
+7/8/2026,CR,P,"11,1","P11,1",11,1,Tall Goldenrod,4,96
+7/8/2026,CR,P,"11,1","P11,1",11,1,Blunt Broom Sedge,5,77
+7/8/2026,CR,P,"11,1","P11,1",11,1,Common Cinquefoil,2,19
+7/8/2026,CR,P,"11,1","P11,1",11,1,Glossy Buckthorn,5,80
+7/8/2026,CR,P,"11,1","P11,1",11,1,Sensitive Fern,2,52
+7/8/2026,CR,P,"11,1","P11,1",11,1,Sallow Sedge,1,35
+7/8/2026,CR,P,"11,1","P11,1",11,1,Oregano,1,11
+7/8/2026,CR,P,"11,1","P11,1",11,1,Bedstraw,7,48
+7/8/2026,CR,P,"11,2","P11,2",11,2,Oregano,6,56
+7/8/2026,CR,P,"11,2","P11,2",11,2,Daikon Radish,8,5
+7/8/2026,CR,P,"11,2","P11,2",11,2,Sensitive Fern,6,45
+7/8/2026,CR,P,"11,2","P11,2",11,2,Path Rush,4,95
+7/8/2026,CR,P,"11,2","P11,2",11,2,Sallow Sedge,1,21
+7/8/2026,CR,P,"11,2","P11,2",11,2,Oval Sedge,30,70
+7/8/2026,CR,P,"11,2","P11,2",11,2,Tall Goldenrod,4,124
+7/8/2026,EP,P,"11,3","P11,3",11,3,Common Cinquefoil,4,22
+7/8/2026,EP,P,"11,3","P11,3",11,3,Blunt Broom Sedge,25,102
+7/8/2026,EP,P,"11,3","P11,3",11,3,American Fox Sedge,25,108
+7/8/2026,EP,P,"11,3","P11,3",11,3,Sallow Sedge,25,48
+7/8/2026,EP,P,"11,3","P11,3",11,3,Sensitive Fern,8,44
+7/8/2026,EP,P,"11,3","P11,3",11,3,Yellow Wood-sorrel,6,5
+7/8/2026,CR,P,"11,4","P11,4",11,4,Oregano,6,29
+7/8/2026,CR,P,"11,4","P11,4",11,4,Daikon Radish,11,9
+7/8/2026,CR,P,"11,4","P11,4",11,4,Path Rush,40,33
+7/8/2026,CR,P,"11,4","P11,4",11,4,Tall Goldenrod,1,69
+7/8/2026,CR,P,"11,4","P11,4",11,4,Sensitive Fern,7,15
+7/8/2026,CR,P,"11,4","P11,4",11,4,Queen Anne's Lace,3,8
+7/8/2026,CR,P,"11,4","P11,4",11,4,Orange Hawkweed,6,10
+7/8/2026,CR,P,"11,4","P11,4",11,4,Bedstraw,4,22
+7/8/2026,CR,P,"11,4","P11,4",11,4,Yellow Wood-sorrel,5,13
+7/8/2026,CR,P,"11,4","P11,4",11,4,Blunt Broom Sedge,27,23
+7/8/2026,EP,P,"11,5","P11,5",11,5,Lupine,6,62
+7/8/2026,EP,P,"11,5","P11,5",11,5,Trailing Cinquefoil,3,26
+7/8/2026,EP,P,"11,5","P11,5",11,5,Blunt Broom Sedge,50,58
+7/8/2026,EP,P,"11,5","P11,5",11,5,Daikon Radish,1,3
+7/8/2026,EP,P,"11,5","P11,5",11,5,Purple Loosestrife,1,66
+7/8/2026,EP,P,"11,6","P11,6",11,6,Lupine,3,13
+7/8/2026,EP,P,"11,6","P11,6",11,6,Daikon Radish,12,12
+7/8/2026,EP,P,"11,6","P11,6",11,6,Trailing Cinquefoil,7,17
+7/8/2026,EP,P,"11,6","P11,6",11,6,Tall Goldenrod,1,62
+7/8/2026,EP,P,"11,6","P11,6",11,6,Bedstraw,12,70
+7/8/2026,EP,P,"11,6","P11,6",11,6,Timothy,10,71
+7/8/2026,EP,P,"11,6","P11,6",11,6,Blunt Broom Sedge,30,36
+7/8/2026,EP,P,"11,6","P11,6",11,6,Strawberry,1,7
+7/8/2026,EP,P,"11,6","P11,6",11,6,Purple Loosestrife,1,40
+7/8/2026,CR,P,"11,7","P11,7",11,7,Oregano,6,41
+7/8/2026,CR,P,"11,7","P11,7",11,7,Daikon Radish,6,7
+7/8/2026,CR,P,"11,7","P11,7",11,7,Tall Goldenrod,3,136
+7/8/2026,CR,P,"11,7","P11,7",11,7,Bedstraw,4,53
+7/8/2026,CR,P,"11,7","P11,7",11,7,Violet,6,12
+7/8/2026,CR,P,"11,7","P11,7",11,7,Yellow Wood-sorrel,8,9
+7/8/2026,CR,P,"11,7","P11,7",11,7,Trailing Cinquefoil,2,44
+7/8/2026,CR,P,"11,7","P11,7",11,7,American Fox Sedge,1,20
+7/8/2026,CR,P,"11,7","P11,7",11,7,Blunt Broom Sedge,10,54
+7/8/2026,CR,P,"11,7","P11,7",11,7,Queen Anne's Lace,4,11
+7/8/2026,CR,P,"11,7","P11,7",11,7,Common Bent,6,55
+7/8/2026,CR,P,"11,7","P11,7",11,7,Orange Hawkweed,1,10
+7/8/2026,CR,P,"11,8","P11,8",11,8,Oregano,20,38
+7/8/2026,CR,P,"11,8","P11,8",11,8,Daikon Radish,10,15
+7/8/2026,CR,P,"11,8","P11,8",11,8,Timothy,7,51
+7/8/2026,CR,P,"11,8","P11,8",11,8,Queen Anne's Lace,8,28
+7/8/2026,CR,P,"11,8","P11,8",11,8,Common Cinquefoil,1,16
+7/8/2026,CR,P,"11,8","P11,8",11,8,Path Rush,15,41
+7/8/2026,CR,P,"11,8","P11,8",11,8,Trailing Cinquefoil,1,29
+7/8/2026,CR,P,"11,8","P11,8",11,8,Strawberry,3,15
+7/8/2026,CR,P,"11,8","P11,8",11,8,Violet,5,13
+7/8/2026,CR,P,"11,8","P11,8",11,8,Orange Hawkweed,1,20
+7/8/2026,CR,P,"11,8","P11,8",11,8,Bedstraw,4,87
+7/8/2026,CR,P,"11,8","P11,8",11,8,Maiden Pink,1,63
+7/8/2026,EP,P,"11,9","P11,9",11,9,Daikon Radish,13,11
+7/8/2026,EP,P,"11,9","P11,9",11,9,Queen Anne's Lace,7,74
+7/8/2026,EP,P,"11,9","P11,9",11,9,Timothy,25,81
+7/8/2026,EP,P,"11,9","P11,9",11,9,Trailing Cinquefoil,3,29
+7/8/2026,EP,P,"11,9","P11,9",11,9,Yellow Wood-sorrel,16,33
+7/8/2026,EP,P,"11,9","P11,9",11,9,Blunt Broom Sedge,25,91
+7/8/2026,EP,P,"11,9","P11,9",11,9,Bedstraw,1,17
+7/10/2026,OS,P,"11,10","P11,10",11,10,Timothy,9,79
+7/10/2026,OS,P,"11,10","P11,10",11,10,Purple Loosestrife,2,84
+7/10/2026,OS,P,"11,10","P11,10",11,10,Queen Anne's Lace,7,39
+7/10/2026,OS,P,"11,10","P11,10",11,10,Yellow Wood-sorrel,3,24
+7/10/2026,OS,P,"11,10","P11,10",11,10,Greater Straw Sedge,13,89
+7/10/2026,OS,P,"11,10","P11,10",11,10,Blunt Broom Sedge,7,42
+7/10/2026,OS,P,"11,10","P11,10",11,10,Tall Fescue,87,12
+7/10/2026,OS,P,"11,10","P11,10",11,10,Daikon Radish,13,9
+7/10/2026,OS,P,"11,10","P11,10",11,10,Common Cinquefoil,3,25
+7/10/2026,OS,P,"11,10","P11,10",11,10,Bedstraw,5,22
+7/10/2026,OS,P,"11,10","P11,10",11,10,Oval Sedge,4,27
+7/8/2026,CR,P,"11,11","P11,11",11,11,Oregano,19,54
+7/8/2026,CR,P,"11,11","P11,11",11,11,Daikon Radish,40,9
+7/8/2026,CR,P,"11,11","P11,11",11,11,Queen Anne's Lace,10,6
+7/8/2026,CR,P,"11,11","P11,11",11,11,Tall Goldenrod,2,81
+7/8/2026,CR,P,"11,11","P11,11",11,11,Timothy,15,48
+7/8/2026,CR,P,"11,11","P11,11",11,11,Common Cinquefoil,3,12
+7/8/2026,CR,P,"11,11","P11,11",11,11,Blunt Broom Sedge,10,28
+7/8/2026,CR,P,"11,11","P11,11",11,11,Yellow Wood-sorrel,5,3
+7/8/2026,CR,P,"11,11","P11,11",11,11,Clover (Unknown),5,3
+7/8/2026,EP,P,"11,12","P11,12",11,12,Daikon Radish,26,9
+7/8/2026,EP,P,"11,12","P11,12",11,12,Queen Anne's Lace,25,35
+7/8/2026,EP,P,"11,12","P11,12",11,12,Yellow Wood-sorrel,10,6
+7/8/2026,EP,P,"11,12","P11,12",11,12,Bedstraw,1,26
+7/8/2026,EP,P,"11,12","P11,12",11,12,Trailing Cinquefoil,1,11
+7/8/2026,EP,P,"11,12","P11,12",11,12,Tall Goldenrod,1,12
+7/8/2026,CR,P,"11,13","P11,13",11,13,Oregano,50,59
+7/8/2026,CR,P,"11,13","P11,13",11,13,Daikon Radish,30,10
+7/8/2026,CR,P,"11,13","P11,13",11,13,Bedstraw,7,59
+7/8/2026,CR,P,"11,13","P11,13",11,13,Oval Sedge,10,19
+7/8/2026,CR,P,"11,13","P11,13",11,13,White Clover,2,14
+7/8/2026,CR,P,"11,13","P11,13",11,13,Queen Anne's Lace,5,10
+7/8/2026,CR,P,"11,13","P11,13",11,13,Lesser Stitchwort,5,32
+7/8/2026,CR,P,"11,13","P11,13",11,13,Tall Goldenrod,1,96
+7/8/2026,CR,P,"11,13","P11,13",11,13,Timothy,5,29
+7/8/2026,CR,P,"11,14","P11,14",11,14,Oregano,21,42
+7/8/2026,CR,P,"11,14","P11,14",11,14,Daikon Radish,40,13
+7/8/2026,CR,P,"11,14","P11,14",11,14,Tall Goldenrod,2,112
+7/8/2026,CR,P,"11,14","P11,14",11,14,Bedstraw,8,33
+7/8/2026,CR,P,"11,14","P11,14",11,14,Common Bent,5,58
+7/8/2026,CR,P,"11,14","P11,14",11,14,Common Cinquefoil,2,25
+7/8/2026,EP,P,"11,15","P11,15",11,15,Bedstraw,3,30
+7/8/2026,EP,P,"11,15","P11,15",11,15,Queen Anne's Lace,16,87
+7/8/2026,EP,P,"11,15","P11,15",11,15,Blunt Broom Sedge,15,27
+7/8/2026,EP,P,"11,15","P11,15",11,15,Timothy,10,24
+7/8/2026,EP,P,"11,15","P11,15",11,15,Daikon Radish,10,11
+7/8/2026,EP,P,"11,15","P11,15",11,15,Yellow Wood-sorrel,10,6
+7/8/2026,EP,P,"12,0","P12,0",12,0,Lupine,8,89
+7/8/2026,EP,P,"12,0","P12,0",12,0,Daikon Radish,3,4
+7/8/2026,EP,P,"12,0","P12,0",12,0,Bedstraw,3,21
+7/8/2026,EP,P,"12,0","P12,0",12,0,Trailing Cinquefoil,5,79
+7/8/2026,EP,P,"12,0","P12,0",12,0,Sensitive Fern,12,4
+7/8/2026,EP,P,"12,0","P12,0",12,0,Sedge (wide),5,21
+7/8/2026,EP,P,"12,0","P12,0",12,0,Common Blackberry,2,10
+7/8/2026,NK,P,"12,1","P12,1",12,1,Strawberry,8,11
+7/8/2026,NK,P,"12,1","P12,1",12,1,Daikon Radish,6,9
+7/8/2026,NK,P,"12,1","P12,1",12,1,Wrinkleleaf Goldenrod,1,82
+7/8/2026,NK,P,"12,1","P12,1",12,1,Tall Goldenrod,1,78
+7/8/2026,NK,P,"12,1","P12,1",12,1,St John's Wort,1,79
+7/8/2026,NK,P,"12,1","P12,1",12,1,Sensitive Fern,13,50
+7/8/2026,NK,P,"12,1","P12,1",12,1,Blunt Broom Sedge,19,56
+7/8/2026,NK,P,"12,1","P12,1",12,1,Bedstraw,11,45
+7/8/2026,NK,P,"12,1","P12,1",12,1,Queen Anne's Lace,3,5
+7/8/2026,NK,P,"12,1","P12,1",12,1,Trailing Cinquefoil,5,13
+7/8/2026,NK,P,"12,1","P12,1",12,1,Bristly Clubmoss,5,6
+7/8/2026,NK,P,"12,1","P12,1",12,1,Yellow Wood-sorrel,4,23
+7/8/2026,NK,P,"12,2","P12,2",12,2,Oregano,8,41
+7/8/2026,NK,P,"12,2","P12,2",12,2,Strawberry,4,7
+7/8/2026,NK,P,"12,2","P12,2",12,2,Daikon Radish,27,12
+7/8/2026,NK,P,"12,2","P12,2",12,2,Tall Goldenrod,10,72
+7/8/2026,NK,P,"12,2","P12,2",12,2,Blunt Broom Sedge,18,73
+7/8/2026,NK,P,"12,2","P12,2",12,2,Trailing Cinquefoil,1,27
+7/8/2026,NK,P,"12,2","P12,2",12,2,Sensitive Fern,11,33
+7/8/2026,NK,P,"12,2","P12,2",12,2,Bedstraw,20,45
+7/8/2026,NK,P,"12,2","P12,2",12,2,Yellow Wood-sorrel,17,21
+7/8/2026,NK,P,"12,2","P12,2",12,2,Queen Anne's Lace,4,7
+7/8/2026,NK,P,"12,2","P12,2",12,2,Yarrow,1,21
+7/8/2026,EP,P,"12,3","P12,3",12,3,Daikon Radish,3,7
+7/8/2026,EP,P,"12,3","P12,3",12,3,Bedstraw,7,32
+7/8/2026,EP,P,"12,3","P12,3",12,3,Sensitive Fern,9,42
+7/8/2026,EP,P,"12,3","P12,3",12,3,Tall Goldenrod,1,83
+7/8/2026,EP,P,"12,3","P12,3",12,3,Sedge (wide),10,29
+7/8/2026,NK,P,"12,4","P12,4",12,4,Common Buttonbush,3,45
+7/8/2026,NK,P,"12,4","P12,4",12,4,Strawberry,1,11
+7/8/2026,NK,P,"12,4","P12,4",12,4,Tall Goldenrod,3,167
+7/8/2026,NK,P,"12,4","P12,4",12,4,Daikon Radish,10,9
+7/8/2026,NK,P,"12,4","P12,4",12,4,Sensitive Fern,7,48
+7/8/2026,NK,P,"12,4","P12,4",12,4,Purple Loosestrife,1,59
+7/8/2026,NK,P,"12,4","P12,4",12,4,Blunt Broom Sedge,8,53
+7/8/2026,NK,P,"12,4","P12,4",12,4,American Fox Sedge,14,94
+7/8/2026,NK,P,"12,4","P12,4",12,4,Queen Anne's Lace,7,17
+7/8/2026,NK,P,"12,4","P12,4",12,4,Common Bent,4,37
+7/8/2026,NK,P,"12,4","P12,4",12,4,Lupine,1,5
+7/8/2026,EP,P,"12,5","P12,5",12,5,Sensitive Fern,9,26
+7/8/2026,EP,P,"12,5","P12,5",12,5,Lupine,7,44
+7/8/2026,EP,P,"12,5","P12,5",12,5,Oats,1,146
+7/8/2026,EP,P,"12,5","P12,5",12,5,American Fox Sedge,10,52
+7/8/2026,EP,P,"12,5","P12,5",12,5,Tall Goldenrod,4,62
+7/8/2026,EP,P,"12,5","P12,5",12,5,Blunt Broom Sedge,10,51
+7/8/2026,EP,P,"12,5","P12,5",12,5,Daikon Radish,3,7
+7/8/2026,EP,P,"12,5","P12,5",12,5,Yellow Wood-sorrel,4,3
+7/8/2026,EP,P,"12,5","P12,5",12,5,Path Rush,10,38
+7/8/2026,EP,P,"12,5","P12,5",12,5,Queen Anne's Lace,4,24
+7/8/2026,EP,P,"12,5","P12,5",12,5,Bedstraw,1,10
+7/8/2026,EP,P,"12,5","P12,5",12,5,Clover (Unknown),1,4
+7/8/2026,EP,P,"12,5","P12,5",12,5,Purple Loosestrife,1,28
+7/8/2026,EP,P,"12,6","P12,6",12,6,Blunt Broom Sedge,15,81
+7/8/2026,EP,P,"12,6","P12,6",12,6,Queen Anne's Lace,11,18
+7/8/2026,EP,P,"12,6","P12,6",12,6,Clover (Unknown),3,5
+7/8/2026,EP,P,"12,6","P12,6",12,6,Common Cinquefoil,10,27
+7/8/2026,EP,P,"12,6","P12,6",12,6,Bedstraw,1,29
+7/8/2026,EP,P,"12,6","P12,6",12,6,Strawberry,1,12
+7/8/2026,EP,P,"12,6","P12,6",12,6,Daikon Radish,3,8
+7/8/2026,EP,P,"12,6","P12,6",12,6,Tall Goldenrod,1,73
+7/8/2026,EP,P,"12,6","P12,6",12,6,Sensitive Fern,1,16
+7/8/2026,EP,P,"12,6","P12,6",12,6,Common Bent,10,52
+7/8/2026,NK,P,"12,7","P12,7",12,7,Oregano,11,37
+7/8/2026,NK,P,"12,7","P12,7",12,7,Chive,2,44
+7/8/2026,NK,P,"12,7","P12,7",12,7,Strawberry,9,14
+7/8/2026,NK,P,"12,7","P12,7",12,7,Daikon Radish,7,8
+7/8/2026,NK,P,"12,7","P12,7",12,7,Violet,8,5
+7/8/2026,NK,P,"12,7","P12,7",12,7,Bedstraw,25,31
+7/8/2026,NK,P,"12,7","P12,7",12,7,Queen Anne's Lace,2,5
+7/8/2026,NK,P,"12,7","P12,7",12,7,Common Cinquefoil,3,6
+7/8/2026,NK,P,"12,7","P12,7",12,7,Tall Goldenrod,2,55
+7/8/2026,NK,P,"12,7","P12,7",12,7,Timothy,20,56
+7/8/2026,NK,P,"12,7","P12,7",12,7,Blunt Broom Sedge,7,87
+7/8/2026,NK,P,"12,7","P12,7",12,7,Trailing Cinquefoil,1,20
+7/8/2026,NK,P,"12,8","P12,8",12,8,Oregano,23,42
+7/8/2026,NK,P,"12,8","P12,8",12,8,Chive,5,26
+7/8/2026,NK,P,"12,8","P12,8",12,8,Tall Goldenrod,4,107
+7/8/2026,NK,P,"12,8","P12,8",12,8,Bedstraw,17,84
+7/8/2026,NK,P,"12,8","P12,8",12,8,Queen Anne's Lace,18,7
+7/8/2026,NK,P,"12,8","P12,8",12,8,Strawberry,1,6
+7/8/2026,NK,P,"12,8","P12,8",12,8,Yellow Wood-sorrel,35,9
+7/8/2026,NK,P,"12,8","P12,8",12,8,Sheet Moss,7,27
+7/8/2026,NK,P,"12,8","P12,8",12,8,Common Cinquefoil,2,7
+7/8/2026,NK,P,"12,8","P12,8",12,8,Timothy,7,27
+7/8/2026,NK,P,"12,8","P12,8",12,8,Blunt Broom Sedge,12,55
+7/8/2026,NK,P,"12,8","P12,8",12,8,Ticklegrass,11,41
+7/8/2026,NK,P,"12,8","P12,8",12,8,Path Rush,5,35
+7/8/2026,NK,P,"12,8","P12,8",12,8,Lesser Stitchwort,1,55
+7/8/2026,EP,P,"12,9","P12,9",12,9,Common Eastern Fleabane,2,69
+7/8/2026,EP,P,"12,9","P12,9",12,9,Smooth Meadow Grass,20,72
+7/8/2026,EP,P,"12,9","P12,9",12,9,Blunt Broom Sedge,30,77
+7/8/2026,EP,P,"12,9","P12,9",12,9,Queen Anne's Lace,12,28
+7/8/2026,EP,P,"12,9","P12,9",12,9,Daikon Radish,14,7
+7/8/2026,EP,P,"12,9","P12,9",12,9,Trailing Cinquefoil,1,14
+7/8/2026,EP,P,"12,9","P12,9",12,9,Bedstraw,2,12
+7/8/2026,EP,P,"12,9","P12,9",12,9,Yellow Wood-sorrel,1,3
+7/8/2026,EP,P,"12,9","P12,9",12,9,Common Bent,6,61
+7/8/2026,EP,P,"12,10","P12,10",12,10,Lupine,2,34
+7/8/2026,EP,P,"12,10","P12,10",12,10,Yellow Wood-sorrel,22,22
+7/8/2026,EP,P,"12,10","P12,10",12,10,Daikon Radish,10,8
+7/8/2026,EP,P,"12,10","P12,10",12,10,Remote Sedge,25,50
+7/8/2026,EP,P,"12,10","P12,10",12,10,Queen Anne's Lace,6,15
+7/8/2026,EP,P,"12,10","P12,10",12,10,Tall Goldenrod,1,103
+7/8/2026,NK,P,"12,11","P12,11",12,11,Oregano,40,53
+7/8/2026,NK,P,"12,11","P12,11",12,11,Yellow Wood-sorrel,15,12
+7/8/2026,NK,P,"12,11","P12,11",12,11,Tall Goldenrod,3,110
+7/8/2026,NK,P,"12,11","P12,11",12,11,Trailing Cinquefoil,2,14
+7/8/2026,NK,P,"12,11","P12,11",12,11,Sulphur Cinquefoil,2,13
+7/8/2026,NK,P,"12,11","P12,11",12,11,Queen Anne's Lace,7,6
+7/8/2026,NK,P,"12,11","P12,11",12,11,Bedstraw,5,10
+7/8/2026,NK,P,"12,11","P12,11",12,11,Lesser Stitchwort,1,10
+7/8/2026,NK,P,"12,11","P12,11",12,11,Timothy,9,43
+7/8/2026,NK,P,"12,11","P12,11",12,11,Blunt Broom Sedge,5,10
+7/8/2026,NK,P,"12,11","P12,11",12,11,Ticklegrass,15,49
+7/8/2026,NK,P,"12,11","P12,11",12,11,Path Rush,11,44
+7/8/2026,NK,P,"12,11","P12,11",12,11,Daikon Radish,1,10
+7/8/2026,EO,P,"12,12","P12,12",12,12,Daikon Radish,28,9
+7/8/2026,EO,P,"12,12","P12,12",12,12,Queen Anne's Lace,18,38
+7/8/2026,EO,P,"12,12","P12,12",12,12,Blunt Broom Sedge,10,44
+7/8/2026,EO,P,"12,12","P12,12",12,12,Sensitive Fern,3,15
+7/8/2026,EO,P,"12,12","P12,12",12,12,Yellow Wood-sorrel,5,9
+7/8/2026,EO,P,"12,12","P12,12",12,12,Clover (Unknown),4,13
+7/8/2026,EO,P,"12,12","P12,12",12,12,Timothy,25,57
+7/8/2026,EO + NK,P,"12,13","P12,13",12,13,Oregano,51,38
+7/8/2026,EO + NK,P,"12,13","P12,13",12,13,Tall Goldenrod,3,50
+7/8/2026,EO + NK,P,"12,13","P12,13",12,13,Daikon Radish,14,12
+7/8/2026,EO + NK,P,"12,13","P12,13",12,13,Bedstraw,10,35
+7/8/2026,EO + NK,P,"12,13","P12,13",12,13,Queen Anne's Lace,6,8
+7/8/2026,EO + NK,P,"12,13","P12,13",12,13,Common Cinquefoil,5,6
+7/8/2026,EO + NK,P,"12,13","P12,13",12,13,Yellow Wood-sorrel,13,3
+7/8/2026,EO + NK,P,"12,13","P12,13",12,13,Timothy,5,37
+7/8/2026,EO + NK,P,"12,13","P12,13",12,13,Blunt Broom Sedge,18,34
+7/8/2026,EO + NK,P,"12,13","P12,13",12,13,Ticklegrass,10,22
+7/8/2026,EO + NK,P,"12,14","P12,14",12,14,Oregano,81,40
+7/8/2026,EO + NK,P,"12,14","P12,14",12,14,Daikon Radish,34,12
+7/8/2026,EO + NK,P,"12,14","P12,14",12,14,Queen Anne's Lace,8,16
+7/8/2026,EO + NK,P,"12,14","P12,14",12,14,Trailing Cinquefoil,2,8
+7/8/2026,EO + NK,P,"12,14","P12,14",12,14,Bedstraw,19,51
+7/8/2026,EO + NK,P,"12,14","P12,14",12,14,Timothy,9,35
+7/8/2026,EO + NK,P,"12,14","P12,14",12,14,Blunt Broom Sedge,6,46
+7/8/2026,EO + NK,P,"12,14","P12,14",12,14,American Fox Sedge,5,75
+7/7/2026,EO + NK,P,"12,15","P12,15",12,15,Bedstraw,6,33
+7/8/2026,EO + NK,P,"12,15","P12,15",12,15,Tall Goldenrod,1,66
+7/8/2026,EO + NK,P,"12,15","P12,15",12,15,Daikon Radish,19,11
+7/8/2026,EO + NK,P,"12,15","P12,15",12,15,Queen Anne's Lace,15,30
+7/8/2026,EO + NK,P,"12,15","P12,15",12,15,Trailing Cinquefoil,1,8
+7/8/2026,EO + NK,P,"12,15","P12,15",12,15,Blunt Broom Sedge,15,33
+7/7/2026,EO,P,"13,0","P13,0",13,0,Oregano,6,32
+7/7/2026,EO,P,"13,0","P13,0",13,0,Strawberry,9,14
+7/7/2026,EO,P,"13,0","P13,0",13,0,Daikon Radish,7,11
+7/7/2026,EO,P,"13,0","P13,0",13,0,Common Eastern Fleabane,4,19
+7/7/2026,EO,P,"13,0","P13,0",13,0,Giant Goldenrod,2,48
+7/7/2026,EO,P,"13,0","P13,0",13,0,Sensitive Fern,4,39
+7/7/2026,EO,P,"13,0","P13,0",13,0,Blunt Broom Sedge,10,31
+7/7/2026,EO,P,"13,0","P13,0",13,0,Sweet Vernal Grass,2,40
+7/7/2026,EO,P,"13,0","P13,0",13,0,Oval Sedge,35,54
+7/7/2026,EO,P,"13,0","P13,0",13,0,Common Cinquefoil,2,4
+7/7/2026,EO,P,"13,1","P13,1",13,1,Lupine,7,43
+7/7/2026,EO,P,"13,1","P13,1",13,1,Daikon Radish,7,11
+7/7/2026,EO,P,"13,1","P13,1",13,1,Trailing Cinquefoil,15,17
+7/7/2026,EO,P,"13,1","P13,1",13,1,Oval Sedge,15,44
+7/7/2026,EO,P,"13,1","P13,1",13,1,Bedstraw,1,33
+7/7/2026,EO,P,"13,2","P13,2",13,2,Daikon Radish,12,7
+7/7/2026,EO,P,"13,2","P13,2",13,2,White Clover,4,4
+7/7/2026,EO,P,"13,2","P13,2",13,2,Tall Goldenrod,3,108
+7/7/2026,EO,P,"13,2","P13,2",13,2,Bedstraw,6,27
+7/7/2026,EO,P,"13,2","P13,2",13,2,Yellow Wood-sorrel,18,2
+7/7/2026,EO,P,"13,2","P13,2",13,2,Trailing Cinquefoil,3,13
+7/7/2026,EO,P,"13,2","P13,2",13,2,Strawberry,2,12
+7/7/2026,EO,P,"13,2","P13,2",13,2,Queen Anne's Lace,3,4
+7/7/2026,EO,P,"13,2","P13,2",13,2,Oval Sedge,26,99
+7/7/2026,EO,P,"13,2","P13,2",13,2,Common Bent,9,32
+7/7/2026,EO,P,"13,3","P13,3",13,3,Sensitive Fern,7,52
+7/7/2026,EO,P,"13,3","P13,3",13,3,Bedstraw,7,40
+7/7/2026,EO,P,"13,3","P13,3",13,3,Blunt Broom Sedge,15,38
+7/7/2026,EO,P,"13,3","P13,3",13,3,Tall Goldenrod,3,127
+7/7/2026,EO,P,"13,3","P13,3",13,3,Queen Anne's Lace,7,3
+7/7/2026,EO,P,"13,3","P13,3",13,3,White Clover,2,3
+7/7/2026,EO,P,"13,4","P13,4",13,4,Sensitive Fern,13,35
+7/7/2026,EO,P,"13,4","P13,4",13,4,Path Rush,7,81
+7/7/2026,EO,P,"13,4","P13,4",13,4,Remote Sedge,12,56
+7/7/2026,EO,P,"13,4","P13,4",13,4,Blunt Broom Sedge,20,43
+7/7/2026,EO,P,"13,4","P13,4",13,4,Bedstraw,4,38
+7/7/2026,EO,P,"13,4","P13,4",13,4,Queen Anne's Lace,5,7
+7/7/2026,EO,P,"13,4","P13,4",13,4,Clover (Unknown),3,5
+7/7/2026,EO,P,"13,4","P13,4",13,4,Daikon Radish,9,6
+7/7/2026,EO,P,"13,5","P13,5",13,5,Oregano,6,58
+7/7/2026,EO,P,"13,5","P13,5",13,5,Chive,7,41
+7/7/2026,EO,P,"13,5","P13,5",13,5,Daikon Radish,19,4
+7/7/2026,EO,P,"13,5","P13,5",13,5,Sensitive Fern,10,34
+7/7/2026,EO,P,"13,5","P13,5",13,5,Strawberry,10,34
+7/7/2026,EO,P,"13,5","P13,5",13,5,Quackgrass,10,41
+7/7/2026,EO,P,"13,5","P13,5",13,5,Blunt Broom Sedge,20,44
+7/7/2026,EO,P,"13,5","P13,5",13,5,American Fox Sedge,5,57
+7/7/2026,EO,P,"13,5","P13,5",13,5,Bedstraw,2,28
+7/7/2026,EO,P,"13,5","P13,5",13,5,Queen Anne's Lace,5,9
+7/7/2026,EO + NK,P,"13,6","P13,6",13,6,Daikon Radish,14,2
+7/7/2026,EO + NK,P,"13,6","P13,6",13,6,Strawberry,6,18
+7/7/2026,EO + NK,P,"13,6","P13,6",13,6,Oregano,2,28
+7/7/2026,EO + NK,P,"13,6","P13,6",13,6,Bedstraw,9,53
+7/7/2026,EO + NK,P,"13,6","P13,6",13,6,Sensitive Fern,2,5
+7/7/2026,EO + NK,P,"13,6","P13,6",13,6,Soft Rush,10,36
+7/7/2026,EO + NK,P,"13,6","P13,6",13,6,Blunt Broom Sedge,25,39
+7/7/2026,EO + NK,P,"13,6","P13,6",13,6,Quackgrass,15,65
+7/7/2026,EO + NK,P,"13,6","P13,6",13,6,Common Eastern Fleabane,16,68
+7/7/2026,EO + NK,P,"13,6","P13,6",13,6,Purple Loosestrife,2,56
+7/7/2026,EO + NK,P,"13,7","P13,7",13,7,Tall Goldenrod,7,104
+7/7/2026,EO + NK,P,"13,7","P13,7",13,7,Clover (Unknown),23,6
+7/7/2026,EO + NK,P,"13,7","P13,7",13,7,Trailing Cinquefoil,3,5
+7/7/2026,EO + NK,P,"13,7","P13,7",13,7,Bedstraw,4,18
+7/7/2026,EO + NK,P,"13,7","P13,7",13,7,Remote Sedge,6,17
+7/7/2026,EO + NK,P,"13,7","P13,7",13,7,Path Rush,10,21
+7/7/2026,EO + NK,P,"13,8","P13,8",13,8,Daikon Radish,3,3
+7/7/2026,EO + NK,P,"13,8","P13,8",13,8,Clover (Unknown),20,6
+7/7/2026,EO + NK,P,"13,8","P13,8",13,8,Tall Goldenrod,3,86
+7/7/2026,EO + NK,P,"13,8","P13,8",13,8,Trailing Cinquefoil,5,16
+7/7/2026,EO + NK,P,"13,8","P13,8",13,8,Bedstraw,4,14
+7/7/2026,EO + NK,P,"13,8","P13,8",13,8,Common Bent,3,15
+7/7/2026,EO + NK,P,"13,8","P13,8",13,8,Remote Sedge,20,37
+7/7/2026,EO + NK,P,"13,8","P13,8",13,8,Queen Anne's Lace,7,20
+7/7/2026,EO + NK,P,"13,8","P13,8",13,8,Quackgrass,4,40
+7/7/2026,EO + NK,P,"13,9","P13,9",13,9,Daikon Radish,20,8
+7/7/2026,EO + NK,P,"13,9","P13,9",13,9,Oregano,10,44
+7/7/2026,EO + NK,P,"13,9","P13,9",13,9,Trailing Cinquefoil,2,21
+7/7/2026,EO + NK,P,"13,9","P13,9",13,9,Blunt Broom Sedge,14,37
+7/7/2026,EO + NK,P,"13,9","P13,9",13,9,Queen Anne's Lace,7,4
+7/7/2026,EO + NK,P,"13,9","P13,9",13,9,Sedge (wide),5,32
+7/7/2026,EO + NK,P,"13,9","P13,9",13,9,Bedstraw,14,37
+7/7/2026,EO + NK,P,"13,9","P13,9",13,9,Clover (Unknown),6,7
+7/7/2026,EO + NK,P,"13,9","P13,9",13,9,Yellow Wood-sorrel,4,6
+7/7/2026,EO + NK,P,"13,10","P13,10",13,10,Oregano,41,50
+7/7/2026,EO + NK,P,"13,10","P13,10",13,10,Chive,5,44
+7/7/2026,EO + NK,P,"13,10","P13,10",13,10,Daikon Radish,30,10
+7/7/2026,EO + NK,P,"13,10","P13,10",13,10,Oval Sedge,18,238
+7/7/2026,EO + NK,P,"13,10","P13,10",13,10,Sulphur Cinquefoil,4,18
+7/7/2026,EO + NK,P,"13,10","P13,10",13,10,Timothy,6,18
+7/7/2026,EO + NK,P,"13,10","P13,10",13,10,Bedstraw,10,41
+7/7/2026,EO + NK,P,"13,10","P13,10",13,10,Queen Anne's Lace,5,9
+7/7/2026,EO + NK,P,"13,11","P13,11",13,11,Path Rush,15,74
+7/7/2026,EO + NK,P,"13,11","P13,11",13,11,Sulphur Cinquefoil,1,59
+7/7/2026,EO + NK,P,"13,11","P13,11",13,11,Tall Goldenrod,1,71
+7/7/2026,EO + NK,P,"13,11","P13,11",13,11,Queen Anne's Lace,11,26
+7/7/2026,EO + NK,P,"13,11","P13,11",13,11,Yellow Wood-sorrel,10,8
+7/7/2026,EO + NK,P,"13,11","P13,11",13,11,Clover (Unknown),7,4
+7/7/2026,EO + NK,P,"13,11","P13,11",13,11,Daikon Radish,3,3
+7/7/2026,EO + NK,P,"13,11","P13,11",13,11,Bedstraw,2,31
+7/7/2026,EO + NK,P,"13,11","P13,11",13,11,Common Bent,10,38
+7/7/2026,EO + NK,P,"13,11","P13,11",13,11,Lesser Stitchwort,2,25
+7/7/2026,EO + NK,P,"13,12","P13,12",13,12,Oregano,26,47
+7/7/2026,EO + NK,P,"13,12","P13,12",13,12,Daikon Radish,12,12
+7/7/2026,EO + NK,P,"13,12","P13,12",13,12,Blunt Broom Sedge,16,45
+7/7/2026,EO + NK,P,"13,12","P13,12",13,12,Bedstraw,20,40
+7/7/2026,EO + NK,P,"13,12","P13,12",13,12,Sulphur Cinquefoil,5,10
+7/7/2026,EO + NK,P,"13,12","P13,12",13,12,Sensitive Fern,2,22
+7/7/2026,EO + NK,P,"13,12","P13,12",13,12,Queen Anne's Lace,5,10
+7/7/2026,EO + NK,P,"13,12","P13,12",13,12,Timothy,7,41
+7/7/2026,EO + NK,P,"13,13","P13,13",13,13,Tall Goldenrod,2,60
+7/7/2026,EO + NK,P,"13,13","P13,13",13,13,Queen Anne's Lace,17,32
+7/7/2026,EO + NK,P,"13,13","P13,13",13,13,Yellow Wood-sorrel,15,6
+7/7/2026,EO + NK,P,"13,13","P13,13",13,13,Bedstraw,3,33
+7/7/2026,EO + NK,P,"13,13","P13,13",13,13,Common Eastern Fleabane,2,
+7/7/2026,EO + NK,P,"13,13","P13,13",13,13,Clover (Unknown),7,8
+7/7/2026,EO + NK,P,"13,13","P13,13",13,13,Daikon Radish,4,5
+7/7/2026,EO + NK,P,"13,14","P13,14",13,14,Daikon Radish,3,5
+7/7/2026,EO + NK,P,"13,14","P13,14",13,14,Queen Anne's Lace,20,17
+7/7/2026,EO + NK,P,"13,14","P13,14",13,14,Yellow Wood-sorrel,30,7
+7/7/2026,EO + NK,P,"13,14","P13,14",13,14,Trailing Cinquefoil,1,13
+7/7/2026,EO + NK,P,"13,14","P13,14",13,14,Bedstraw,1,19
+7/7/2026,EO + NK,P,"13,14","P13,14",13,14,Quackgrass,5,9
+7/7/2026,EO + NK,P,"13,15","P13,15",13,15,Daikon Radish,16,12
+7/7/2026,EO + NK,P,"13,15","P13,15",13,15,Oregano,103,50
+7/7/2026,EO + NK,P,"13,15","P13,15",13,15,Bedstraw,23,45
+7/7/2026,EO + NK,P,"13,15","P13,15",13,15,Yellow Wood-sorrel,12,3
+7/7/2026,EO + NK,P,"13,15","P13,15",13,15,Sweet Vernal Grass,7,43
+7/7/2026,EO + NK,P,"13,15","P13,15",13,15,Blunt Broom Sedge,15,37
+7/7/2026,EO + NK,P,"13,15","P13,15",13,15,Sulphur Cinquefoil,1,12
+7/8/2026,CR,P,"14,0","P14,0",14,0,Daikon Radish,20,8
+7/8/2026,CR,P,"14,0","P14,0",14,0,White Clover,1,29
+7/8/2026,CR,P,"14,0","P14,0",14,0,Greater Straw Sedge,2,10
+7/8/2026,CR,P,"14,0","P14,0",14,0,Yellow Wood-sorrel,10,26
+7/8/2026,CR,P,"14,0","P14,0",14,0,Trailing Cinquefoil,2,33
+7/8/2026,CR,P,"14,0","P14,0",14,0,Sensitive Fern,5,24
+7/8/2026,CR,P,"14,0","P14,0",14,0,Yarrow,11,27
+7/8/2026,CR,P,"14,0","P14,0",14,0,Oregano,1,20
+7/8/2026,CR,P,"14,0","P14,0",14,0,Common Cinquefoil,8,26
+7/8/2026,CR,P,"14,0","P14,0",14,0,Blunt Broom Sedge,10,59
+7/8/2026,CR,P,"14,0","P14,0",14,0,Ticklegrass,20,15
+7/8/2026,CR,P,"14,0","P14,0",14,0,Tall Goldenrod,1,54
+7/8/2026,CR,P,"14,1","P14,1",14,1,Tall Goldenrod,2,82
+7/8/2026,CR,P,"14,1","P14,1",14,1,Common Cinquefoil,6,25
+7/8/2026,CR,P,"14,1","P14,1",14,1,Trailing Cinquefoil,2,24
+7/8/2026,CR,P,"14,1","P14,1",14,1,Bedstraw,2,13
+7/8/2026,CR,P,"14,1","P14,1",14,1,Lesser Stitchwort,3,14
+7/8/2026,CR,P,"14,1","P14,1",14,1,Oval Sedge,20,64
+7/8/2026,CR,P,"14,1","P14,1",14,1,Sensitive Fern,7,44
+7/8/2026,CR,P,"14,2","P14,2",14,2,Strawberry,2,16
+7/8/2026,CR,P,"14,2","P14,2",14,2,Daikon Radish,15,8
+7/8/2026,CR,P,"14,2","P14,2",14,2,Tall Goldenrod,4,106
+7/8/2026,CR,P,"14,2","P14,2",14,2,Yellow Wood-sorrel,4,12
+7/8/2026,CR,P,"14,2","P14,2",14,2,Queen Anne's Lace,8,11
+7/8/2026,CR,P,"14,2","P14,2",14,2,Bedstraw,2,30
+7/8/2026,CR,P,"14,2","P14,2",14,2,Oval Sedge,10,56
+7/8/2026,CR,P,"14,2","P14,2",14,2,Sensitive Fern,2,25
+7/8/2026,CR,P,"14,2","P14,2",14,2,Common Bent,5,33
+7/8/2026,CR,P,"14,2","P14,2",14,2,Common Cinquefoil,1,12
+7/8/2026,CR,P,"14,2","P14,2",14,2,Orange Hawkweed,2,8
+7/8/2026,CR,P,"14,3","P14,3",14,3,Oregano,10,63
+7/8/2026,CR,P,"14,3","P14,3",14,3,Common Cinquefoil,3,42
+7/8/2026,CR,P,"14,3","P14,3",14,3,Daikon Radish,2,3
+7/8/2026,CR,P,"14,3","P14,3",14,3,Sensitive Fern,4,39
+7/8/2026,CR,P,"14,3","P14,3",14,3,Yellow Wood-sorrel,2,1
+7/8/2026,CR,P,"14,3","P14,3",14,3,Tall Goldenrod,2,87
+7/8/2026,CR,P,"14,3","P14,3",14,3,Queen Anne's Lace,3,2
+7/8/2026,CR,P,"14,3","P14,3",14,3,Oval Sedge,10,20
+7/8/2026,CR,P,"14,3","P14,3",14,3,American Fox Sedge,5,42
+7/8/2026,CR,P,"14,4","P14,4",14,4,Daikon Radish,4,8
+7/8/2026,CR,P,"14,4","P14,4",14,4,Trailing Cinquefoil,9,30
+7/8/2026,CR,P,"14,4","P14,4",14,4,Northern Lady Fern,6,48
+7/8/2026,CR,P,"14,4","P14,4",14,4,Sensitive Fern,4,48
+7/8/2026,CR,P,"14,4","P14,4",14,4,Tall Goldenrod,1,38
+7/8/2026,CR,P,"14,4","P14,4",14,4,Oval Sedge,20,69
+7/8/2026,CR,P,"14,4","P14,4",14,4,Path Rush,10,48
+7/8/2026,CR,P,"14,4","P14,4",14,4,American Fox Sedge,20,39
+7/8/2026,CR,P,"14,4","P14,4",14,4,Bedstraw,2,32
+7/8/2026,CR,P,"14,4","P14,4",14,4,Lesser Stitchwort,5,29
+7/8/2026,CR,P,"14,4","P14,4",14,4,Queen Anne's Lace,3,7
+7/8/2026,CR,P,"14,4","P14,4",14,4,Yellow Wood-sorrel,1,6
+7/8/2026,CR,P,"14,5","P14,5",14,5,Oregano,3,49
+7/8/2026,CR,P,"14,5","P14,5",14,5,Daikon Radish,4,11
+7/8/2026,CR,P,"14,5","P14,5",14,5,Tall Goldenrod,3,102
+7/8/2026,CR,P,"14,5","P14,5",14,5,Sensitive Fern,18,60
+7/8/2026,CR,P,"14,5","P14,5",14,5,Oval Sedge,10,44
+7/8/2026,CR,P,"14,5","P14,5",14,5,Path Rush,40,41
+7/8/2026,CR,P,"14,5","P14,5",14,5,Trailing Cinquefoil,1,17
+7/8/2026,CR,P,"14,5","P14,5",14,5,Chive,3,38
+7/8/2026,CR,P,"14,5","P14,5",14,5,Yellow Wood-sorrel,2,26
+7/8/2026,CR,P,"14,5","P14,5",14,5,Common Cinquefoil,2,10
+7/8/2026,CR,P,"14,5","P14,5",14,5,Queen Anne's Lace,5,5
+7/8/2026,CR,P,"14,5","P14,5",14,5,Bedstraw,1,6
+7/8/2026,CR,P,"14,5","P14,5",14,5,Common Bent,5,20
+7/7/2026,CR + OS,P,"14,6","P14,6",14,6,Common Cinquefoil,1,20
+7/7/2026,CR + OS,P,"14,6","P14,6",14,6,Oregano,10,41
+7/7/2026,CR + OS,P,"14,6","P14,6",14,6,Daikon Radish,9,10
+7/7/2026,CR + OS,P,"14,6","P14,6",14,6,Flat-top Goldenrod,1,62
+7/7/2026,CR + OS,P,"14,6","P14,6",14,6,Sensitive Fern,4,50
+7/7/2026,CR + OS,P,"14,6","P14,6",14,6,Blunt Broom Sedge,6,44
+7/7/2026,CR + OS,P,"14,6","P14,6",14,6,Remote Sedge,30,32
+7/7/2026,CR + OS,P,"14,6","P14,6",14,6,Lesser Stitchwort,1,38
+7/7/2026,CR + OS,P,"14,6","P14,6",14,6,Path Rush,10,29
+7/7/2026,CR + OS,P,"14,6","P14,6",14,6,Yellow Wood-sorrel,4,12
+7/7/2026,CR + OS,P,"14,6","P14,6",14,6,Bedstraw,10,74
+7/7/2026,CR + OS,P,"14,6","P14,6",14,6,Quackgrass,2,42
+7/7/2026,CR + OS,P,"14,7","P14,7",14,7,White Clover,4,5
+7/7/2026,CR + OS,P,"14,7","P14,7",14,7,Daikon Radish,17,9
+7/7/2026,CR + OS,P,"14,7","P14,7",14,7,Queen Anne's Lace,25,26
+7/7/2026,CR + OS,P,"14,7","P14,7",14,7,Yellow Wood-sorrel,13,6
+7/7/2026,CR + OS,P,"14,7","P14,7",14,7,Quackgrass,31,48
+7/7/2026,CR + OS,P,"14,7","P14,7",14,7,American Fox Sedge,10,81
+7/7/2026,CR + OS,P,"14,7","P14,7",14,7,Tall Goldenrod,1,57
+7/7/2026,CR + OS,P,"14,7","P14,7",14,7,Violet,7,17
+7/7/2026,CR,P,"14,8","P14,8",14,8,Common Eastern Fleabane,1,107
+7/7/2026,CR,P,"14,8","P14,8",14,8,Tall Goldenrod,5,120
+7/7/2026,CR,P,"14,8","P14,8",14,8,Yellow Wood-sorrel,23,15
+7/7/2026,CR,P,"14,8","P14,8",14,8,Daikon Radish,18,7
+7/7/2026,CR,P,"14,8","P14,8",14,8,Queen Anne's Lace,13,10
+7/7/2026,CR,P,"14,8","P14,8",14,8,Sensitive Fern,3,36
+7/7/2026,CR,P,"14,8","P14,8",14,8,Blunt Broom Sedge,20,20
+7/7/2026,CR,P,"14,8","P14,8",14,8,White Clover,30,7
+7/7/2026,CR,P,"14,8","P14,8",14,8,Trailing Cinquefoil,2,20
+7/7/2026,CR,P,"14,8","P14,8",14,8,Quackgrass,5,30
+7/7/2026,CR,P,"14,8","P14,8",14,8,Bedstraw,1,27
+7/7/2026,CR,P,"14,9","P14,9",14,9,Oregano,45,49
+7/7/2026,CR,P,"14,9","P14,9",14,9,Trailing Cinquefoil,1,9
+7/7/2026,CR,P,"14,9","P14,9",14,9,Queen Anne's Lace,3,16
+7/7/2026,CR,P,"14,9","P14,9",14,9,Daikon Radish,15,7
+7/7/2026,CR,P,"14,9","P14,9",14,9,Common Bent,1,10
+7/7/2026,CR,P,"14,9","P14,9",14,9,Oval Sedge,8,30
+7/7/2026,CR,P,"14,9","P14,9",14,9,Bedstraw,1,50
+7/7/2026,CR + OS,P,"14,10","P14,10",14,10,White Clover,5,46
+7/7/2026,CR + OS,P,"14,10","P14,10",14,10,Oregano,26,37
+7/7/2026,CR + OS,P,"14,10","P14,10",14,10,Chive,5,20
+7/7/2026,CR + OS,P,"14,10","P14,10",14,10,Tall Goldenrod,1,48
+7/7/2026,CR + OS,P,"14,10","P14,10",14,10,Bedstraw,13,40
+7/7/2026,CR + OS,P,"14,10","P14,10",14,10,Yellow Wood-sorrel,7,4
+7/7/2026,CR + OS,P,"14,10","P14,10",14,10,Grass (wide),10,15
+7/7/2026,CR + OS,P,"14,10","P14,10",14,10,Oval Sedge,30,17
+7/7/2026,CR + OS,P,"14,11","P14,11",14,11,Daikon Radish,30,9
+7/7/2026,CR + OS,P,"14,11","P14,11",14,11,Queen Anne's Lace,24,21
+7/7/2026,CR + OS,P,"14,11","P14,11",14,11,White Tinged Sedge,1,67
+7/7/2026,CR + OS,P,"14,11","P14,11",14,11,Yellow Wood-sorrel,7,9
+7/7/2026,CR + OS,P,"14,11","P14,11",14,11,Common Eastern Fleabane,1,78
+7/7/2026,CR + OS,P,"14,11","P14,11",14,11,Bedstraw,6,18
+7/7/2026,CR + OS,P,"14,11","P14,11",14,11,Blunt Broom Sedge,3,35
+7/7/2026,CR + OS,P,"14,11","P14,11",14,11,Grass (wide),9,35
+7/7/2026,CR + OS,P,"14,12","P14,12",14,12,Oregano,13,37
+7/7/2026,CR + OS,P,"14,12","P14,12",14,12,Queen Anne's Lace,9,14
+7/7/2026,CR + OS,P,"14,12","P14,12",14,12,Bedstraw,15,11
+7/7/2026,CR + OS,P,"14,12","P14,12",14,12,Common Cinquefoil,1,5
+7/7/2026,CR + OS,P,"14,12","P14,12",14,12,Sulphur Cinquefoil,3,10
+7/7/2026,CR + OS,P,"14,12","P14,12",14,12,Blunt Broom Sedge,1,33
+7/7/2026,CR + OS,P,"14,12","P14,12",14,12,Greater Straw Sedge,5,32
+7/7/2026,CR + OS,P,"14,12","P14,12",14,12,Soft Rush,20,15
+7/7/2026,CR + OS,P,"14,12","P14,12",14,12,Yellow Wood-sorrel,4,4
+7/7/2026,CR + OS,P,"14,13","P14,13",14,13,Daikon Radish,24,7
+7/7/2026,CR + OS,P,"14,13","P14,13",14,13,Queen Anne's Lace,11,77
+7/7/2026,CR + OS,P,"14,13","P14,13",14,13,Tall Goldenrod,3,66
+7/7/2026,CR + OS,P,"14,13","P14,13",14,13,Quackgrass,12,33
+7/7/2026,CR + OS,P,"14,13","P14,13",14,13,Remote Sedge,1,76
+7/7/2026,CR + OS,P,"14,13","P14,13",14,13,Bedstraw,15,5
+7/7/2026,CR + OS,P,"14,13","P14,13",14,13,Yellow Wood-sorrel,15,5
+7/7/2026,CR + OS,P,"14,13","P14,13",14,13,Orange Hawkweed,1,7
+7/7/2026,CR + OS,P,"14,14","P14,14",14,14,Red Clover,1,12
+7/7/2026,CR + OS,P,"14,14","P14,14",14,14,Daikon Radish,2,7
+7/7/2026,CR + OS,P,"14,14","P14,14",14,14,Queen Anne's Lace,23,44
+7/7/2026,CR + OS,P,"14,14","P14,14",14,14,Bedstraw,19,49
+7/7/2026,CR + OS,P,"14,14","P14,14",14,14,Sulphur Cinquefoil,1,46
+7/7/2026,CR + OS,P,"14,14","P14,14",14,14,Common Cinquefoil,1,16
+7/7/2026,CR + OS,P,"14,14","P14,14",14,14,Quackgrass,3,42
+7/7/2026,CR + OS,P,"14,14","P14,14",14,14,Common Eastern Fleabane,1,7
+7/7/2026,CR + OS,P,"14,14","P14,14",14,14,Sedge (wide),20,12
+7/7/2026,CR + OS,P,"14,15","P14,15",14,15,Oregano,31,54
+7/7/2026,CR + OS,P,"14,15","P14,15",14,15,Daikon Radish,6,5
+7/7/2026,CR + OS,P,"14,15","P14,15",14,15,Tall Goldenrod,2,55
+7/7/2026,CR + OS,P,"14,15","P14,15",14,15,Yellow Wood-sorrel,1,2
+7/7/2026,CR + OS,P,"14,15","P14,15",14,15,Bedstraw,9,15
+7/7/2026,CR + OS,P,"14,15","P14,15",14,15,Queen Anne's Lace,1,4
+7/7/2026,CR + OS,P,"14,15","P14,15",14,15,Sedge (wide),6,28
+7/7/2026,CR + OS,P,"14,15","P14,15",14,15,Red Clover,1,12
+7/7/2026,CR + OS,P,"14,15","P14,15",14,15,Daikon Radish,2,7
+7/7/2026,CR + OS,P,"14,15","P14,15",14,15,Queen Anne's Lace,23,44
+7/7/2026,CR + OS,P,"14,15","P14,15",14,15,Bedstraw,19,49
+7/7/2026,CR + OS,P,"14,15","P14,15",14,15,Common Eastern Fleabane,1,71
+7/7/2026,CR + OS,P,"14,15","P14,15",14,15,Sulphur Cinquefoil,1,46
+7/7/2026,CR + OS,P,"14,15","P14,15",14,15,Common Cinquefoil,1,16
+7/7/2026,CR + OS,P,"14,15","P14,15",14,15,Quackgrass,3,42
+7/7/2026,CR + OS,P,"14,15","P14,15",14,15,Sedge (wide),20,12
+7/6/2026,OS + NK,P,"15,0","P15,0",15,0,Lupine,12,65
+7/6/2026,OS + NK,P,"15,0","P15,0",15,0,Daikon Radish,10,6
+7/6/2026,OS + NK,P,"15,0","P15,0",15,0,Common Cinquefoil,5,20
+7/6/2026,OS + NK,P,"15,0","P15,0",15,0,Sensitive Fern,10,42
+7/6/2026,OS + NK,P,"15,0","P15,0",15,0,Strawberry,2,7
+7/6/2026,OS + NK,P,"15,0","P15,0",15,0,Yellow Wood-sorrel,10,8
+7/6/2026,OS + NK,P,"15,0","P15,0",15,0,Sheep's Sorrel,3,7
+7/6/2026,OS + NK,P,"15,0","P15,0",15,0,Flat-top Goldenrod,3,74
+7/6/2026,OS + NK,P,"15,0","P15,0",15,0,Lesser Stitchwort,2,22
+7/6/2026,OS + NK,P,"15,0","P15,0",15,0,Ticklegrass,15,30
+7/6/2026,OS + NK,P,"15,0","P15,0",15,0,Queen Anne's Lace,1,5
+7/6/2026,OS + NK,P,"15,0","P15,0",15,0,White Clover,1,5
+7/6/2026,OS + NK,P,"15,0","P15,0",15,0,Oval Sedge,5,18
+7/6/2026,OS + NK,P,"15,0","P15,0",15,0,Orange Hawkweed,2,18
+7/6/2026,OS + NK,P,"15,1","P15,1",15,1,Oregano,10,20
+7/6/2026,OS + NK,P,"15,1","P15,1",15,1,Strawberry,5,21
+7/6/2026,OS + NK,P,"15,1","P15,1",15,1,Flat-top Goldenrod,8,50
+7/6/2026,OS + NK,P,"15,1","P15,1",15,1,Bedstraw,9,40
+7/6/2026,OS + NK,P,"15,1","P15,1",15,1,Common Bent,4,43
+7/6/2026,OS + NK,P,"15,1","P15,1",15,1,Lesser Stitchwort,2,38
+7/6/2026,OS + NK,P,"15,1","P15,1",15,1,Common Cinquefoil,10,16
+7/6/2026,OS + NK,P,"15,1","P15,1",15,1,Virginia Creeper,1,18
+7/6/2026,OS + NK,P,"15,1","P15,1",15,1,Sensitive Fern,1,6
+7/6/2026,OS + NK,P,"15,1","P15,1",15,1,Soft Rush,14,42
+7/6/2026,OS + NK,P,"15,1","P15,1",15,1,Rough Meadow Grass,3,40
+7/6/2026,OS + NK,P,"15,1","P15,1",15,1,Oval Sedge,10,53
+7/6/2026,OS + NK,P,"15,1","P15,1",15,1,Quackgrass,4,27
+7/6/2026,OS + NK,P,"15,2","P15,2",15,2,Oregano,20,34
+7/6/2026,OS + NK,P,"15,2","P15,2",15,2,Common Cinquefoil,7,17
+7/6/2026,OS + NK,P,"15,2","P15,2",15,2,Strawberry,4,16
+7/6/2026,OS + NK,P,"15,2","P15,2",15,2,Daikon Radish,12,11
+7/6/2026,OS + NK,P,"15,2","P15,2",15,2,Giant Goldenrod,2,77
+7/6/2026,OS + NK,P,"15,2","P15,2",15,2,St John's Wort,2,67
+7/6/2026,OS + NK,P,"15,2","P15,2",15,2,Oval Sedge,18,51
+7/6/2026,OS + NK,P,"15,2","P15,2",15,2,Sensitive Fern,2,16
+7/6/2026,OS + NK,P,"15,2","P15,2",15,2,Sheep's Sorrel,2,15
+7/6/2026,OS + NK,P,"15,2","P15,2",15,2,Yellow Wood-sorrel,10,4
+7/6/2026,OS + NK,P,"15,2","P15,2",15,2,Bedstraw,1,14
+7/6/2026,OS + NK,P,"15,2","P15,2",15,2,Common Bent,7,30
+7/6/2026,OS + NK,P,"15,2","P15,2",15,2,Path Rush,4,24
+7/6/2026,OS + NK,P,"15,3","P15,3",15,3,Lupine,3,30
+7/6/2026,OS + NK,P,"15,3","P15,3",15,3,Tall Goldenrod,1,98
+7/6/2026,OS + NK,P,"15,3","P15,3",15,3,White Clover,3,7
+7/6/2026,OS + NK,P,"15,3","P15,3",15,3,Blunt Broom Sedge,40,40
+7/6/2026,OS + NK,P,"15,3","P15,3",15,3,Quackgrass,17,26
+7/6/2026,OS + NK,P,"15,3","P15,3",15,3,Sensitive Fern,4,34
+7/6/2026,OS + NK,P,"15,3","P15,3",15,3,Common Cinquefoil,1,24
+7/6/2026,OS + NK,P,"15,3","P15,3",15,3,Strawberry,3,8
+7/6/2026,OS + NK,P,"15,3","P15,3",15,3,Yellow Wood-sorrel,6,17
+7/6/2026,OS + NK,P,"15,3","P15,3",15,3,Queen Anne's Lace,5,6
+7/6/2026,OS + NK,P,"15,3","P15,3",15,3,Ticklegrass,44,10
+7/6/2026,OS + NK,P,"15,3","P15,3",15,3,Daikon Radish,6,6
+7/6/2026,OS + NK,P,"15,4","P15,4",15,4,Oregano,40,60
+7/6/2026,OS + NK,P,"15,4","P15,4",15,4,Chive,8,45
+7/6/2026,OS + NK,P,"15,4","P15,4",15,4,Strawberry,3,15
+7/6/2026,OS + NK,P,"15,4","P15,4",15,4,Daikon Radish,10,6
+7/6/2026,OS + NK,P,"15,4","P15,4",15,4,Timothy,16,90
+7/6/2026,OS + NK,P,"15,4","P15,4",15,4,Queen Anne's Lace,4,17
+7/6/2026,OS + NK,P,"15,4","P15,4",15,4,American Fox Sedge,6,48
+7/6/2026,OS + NK,P,"15,4","P15,4",15,4,Oval Sedge,6,39
+7/6/2026,OS + NK,P,"15,4","P15,4",15,4,Yellow Wood-sorrel,4,4
+7/6/2026,OS + NK,P,"15,4","P15,4",15,4,Giant Goldenrod,1,6
+7/6/2026,OS + NK,P,"15,4","P15,4",15,4,Common Bent,6,76
+7/6/2026,OS + NK,P,"15,5","P15,5",15,5,Daikon Radish,26,10
+7/6/2026,OS + NK,P,"15,5","P15,5",15,5,Sensitive Fern,17,46
+7/6/2026,OS + NK,P,"15,5","P15,5",15,5,Blunt Broom Sedge,20,32
+7/6/2026,OS + NK,P,"15,5","P15,5",15,5,Ticklegrass,6,46
+7/6/2026,OS + NK,P,"15,5","P15,5",15,5,Queen Anne's Lace,2,7
+7/6/2026,OS + NK,P,"15,5","P15,5",15,5,Yellow Wood-sorrel,4,6
+7/6/2026,OS + NK,P,"15,6","P15,6",15,6,White Clover,8,8
+7/6/2026,OS + NK,P,"15,6","P15,6",15,6,Daikon Radish,8,7
+7/6/2026,OS + NK,P,"15,6","P15,6",15,6,Sensitive Fern,10,29
+7/6/2026,OS + NK,P,"15,6","P15,6",15,6,Purple Loosestrife,6,73
+7/6/2026,OS + NK,P,"15,6","P15,6",15,6,Strawberry,1,9
+7/6/2026,OS + NK,P,"15,6","P15,6",15,6,Queen Anne's Lace,8,9
+7/6/2026,OS + NK,P,"15,6","P15,6",15,6,Greater Straw Sedge,23,74
+7/6/2026,OS + NK,P,"15,6","P15,6",15,6,Bristly Clubmoss,8,1
+7/6/2026,OS + NK,P,"15,6","P15,6",15,6,Bedstraw,6,17
+7/6/2026,OS + NK,P,"15,6","P15,6",15,6,Tall Fescue,8,78
+7/6/2026,OS + NK,P,"15,6","P15,6",15,6,Yellow Wood-sorrel,6,14
+7/6/2026,OS + NK,P,"15,7","P15,7",15,7,Oregano,26,45
+7/6/2026,OS + NK,P,"15,7","P15,7",15,7,Daikon Radish,7,7
+7/6/2026,OS + NK,P,"15,7","P15,7",15,7,Common Cinquefoil,1,27
+7/6/2026,OS + NK,P,"15,7","P15,7",15,7,Giant Goldenrod,2,133
+7/6/2026,OS + NK,P,"15,7","P15,7",15,7,Quackgrass,8,78
+7/6/2026,OS + NK,P,"15,7","P15,7",15,7,Greater Straw Sedge,22,62
+7/6/2026,OS + NK,P,"15,7","P15,7",15,7,Path Rush,6,51
+7/6/2026,OS + NK,P,"15,7","P15,7",15,7,Queen Anne's Lace,10,7
+7/6/2026,OS + NK,P,"15,7","P15,7",15,7,Bedstraw,6,32
+7/6/2026,OS + NK,P,"15,7","P15,7",15,7,Yellow Wood-sorrel,1,13
+7/6/2026,OS + NK,P,"15,7","P15,7",15,7,Sensitive Fern,1,9
+7/6/2026,DH + NK,P,"15,8","P15,8",15,8,Oregano,21,65
+7/6/2026,DH + NK,P,"15,8","P15,8",15,8,Daikon Radish,14,9
+7/6/2026,DH + NK,P,"15,8","P15,8",15,8,Tall Goldenrod,6,104
+7/6/2026,DH + NK,P,"15,8","P15,8",15,8,Chive,5,22
+7/6/2026,DH + NK,P,"15,8","P15,8",15,8,Strawberry,1,8
+7/6/2026,DH + NK,P,"15,8","P15,8",15,8,Bedstraw,15,24
+7/6/2026,DH + NK,P,"15,8","P15,8",15,8,Blunt Broom Sedge,10,24
+7/6/2026,DH + NK,P,"15,8","P15,8",15,8,Yellow Wood-sorrel,6,7
+7/6/2026,DH + NK,P,"15,8","P15,8",15,8,Ticklegrass,20,35
+7/6/2026,DH + NK,P,"15,9","P15,9",15,9,Daikon Radish,18,11
+7/6/2026,DH + NK,P,"15,9","P15,9",15,9,Giant Goldenrod,1,99
+7/6/2026,DH + NK,P,"15,9","P15,9",15,9,Purple Loosestrife,6,70
+7/6/2026,DH + NK,P,"15,9","P15,9",15,9,Queen Anne's Lace,4,18
+7/6/2026,DH + NK,P,"15,9","P15,9",15,9,Blunt Broom Sedge,8,41
+7/6/2026,DH + NK,P,"15,9","P15,9",15,9,Ticklegrass,35,34
+7/6/2026,DH + NK,P,"15,9","P15,9",15,9,Strawberry,1,8
+7/6/2026,DH + NK,P,"15,9","P15,9",15,9,Bedstraw,5,4
+7/6/2026,DH + NK,P,"15,9","P15,9",15,9,Quackgrass,2,57
+7/6/2026,DH + NK,P,"15,10","P15,10",15,10,Daikon Radish,19,6
+7/6/2026,DH + NK,P,"15,10","P15,10",15,10,Blunt Broom Sedge,20,27
+7/6/2026,DH + NK,P,"15,10","P15,10",15,10,Purple Loosestrife,5,67
+7/6/2026,DH + NK,P,"15,10","P15,10",15,10,Queen Anne's Lace,10,17
+7/6/2026,DH + NK,P,"15,10","P15,10",15,10,Strawberry,3,7
+7/6/2026,DH + NK,P,"15,10","P15,10",15,10,Quackgrass,4,30
+7/6/2026,DH + NK,P,"15,10","P15,10",15,10,Bedstraw,7,3
+7/6/2026,DH + NK,P,"15,11","P15,11",15,11,Oregano,37,71
+7/6/2026,DH + NK,P,"15,11","P15,11",15,11,Strawberry,4,8
+7/6/2026,DH + NK,P,"15,11","P15,11",15,11,Daikon Radish,12,8
+7/6/2026,DH + NK,P,"15,11","P15,11",15,11,Tall Goldenrod,2,131
+7/6/2026,DH + NK,P,"15,11","P15,11",15,11,Blunt Broom Sedge,12,73
+7/6/2026,DH + NK,P,"15,11","P15,11",15,11,Ticklegrass,10,35
+7/6/2026,DH + NK,P,"15,11","P15,11",15,11,Bedstraw,18,33
+7/6/2026,DH + NK,P,"15,11","P15,11",15,11,Queen Anne's Lace,5,10
+7/6/2026,DH + NK,P,"15,12","P15,12",15,12,Daikon Radish,7,6
+7/6/2026,DH + NK,P,"15,12","P15,12",15,12,Blunt Broom Sedge,10,79
+7/6/2026,DH + NK,P,"15,12","P15,12",15,12,Queen Anne's Lace,2,8
+7/6/2026,DH + NK,P,"15,12","P15,12",15,12,Bedstraw,40,32
+7/6/2026,DH + NK,P,"15,12","P15,12",15,12,Common Eastern Fleabane,3,78
+7/6/2026,DH + NK,P,"15,12","P15,12",15,12,Yellow Wood-sorrel,7,4
+7/6/2026,DH + NK,P,"15,12","P15,12",15,12,Trailing Cinquefoil,3,15
+7/6/2026,DH + NK,P,"15,13","P15,13",15,13,Oregano,40,55
+7/6/2026,DH + NK,P,"15,13","P15,13",15,13,Chive,13,20
+7/6/2026,DH + NK,P,"15,13","P15,13",15,13,Strawberry,2,13
+7/6/2026,DH + NK,P,"15,13","P15,13",15,13,Daikon Radish,20,9
+7/6/2026,DH + NK,P,"15,13","P15,13",15,13,Queen Anne's Lace,6,10
+7/6/2026,DH + NK,P,"15,13","P15,13",15,13,Blunt Broom Sedge,5,50
+7/6/2026,DH + NK,P,"15,13","P15,13",15,13,Grass (wide),1,45
+7/6/2026,DH + NK,P,"15,13","P15,13",15,13,Path Rush,4,21
+7/6/2026,DH + NK,P,"15,13","P15,13",15,13,Bedstraw,15,37
+7/6/2026,DH + NK,P,"15,14","P15,14",15,14,Chive,27,35
+7/6/2026,DH + NK,P,"15,14","P15,14",15,14,Oregano,11,47
+7/6/2026,DH + NK,P,"15,14","P15,14",15,14,Bedstraw,17,57
+7/6/2026,DH + NK,P,"15,14","P15,14",15,14,Strawberry,7,17
+7/6/2026,DH + NK,P,"15,14","P15,14",15,14,Yellow Wood-sorrel,13,5
+7/6/2026,DH + NK,P,"15,14","P15,14",15,14,Self Heal,1,8
+7/6/2026,DH + NK,P,"15,14","P15,14",15,14,Lesser Stitchwort,1,55
+7/6/2026,DH + NK,P,"15,14","P15,14",15,14,Blunt Broom Sedge,20,100
+7/6/2026,DH + NK,P,"15,14","P15,14",15,14,Quackgrass,7,47
+7/6/2026,DH + NK,P,"15,14","P15,14",15,14,Tall Goldenrod,1,37
+7/6/2026,DH + NK,P,"15,15","P15,15",15,15,Clover (Unknown),4,13
+7/6/2026,DH + NK,P,"15,15","P15,15",15,15,Daikon Radish,22,8
+7/6/2026,DH + NK,P,"15,15","P15,15",15,15,Blunt Broom Sedge,5,57
+7/6/2026,DH + NK,P,"15,15","P15,15",15,15,Quackgrass,10,67
+7/6/2026,DH + NK,P,"15,15","P15,15",15,15,Yellow Wood-sorrel,5,4
+7/6/2026,DH + NK,P,"15,15","P15,15",15,15,Bedstraw,12,4
+7/6/2026,DH + NK,P,"15,15","P15,15",15,15,Ticklegrass,15,20
+7/6/2026,DH + NK,P,"15,15","P15,15",15,15,Strawberry,13,20
+7/6/2026,DH + NK,P,"15,15","P15,15",15,15,Queen Anne's Lace,9,17
+7/6/2026,DH + NK,P,"15,15","P15,15",15,15,Self Heal,2,10
